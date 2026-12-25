@@ -1,0 +1,2726 @@
+{
+ "Makes drops and endgame crafting exciting again with unique-style implicits, Empowered affixes, 850+ Custom Implicits, 27+ crafting orbs, Twisted Replicas, Symbiotic pairs, Volatile rares, Legacy items, Ascendant jewels, Idols, and Mirage boss drops.": {
+  "ru": "Makes drops and endgame crafting exciting again with unique-style implicits, Empowered affixes, 850+ Custom Implicits, 27+ crafting orbs, Twisted Replicas, Symbiotic pairs, Volatile rares, Legacy items, Ascendant jewels, Idols, and Mirage boss drops.",
+  "zh-CN": "让掉落与终局制作重新充满惊喜：传奇风格的固定词缀、强化词缀、850 多种自定义固定词缀、27 种以上制作宝珠、扭曲复制品、共生配对、易逝稀有物品、遗产物品、升华珠宝、神像，以及幻象首领掉落。"
+ },
+ "Show active Exciting Items drop chances and configuration summary.": {
+  "ru": "Show active Exciting Items drop chances and configuration summary.",
+  "zh-CN": "显示当前生效的惊喜装备掉落几率与配置摘要。"
+ },
+ "Reset all Exciting Items settings to the current defaults and reload immediately (aliases: reset, defaults, defaultsettings, resetdefaults).": {
+  "ru": "Reset all Exciting Items settings to the current defaults and reload immediately (aliases: reset, defaults, defaultsettings, resetdefaults).",
+  "zh-CN": "将所有惊喜装备设置重置为当前默认值并立即重新加载（别名：reset、defaults、defaultsettings、resetdefaults）。"
+ },
+ "Set the modifier tag locked by your next Scribe's Chisel (omit tag to reset to random).": {
+  "ru": "Set the modifier tag locked by your next Scribe's Chisel (omit tag to reset to random).",
+  "zh-CN": "设置下一次抄写员凿子锁定的词缀标签（省略标签则重置为随机）。"
+ },
+ "Show your active inverted Atlas Keystone or choose which allocated keystone the next Cartographer's Compass of Heresy inverts.": {
+  "ru": "Show your active inverted Atlas Keystone or choose which allocated keystone the next Cartographer's Compass of Heresy inverts.",
+  "zh-CN": "显示你当前生效的被反转的图鉴基石天赋，或选择下一次制图师异端罗盘要反转哪个已分配的基石天赋。"
+ },
+ "List eligible tattooed passives or select which passive (#n) the next Ink of the Ancestors restores.": {
+  "ru": "List eligible tattooed passives or select which passive (#n) the next Ink of the Ancestors restores.",
+  "zh-CN": "列出可选的已刺青天赋，或选择下一次先祖之墨要恢复哪个天赋（#n）。"
+ },
+ "Choose which empty socket (1-6, or 0 for last empty) your next Vial of Symbiosis seals for an implicit.": {
+  "ru": "Choose which empty socket (1-6, or 0 for last empty) your next Vial of Symbiosis seals for an implicit.",
+  "zh-CN": "选择下一次共生之瓶要封印哪个空插槽以获得固定词缀（1-6，或 0 表示最后一个空插槽）。"
+ },
+ "Socket the gem on your cursor into socket 1-6 of a worn item (weapon, offhand, body, helmet, gloves, boots).": {
+  "ru": "Socket the gem on your cursor into socket 1-6 of a worn item (weapon, offhand, body, helmet, gloves, boots).",
+  "zh-CN": "将光标上的宝石镶嵌到已穿戴物品的 1-6 号插槽（武器、副手、胸甲、头盔、手套、靴子）。"
+ },
+ "Unsocket the gem from socket 1-6 of a worn item onto your cursor.": {
+  "ru": "Unsocket the gem from socket 1-6 of a worn item onto your cursor.",
+  "zh-CN": "将已穿戴物品 1-6 号插槽中的宝石取出到光标上。"
+ },
+ "Show Legacy Restored status and available legacy subcommands.": {
+  "ru": "Show Legacy Restored status and available legacy subcommands.",
+  "zh-CN": "显示遗产恢复状态及可用的遗产子命令。"
+ },
+ "List alternate-quality gems (Anomalous, Divergent, Phantasmal) in your backpack and sockets and refresh their notes.": {
+  "ru": "List alternate-quality gems (Anomalous, Divergent, Phantasmal) in your backpack and sockets and refresh their notes.",
+  "zh-CN": "列出背包与插槽中的异质宝石（异常、歧变、幻影）并刷新其物品说明。"
+ },
+ "List your saved Eternal Orb imprints.": {
+  "ru": "List your saved Eternal Orb imprints.",
+  "zh-CN": "列出你保存的永恒石印记。"
+ },
+ "Restore saved Eternal Orb imprint #n onto the matching item in your backpack.": {
+  "ru": "Restore saved Eternal Orb imprint #n onto the matching item in your backpack.",
+  "zh-CN": "将保存的第 #n 个永恒石印记恢复到背包中对应的物品上。"
+ },
+ "Delete saved Eternal Orb imprint #n.": {
+  "ru": "Delete saved Eternal Orb imprint #n.",
+  "zh-CN": "删除保存的第 #n 个永恒石印记。"
+ },
+ "Apply a legacy currency from your backpack to the item in your top-left backpack cell.": {
+  "ru": "Apply a legacy currency from your backpack to the item in your top-left backpack cell.",
+  "zh-CN": "将背包中的遗产通货用于背包左上角格子中的物品。"
+ },
+ "Search legacy and removed unique item versions by name.": {
+  "ru": "Search legacy and removed unique item versions by name.",
+  "zh-CN": "按名称搜索遗产版与已移除的传奇物品版本。"
+ },
+ "Show counts of currently active unobtainable unique pools by category.": {
+  "ru": "Show counts of currently active unobtainable unique pools by category.",
+  "zh-CN": "按类别显示当前生效的不可获得传奇物品池数量。"
+ },
+ "List Ascendancy notables that can roll on Ascendant Jewels, optionally filtered by node or Ascendancy.": {
+  "ru": "List Ascendancy notables that can roll on Ascendant Jewels, optionally filtered by node or Ascendancy.",
+  "zh-CN": "列出可出现在升华珠宝上的升华核心天赋，可按节点或升华职业筛选。"
+ },
+ "Show Any Unique Anywhere pool tier counts and settings, or roll a test unique at your feet.": {
+  "ru": "Show Any Unique Anywhere pool tier counts and settings, or roll a test unique at your feet.",
+  "zh-CN": "显示任意传奇随处掉落池的阶位数量与设置，或在脚下掷出一件测试传奇物品。"
+ },
+ "Drop n copies of a specific Exciting Items orb or scarab at your feet (defaults to Radiant Orb).": {
+  "ru": "Drop n copies of a specific Exciting Items orb or scarab at your feet (defaults to Radiant Orb).",
+  "zh-CN": "在脚下掉落 n 个指定的惊喜装备宝珠或圣甲虫（默认为辉光石）。"
+ },
+ "Grant n (default 100) of every Exciting Items orb (add legacy to include legacy currencies).": {
+  "ru": "Grant n (default 100) of every Exciting Items orb (add legacy to include legacy currencies).",
+  "zh-CN": "授予 n 个（默认 100）每种惊喜装备宝珠（加上 legacy 以包含遗产通货）。"
+ },
+ "Drop 5 each of the T0 orbs and scarabs (Orb of the Unwritten, Tears of Kalandra, Apocrypha, Kaleidoscope).": {
+  "ru": "Drop 5 each of the T0 orbs and scarabs (Orb of the Unwritten, Tears of Kalandra, Apocrypha, Kaleidoscope).",
+  "zh-CN": "各掉落 5 个 T0 宝珠与圣甲虫（无名之石、卡兰德拉之泪、伪经、万花筒）。"
+ },
+ "Forge a Twisted Replica at your feet (optionally forcing a rare twist outcome; alias: twist).": {
+  "ru": "Forge a Twisted Replica at your feet (optionally forcing a rare twist outcome; alias: twist).",
+  "zh-CN": "在脚下锻造一件扭曲复制品（可强制结果为稀有扭曲；别名：twist）。"
+ },
+ "Force the next eligible drop to roll a specific Exciting effect, empowered gem, or jackpot.": {
+  "ru": "Force the next eligible drop to roll a specific Exciting effect, empowered gem, or jackpot.",
+  "zh-CN": "强制下一次符合条件的掉落掷出指定的惊喜效果、强化宝石或头奖。"
+ },
+ "Drop an empowered gem (+1 to +10 levels over cap) at your feet.": {
+  "ru": "Drop an empowered gem (+1 to +10 levels over cap) at your feet.",
+  "zh-CN": "在脚下掉落一颗强化宝石（等级上限 +1 至 +10）。"
+ },
+ "Drop an Awakened Support Gem at your feet.": {
+  "ru": "Drop an Awakened Support Gem at your feet.",
+  "zh-CN": "在脚下掉落一颗觉醒辅助宝石。"
+ },
+ "Force the next eligible rare weapon, armour, or jewellery drop to be Volatile.": {
+  "ru": "Force the next eligible rare weapon, armour, or jewellery drop to be Volatile.",
+  "zh-CN": "强制下一次符合条件的稀有武器、护甲或饰品掉落为易逝物品。"
+ },
+ "Force the next monster kill to drop a linked Symbiotic pair.": {
+  "ru": "Force the next monster kill to drop a linked Symbiotic pair.",
+  "zh-CN": "强制下一次击杀怪物掉落一组相连的共生配对。"
+ },
+ "Drop a legacy or removed unique item at your feet.": {
+  "ru": "Drop a legacy or removed unique item at your feet.",
+  "zh-CN": "在脚下掉落一件遗产或已移除的传奇物品。"
+ },
+ "Drop an unobtainable unique item at your feet.": {
+  "ru": "Drop an unobtainable unique item at your feet.",
+  "zh-CN": "在脚下掉落一件不可获得的传奇物品。"
+ },
+ "Drop an Ascendant Jewel with 1-3 allocated Ascendancy notables.": {
+  "ru": "Drop an Ascendant Jewel with 1-3 allocated Ascendancy notables.",
+  "zh-CN": "掉落一颗带有 1-3 个已分配升华核心天赋的升华珠宝。"
+ },
+ "Drop n Phrecia Idols at your feet (add scarab to force a scarab-effect implicit).": {
+  "ru": "Drop n Phrecia Idols at your feet (add scarab to force a scarab-effect implicit).",
+  "zh-CN": "在脚下掉落 n 个弗雷西亚神像（加上 scarab 以强制获得圣甲虫效果的固定词缀）。"
+ },
+ "Drop n Black Barya boss invitations for Saresh, of the Weeping Black.": {
+  "ru": "Drop n Black Barya boss invitations for Saresh, of the Weeping Black.",
+  "zh-CN": "掉落 n 个「泣黑者」萨雷什的首领邀请——黑巴尔雅。"
+ },
+ "Drop a Mirage league unique at your feet.": {
+  "ru": "Drop a Mirage league unique at your feet.",
+  "zh-CN": "在脚下掉落一件幻象联盟传奇物品。"
+ },
+ "Drop n legacy Eternal Orbs, Enchanting Fossils, or Regrading Lenses at your feet.": {
+  "ru": "Drop n legacy Eternal Orbs, Enchanting Fossils, or Regrading Lenses at your feet.",
+  "zh-CN": "在脚下掉落 n 个遗产永恒石、附魔化石或品质重铸透镜。"
+ },
+ "Drop an alternate-quality skill or support gem at your feet.": {
+  "ru": "Drop an alternate-quality skill or support gem at your feet.",
+  "zh-CN": "在脚下掉落一颗异质技能宝石或辅助宝石。"
+ },
+ "One of the drop's modifiers, implicit or explicit (a unique implicit included), rolls higher than it can: its value times 1.2 to 2.": {
+  "ru": "One of the drop's modifiers, implicit or explicit (a unique implicit included), rolls higher than it can: its value times 1.2 to 2.",
+  "zh-CN": "掉落物的一条词缀（固定或词缀，包含传奇固定词缀）掷出超出上限的数值：其数值乘以 1.2 至 2。"
+ },
+ "Also flasks, Heist trinkets and Idols": {
+  "ru": "Also flasks, Heist trinkets and Idols",
+  "zh-CN": "也包含药剂、夺宝奇兵饰品与神像"
+ },
+ "Flasks, trinkets and Idols: 1 in": {
+  "ru": "Flasks, trinkets and Idols: 1 in",
+  "zh-CN": "药剂、饰品与神像：每"
+ },
+ "Gems: empowered, 1 in": {
+  "ru": "Gems: empowered, 1 in",
+  "zh-CN": "宝石：强化，每"
+ },
+ "Of the gems that drop: a level over its cap, or 21% quality or more. 0: never.": {
+  "ru": "Of the gems that drop: a level over its cap, or 21% quality or more. 0: never.",
+  "zh-CN": "在掉落的宝石中：等级超出上限，或品质达到 21% 及以上。0：从不。"
+ },
+ "Gems: levels over the cap": {
+  "ru": "Gems: levels over the cap",
+  "zh-CN": "宝石：超出上限的等级"
+ },
+ "Maximum levels over the cap (rolls +1 to this value). 1: level 21. 3: rolls level 21 to 23 (needs EX-citing Build).": {
+  "ru": "Maximum levels over the cap (rolls +1 to this value). 1: level 21. 3: rolls level 21 to 23 (needs EX-citing Build).",
+  "zh-CN": "超出上限的最大等级数（掷出 +1 至此值）。1：21 级。3：掷出 21 至 23 级（需要 EX-citing Build）。"
+ },
+ "Gems: highest quality (%)": {
+  "ru": "Gems: highest quality (%)",
+  "zh-CN": "宝石：最高品质（%）"
+ },
+ "An item with any of these effects gets the Exciting marker (an enchantment with no text that loot filters see, from content/marker.json once the content packs are applied), or drops synthesised without it.": {
+  "ru": "An item with any of these effects gets the Exciting marker (an enchantment with no text that loot filters see, from content/marker.json once the content packs are applied), or drops synthesised without it.",
+  "zh-CN": "带有上述任一效果的物品会获得惊喜标记（一种物品过滤器可识别的无文字附魔，来自应用内容包后的 content/marker.json），否则以合成状态掉落且不带该标记。"
+ },
+ "Puts a rule at the top of every loot filter in the filter folder that always shows marked items, with a beam and a sound.": {
+  "ru": "Puts a rule at the top of every loot filter in the filter folder that always shows marked items, with a beam and a sound.",
+  "zh-CN": "在过滤器文件夹中每个物品过滤器的顶部添加一条规则，始终显示被标记的物品，并附带光柱与音效。"
+ },
+ "Drop sounds": {
+  "ru": "Drop sounds",
+  "zh-CN": "掉落音效"
+ },
+ "The game plays a drop sound for currency, cards, maps, gems and uniques even when your loot filter hides them. Only the filter's alert sounds: only the sounds your filter sets play. No drop sound for hidden items: shown items keep the game's drop sound. As the game: no change. Applies to the filters in the filter folder and to the (Exciting) copies of online filters (pick the copy in Options).": {
+  "ru": "The game plays a drop sound for currency, cards, maps, gems and uniques even when your loot filter hides them. Only the filter's alert sounds: only the sounds your filter sets play. No drop sound for hidden items: shown items keep the game's drop sound. As the game: no change. Applies to the filters in the filter folder and to the (Exciting) copies of online filters (pick the copy in Options).",
+  "zh-CN": "即使物品过滤器隐藏了通货、卡片、地图、宝石与传奇物品，游戏仍会为它们播放掉落音效。「仅过滤器的提示音」：只播放你的过滤器所设置的音效。「隐藏物品不播放掉落音效」：显示的物品保留游戏原有的掉落音效。「与游戏一致」：不更改。适用于过滤器文件夹中的过滤器，以及在线过滤器的（惊喜）副本（在选项中选用副本）。"
+ },
+ "Only the filter's alert sounds": {
+  "ru": "Only the filter's alert sounds",
+  "zh-CN": "仅过滤器的提示音"
+ },
+ "No drop sound for hidden items": {
+  "ru": "No drop sound for hidden items",
+  "zh-CN": "隐藏物品不播放掉落音效"
+ },
+ "As the game (every drop sound)": {
+  "ru": "As the game (every drop sound)",
+  "zh-CN": "与游戏一致（所有掉落音效）"
+ },
+ "Empty: Documents\\My Games\\Path of Exile, where the game lists loot filters.": {
+  "ru": "Empty: Documents\\My Games\\Path of Exile, where the game lists loot filters.",
+  "zh-CN": "留空：Documents\\My Games\\Path of Exile，即游戏列出物品过滤器的位置。"
+ },
+ "Radiant Orb": {
+  "ru": "Radiant Orb",
+  "zh-CN": "辉光石"
+ },
+ "A currency of this mod's own (content/radiantorb.json): right-click it, then a magic, rare or unique item, and the item gains one Exciting effect. /exciting orb [n] puts some at your feet.": {
+  "ru": "A currency of this mod's own (content/radiantorb.json): right-click it, then a magic, rare or unique item, and the item gains one Exciting effect. /exciting orb [n] puts some at your feet.",
+  "zh-CN": "本模组自带的通货（content/radiantorb.json）：右键点击它，再点击一件魔法、稀有或传奇物品，该物品便获得一种惊喜效果。/exciting orb [n] 会在你脚下放置一些。"
+ },
+ "Radiant Orbs drop and work": {
+  "ru": "Radiant Orbs drop and work",
+  "zh-CN": "辉光石掉落并生效"
+ },
+ "Drop chance: 1 in": {
+  "ru": "Drop chance: 1 in",
+  "zh-CN": "掉落几率：每"
+ },
+ "Per normal monster killed; magic monsters 3 times as likely, rare 6, unique 10.": {
+  "ru": "Per normal monster killed; magic monsters 3 times as likely, rare 6, unique 10.",
+  "zh-CN": "按击杀的普通怪物计算；魔法怪物的几率是 3 倍，稀有 6 倍，传奇 10 倍。"
+ },
+ "Works on any item": {
+  "ru": "Works on any item",
+  "zh-CN": "可用于任意物品"
+ },
+ "Also on corrupted, mirrored, fractured, synthesised and influenced items. An item that is already radiant is always refused.": {
+  "ru": "Also on corrupted, mirrored, fractured, synthesised and influenced items. An item that is already radiant is always refused.",
+  "zh-CN": "也可用于腐化、镜像、破裂、合成与带势力的物品。已经辉光的物品总是被拒绝。"
+ },
+ "Weight: one unique implicit": {
+  "ru": "Weight: one unique implicit",
+  "zh-CN": "权重：一条传奇固定词缀"
+ },
+ "How often the orb gives this, against the other results (0: never).": {
+  "ru": "How often the orb gives this, against the other results (0: never).",
+  "zh-CN": "相对于其他结果，该宝珠给出此结果的频率（0：从不）。"
+ },
+ "Weight: two unique implicits": {
+  "ru": "Weight: two unique implicits",
+  "zh-CN": "权重：两条传奇固定词缀"
+ },
+ "Weight: three unique implicits": {
+  "ru": "Weight: three unique implicits",
+  "zh-CN": "权重：三条传奇固定词缀"
+ },
+ "Weight: an empowered modifier": {
+  "ru": "Weight: an empowered modifier",
+  "zh-CN": "权重：一条强化词缀"
+ },
+ "Weight: an extra fractured modifier": {
+  "ru": "Weight: an extra fractured modifier",
+  "zh-CN": "权重：一条额外破裂词缀"
+ },
+ "Radiant Orb: a custom implicit (weight)": {
+  "ru": "Radiant Orb: a custom implicit (weight)",
+  "zh-CN": "辉光石：自定义固定词缀（权重）"
+ },
+ "Legacy": {
+  "ru": "Legacy",
+  "zh-CN": "遗产"
+ },
+ "What the game removed, back (formerly the Legacy Restored mod): Eternal Orbs and Imprints, Labyrinth enchants, alternate quality gems and Regrading Lenses, unnerfs. /legacy for the commands.": {
+  "ru": "What the game removed, back (formerly the Legacy Restored mod): Eternal Orbs and Imprints, Labyrinth enchants, alternate quality gems and Regrading Lenses, unnerfs. /legacy for the commands.",
+  "zh-CN": "把游戏移除的内容带回来（原「遗产恢复」模组）：永恒石与印记、迷宫附魔、异质宝石与品质重铸透镜，以及技能回调。命令见 /legacy。"
+ },
+ "Unnerfs": {
+  "ru": "Unnerfs",
+  "zh-CN": "技能回调"
+ },
+ "Skills put back to how they were before a nerf. Turn the whole section off, or one skill.": {
+  "ru": "Skills put back to how they were before a nerf. Turn the whole section off, or one skill.",
+  "zh-CN": "将技能恢复为削弱前的样子。可关闭整个分组，或仅关闭单个技能。"
+ },
+ "Unnerfs on": {
+  "ru": "Unnerfs on",
+  "zh-CN": "启用技能回调"
+ },
+ "Off: every skill below plays as the current game has it.": {
+  "ru": "Off: every skill below plays as the current game has it.",
+  "zh-CN": "关闭：以下每个技能均按当前游戏的方式运作。"
+ },
+ "Cyclone (Legion, 3.7)": {
+  "ru": "Cyclone (Legion, 3.7)",
+  "zh-CN": "旋风斩（军团，3.7）"
+ },
+ "Cyclone's radius grows with its stages again: up to 3 at gem level 1 and 6 at gem level 20, each one a step wider.": {
+  "ru": "Cyclone's radius grows with its stages again: up to 3 at gem level 1 and 6 at gem level 20, each one a step wider.",
+  "zh-CN": "旋风斩的半径再次随阶段增长：1 级宝石最多 3 阶，20 级最多 6 阶，每阶更宽一档。"
+ },
+ "Cyclone: most stages": {
+  "ru": "Cyclone: most stages",
+  "zh-CN": "旋风斩：最多阶段数"
+ },
+ "The stages a level 20 Cyclone reaches (3.7 had 6). A level 1 gem reaches half of them.": {
+  "ru": "The stages a level 20 Cyclone reaches (3.7 had 6). A level 1 gem reaches half of them.",
+  "zh-CN": "20 级旋风斩达到的阶段数（3.7 为 6）。1 级宝石达到其一半。"
+ },
+ "Cyclone: radius per stage": {
+  "ru": "Cyclone: radius per stage",
+  "zh-CN": "旋风斩：每阶半径"
+ },
+ "How much wider each stage makes Cyclone (3.7: 1; the skill's own radius is 16).": {
+  "ru": "How much wider each stage makes Cyclone (3.7: 1; the skill's own radius is 16).",
+  "zh-CN": "每一阶让旋风斩的范围扩大多少（3.7：1；技能自身半径为 16）。"
+ },
+ "Eternal Orbs": {
+  "ru": "Eternal Orbs",
+  "zh-CN": "永恒石"
+ },
+ "Eternal Orbs drop": {
+  "ru": "Eternal Orbs drop",
+  "zh-CN": "永恒石掉落"
+ },
+ "Monsters of level 40 and up can drop Eternal Orbs. Use one on an item to keep an imprint of it; /legacy imprints lists them and /legacy restore puts one back.": {
+  "ru": "Monsters of level 40 and up can drop Eternal Orbs. Use one on an item to keep an imprint of it; /legacy imprints lists them and /legacy restore puts one back.",
+  "zh-CN": "40 级及以上的怪物可掉落永恒石。对物品使用可保存其印记；/legacy imprints 列出印记，/legacy restore 可将其中一个恢复。"
+ },
+ "Rarer than a Divine Orb": {
+  "ru": "Rarer than a Divine Orb",
+  "zh-CN": "比神圣石更稀有"
+ },
+ "How many times rarer than a Divine Orb an Eternal Orb is.": {
+  "ru": "How many times rarer than a Divine Orb an Eternal Orb is.",
+  "zh-CN": "永恒石比神圣石稀有多少倍。"
+ },
+ "Labyrinth enchantments": {
+  "ru": "Labyrinth enchantments",
+  "zh-CN": "迷宫附魔"
+ },
+ "Enchant currency drops": {
+  "ru": "Enchant currency drops",
+  "zh-CN": "附魔通货掉落"
+ },
+ "Monsters can drop the Enchant currency. Use it on a helmet, gloves, boots or a belt for a random Labyrinth enchantment, which replaces the one it has.": {
+  "ru": "Monsters can drop the Enchant currency. Use it on a helmet, gloves, boots or a belt for a random Labyrinth enchantment, which replaces the one it has.",
+  "zh-CN": "怪物可掉落附魔通货。对头盔、手套、靴子或腰带使用可获得一条随机迷宫附魔，并替换其原有附魔。"
+ },
+ "Drop weight": {
+  "ru": "Drop weight",
+  "zh-CN": "掉落权重"
+ },
+ "How often it drops beside the other currency: a Divine Orb is 1, an Exalted Orb 2, a Regal Orb 20, a Chaos Orb 40.": {
+  "ru": "How often it drops beside the other currency: a Divine Orb is 1, an Exalted Orb 2, a Regal Orb 20, a Chaos Orb 40.",
+  "zh-CN": "相对其他通货掉落多频繁：神圣石为 1，崇高石 2，华丽石 20，混沌石 40。"
+ },
+ "Normal Labyrinth": {
+  "ru": "Normal Labyrinth",
+  "zh-CN": "普通迷宫"
+ },
+ "Cruel Labyrinth": {
+  "ru": "Cruel Labyrinth",
+  "zh-CN": "残酷迷宫"
+ },
+ "Merciless Labyrinth": {
+  "ru": "Merciless Labyrinth",
+  "zh-CN": "无情迷宫"
+ },
+ "Eternal Labyrinth": {
+  "ru": "Eternal Labyrinth",
+  "zh-CN": "永恒迷宫"
+ },
+ "Enchantment tier": {
+  "ru": "Enchantment tier",
+  "zh-CN": "附魔阶位"
+ },
+ "Which Labyrinth's enchantments the currency gives. Helmets have only Merciless and Eternal ones.": {
+  "ru": "Which Labyrinth's enchantments the currency gives. Helmets have only Merciless and Eternal ones.",
+  "zh-CN": "该通货给出哪个迷宫的附魔。头盔只有无情与永恒迷宫的附魔。"
+ },
+ "Helmet enchantments change skills": {
+  "ru": "Helmet enchantments change skills",
+  "zh-CN": "头盔附魔改变技能"
+ },
+ "An enchantment that names a skill (40% increased Fireball Damage) is applied to that skill through the game's own table of skill-specific stats. Off: such enchantments are shown but do nothing.": {
+  "ru": "An enchantment that names a skill (40% increased Fireball Damage) is applied to that skill through the game's own table of skill-specific stats. Off: such enchantments are shown but do nothing.",
+  "zh-CN": "点名某个技能的附魔（如「火球伤害提高 40%」）会通过游戏自带的技能专属属性表作用于该技能。关闭：此类附魔仅显示但不生效。"
+ },
+ "Only in the Labyrinth": {
+  "ru": "Only in the Labyrinth",
+  "zh-CN": "仅限迷宫内"
+ },
+ "Enchants drop only in the Labyrinth: from its monsters, and from its chests (below).": {
+  "ru": "Enchants drop only in the Labyrinth: from its monsters, and from its chests (below).",
+  "zh-CN": "附魔通货只在迷宫内掉落：来自其怪物与宝箱（见下）。"
+ },
+ "Labyrinth chests: 1 in": {
+  "ru": "Labyrinth chests: 1 in",
+  "zh-CN": "迷宫宝箱：每"
+ },
+ "How many of the Labyrinth's chests hold one Enchant, as 1 in this many.": {
+  "ru": "How many of the Labyrinth's chests hold one Enchant, as 1 in this many.",
+  "zh-CN": "迷宫宝箱中有多少个含有一条附魔通货，表示为每 N 个中有 1 个。"
+ },
+ "Labyrinth Enchantment Orbs (drop only after Act 6 / Cruel Labyrinth and above) that add helmet, glove, boot, or belt enchantments.": {
+  "ru": "Labyrinth Enchantment Orbs (drop only after Act 6 / Cruel Labyrinth and above) that add helmet, glove, boot, or belt enchantments.",
+  "zh-CN": "迷宫附魔宝珠（仅在第 6 幕／残酷迷宫及以上掉落），可添加头盔、手套、靴子或腰带的附魔。"
+ },
+ "Alternate quality gems": {
+  "ru": "Alternate quality gems",
+  "zh-CN": "异质宝石"
+ },
+ "Anomalous, Divergent and Phantasmal gems as they were in 3.22. The gem's tooltip cannot show the alternate quality line: chat tells you when one drops and /legacy gems lists the ones you have.": {
+  "ru": "Anomalous, Divergent and Phantasmal gems as they were in 3.22. The gem's tooltip cannot show the alternate quality line: chat tells you when one drops and /legacy gems lists the ones you have.",
+  "zh-CN": "异常、歧变与幻影宝石，保持 3.22 版本的样子。宝石提示框无法显示异质品质行：掉落时聊天会提示，/legacy gems 可列出你已有的。"
+ },
+ "Drop from any monster": {
+  "ru": "Drop from any monster",
+  "zh-CN": "从任意怪物掉落"
+ },
+ "Off: only unique monsters drop them.": {
+  "ru": "Off: only unique monsters drop them.",
+  "zh-CN": "关闭：仅传奇怪物掉落。"
+ },
+ "Share of gem drops": {
+  "ru": "Share of gem drops",
+  "zh-CN": "宝石掉落占比"
+ },
+ "For every gem a monster would drop, the chance of an alternate quality gem as well.": {
+  "ru": "For every gem a monster would drop, the chance of an alternate quality gem as well.",
+  "zh-CN": "怪物每掉落一颗宝石时，同时掉落异质宝石的几率。"
+ },
+ "Unique monsters: extra chance": {
+  "ru": "Unique monsters: extra chance",
+  "zh-CN": "传奇怪物：额外几率"
+ },
+ "The chance a unique monster drops one, on top of the share above.": {
+  "ru": "The chance a unique monster drops one, on top of the share above.",
+  "zh-CN": "传奇怪物掉落异质宝石的几率，叠加在上述占比之上。"
+ },
+ "Quality of a dropped gem": {
+  "ru": "Quality of a dropped gem",
+  "zh-CN": "掉落宝石的品质"
+ },
+ "Regrading Lens drop weight": {
+  "ru": "Regrading Lens drop weight",
+  "zh-CN": "品质重铸透镜掉落权重"
+ },
+ "Prime (skill gems) and Secondary (support gems) Regrading Lenses change a gem's quality type to another one. Each drops with this weight: a Divine Orb is 1. 0: they do not drop.": {
+  "ru": "Prime (skill gems) and Secondary (support gems) Regrading Lenses change a gem's quality type to another one. Each drops with this weight: a Divine Orb is 1. 0: they do not drop.",
+  "zh-CN": "主要（技能宝石）与次要（辅助宝石）品质重铸透镜可将宝石的品质类型改为另一种。各自的掉落权重如下：神圣石为 1。0：不掉落。"
+ },
+ "Show the quality type as an influence": {
+  "ru": "Show the quality type as an influence",
+  "zh-CN": "以势力外观显示品质类型"
+ },
+ "The gem's tooltip cannot show its alternate quality, so the gem carries an influence to tell it apart: Anomalous is Shaper, Divergent is Elder, Phantasmal is Crusader. Type /legacy gems to update gems you already have in your backpack.": {
+  "ru": "The gem's tooltip cannot show its alternate quality, so the gem carries an influence to tell it apart: Anomalous is Shaper, Divergent is Elder, Phantasmal is Crusader. Type /legacy gems to update gems you already have in your backpack.",
+  "zh-CN": "宝石提示框无法显示其异质品质，因此宝石带有一种势力以示区别：异常为塑界者，歧变为裂界者，幻影为十字军。输入 /legacy gems 可更新背包中已有的宝石。"
+ },
+ "Anomalous, Divergent, and Phantasmal alternate-quality gems (3.22 pools) and Regrading Lenses. Each gem shows its quality type and effect directly in its item note (and in /exciting gems).": {
+  "ru": "Anomalous, Divergent, and Phantasmal alternate-quality gems (3.22 pools) and Regrading Lenses. Each gem shows its quality type and effect directly in its item note (and in /exciting gems).",
+  "zh-CN": "异常、歧变与幻影异质宝石（3.22 词缀池）以及品质重铸透镜。每颗宝石直接在物品说明（及 /exciting gems）中显示其品质类型与效果。"
+ },
+ "A chat line when one of this mod's items drops or is used.": {
+  "ru": "A chat line when one of this mod's items drops or is used.",
+  "zh-CN": "当本模组的物品掉落或被使用时在聊天中显示一行提示。"
+ },
+ "Test commands": {
+  "ru": "Test commands",
+  "zh-CN": "测试命令"
+ },
+ "/legacy give ... puts this mod's items on the ground for testing.": {
+  "ru": "/legacy give ... puts this mod's items on the ground for testing.",
+  "zh-CN": "/legacy give ... 将本模组的物品放到地面上以供测试。"
+ },
+ "Crafting orbs": {
+  "ru": "Crafting orbs",
+  "zh-CN": "制作宝珠"
+ },
+ "Twenty-three currencies of this mod's own (content/craftorbs.json). Each drop chance is 1 in that many normal monsters; magic monsters are 3 times as likely, rare 6, unique 10; 0: never. For scale, a Divine Orb is about 1 in 148,000 with Loot Rework's defaults.": {
+  "ru": "Twenty-three currencies of this mod's own (content/craftorbs.json). Each drop chance is 1 in that many normal monsters; magic monsters are 3 times as likely, rare 6, unique 10; 0: never. For scale, a Divine Orb is about 1 in 148,000 with Loot Rework's defaults.",
+  "zh-CN": "本模组自带的二十三种通货（content/craftorbs.json）。每种掉落几率为每 N 个普通怪物中 1 个；魔法怪物为 3 倍，稀有 6 倍，传奇 10 倍；0：从不。作为参考，在 Loot Rework 默认设置下神圣石约为 1/148000。"
+ },
+ "Crafting orbs drop and work": {
+  "ru": "Crafting orbs drop and work",
+  "zh-CN": "制作宝珠掉落并生效"
+ },
+ "Also corrupted and mirrored items": {
+  "ru": "Also corrupted and mirrored items",
+  "zh-CN": "也包含腐化与镜像物品"
+ },
+ "Flawless Prism drop chance: 1 in": {
+  "ru": "Flawless Prism drop chance: 1 in",
+  "zh-CN": "无瑕棱镜掉落几率：每"
+ },
+ "Sets the quality of an item or a gem to a value between the two below.": {
+  "ru": "Sets the quality of an item or a gem to a value between the two below.",
+  "zh-CN": "将物品或宝石的品质设为以下两个值之间的数值。"
+ },
+ "Flawless Prism: lowest quality": {
+  "ru": "Flawless Prism: lowest quality",
+  "zh-CN": "无瑕棱镜：最低品质"
+ },
+ "Flawless Prism: highest quality": {
+  "ru": "Flawless Prism: highest quality",
+  "zh-CN": "无瑕棱镜：最高品质"
+ },
+ "Flawless Prism never lowers quality": {
+  "ru": "Flawless Prism never lowers quality",
+  "zh-CN": "无瑕棱镜永不降低品质"
+ },
+ "On: the roll is always above the quality the item has. Off: a plain roll between the two values.": {
+  "ru": "On: the roll is always above the quality the item has. Off: a plain roll between the two values.",
+  "zh-CN": "开启：掷出的值始终高于物品当前品质。关闭：在两个值之间普通掷骰。"
+ },
+ "Prefix Tuning Orb drop chance: 1 in": {
+  "ru": "Prefix Tuning Orb drop chance: 1 in",
+  "zh-CN": "前缀调谐石掉落几率：每"
+ },
+ "One random prefix that comes in tiers gets another tier, higher or lower. Essence, crafted and fractured modifiers are never chosen.": {
+  "ru": "One random prefix that comes in tiers gets another tier, higher or lower. Essence, crafted and fractured modifiers are never chosen.",
+  "zh-CN": "一条随机的分阶前缀会获得另一阶（更高或更低）。精华、工艺与破裂词缀永不被选中。"
+ },
+ "Suffix Tuning Orb drop chance: 1 in": {
+  "ru": "Suffix Tuning Orb drop chance: 1 in",
+  "zh-CN": "后缀调谐石掉落几率：每"
+ },
+ "Tuning Orbs keep to the item's level": {
+  "ru": "Tuning Orbs keep to the item's level",
+  "zh-CN": "调谐石遵循物品等级"
+ },
+ "On: only tiers the item's level allows. Off: any tier.": {
+  "ru": "On: only tiers the item's level allows. Off: any tier.",
+  "zh-CN": "开启：只取物品等级允许的阶位。关闭：任意阶位。"
+ },
+ "Tuning Orbs pick tiers by their rarity": {
+  "ru": "Tuning Orbs pick tiers by their rarity",
+  "zh-CN": "调谐石按稀有度选取阶位"
+ },
+ "Off: every other tier is as likely as the next. On: common (low) tiers are more likely, as when the game rolls a modifier.": {
+  "ru": "Off: every other tier is as likely as the next. On: common (low) tiers are more likely, as when the game rolls a modifier.",
+  "zh-CN": "关闭：每一阶与下一阶等概率。开启：常见（低）阶更可能出现，如同游戏掷词缀时一样。"
+ },
+ "Shard of Entropy drop chance: 1 in": {
+  "ru": "Shard of Entropy drop chance: 1 in",
+  "zh-CN": "熵之碎片掉落几率：每"
+ },
+ "Every modifier that comes in tiers gets a random tier the item's level allows, the best as likely as the worst.": {
+  "ru": "Every modifier that comes in tiers gets a random tier the item's level allows, the best as likely as the worst.",
+  "zh-CN": "每条分阶词缀都获得一个物品等级允许的随机阶位，最高阶与最低阶等概率。"
+ },
+ "Shard of Entropy corrupts the item": {
+  "ru": "Shard of Entropy corrupts the item",
+  "zh-CN": "熵之碎片会腐化物品"
+ },
+ "Orb of Culling drop chance: 1 in": {
+  "ru": "Orb of Culling drop chance: 1 in",
+  "zh-CN": "剔除之石掉落几率：每"
+ },
+ "Removes the modifier furthest below its best tier (a random one of them on a tie).": {
+  "ru": "Removes the modifier furthest below its best tier (a random one of them on a tie).",
+  "zh-CN": "移除距离其最高阶最远的那条词缀（并列时随机选一条）。"
+ },
+ "Orb of Enshrinement drop chance: 1 in": {
+  "ru": "Orb of Enshrinement drop chance: 1 in",
+  "zh-CN": "封存之石掉落几率：每"
+ },
+ "One random prefix or suffix of a rare item becomes an implicit, which frees its place for another modifier.": {
+  "ru": "One random prefix or suffix of a rare item becomes an implicit, which frees its place for another modifier.",
+  "zh-CN": "稀有物品的一条随机前缀或后缀变为固定词缀，从而空出位置容纳另一条词缀。"
+ },
+ "Orb of Enshrinement: most implicits an item may end with": {
+  "ru": "Orb of Enshrinement: most implicits an item may end with",
+  "zh-CN": "封存之石：物品最终可拥有的最多固定词缀数"
+ },
+ "Orb of Transposition drop chance: 1 in": {
+  "ru": "Orb of Transposition drop chance: 1 in",
+  "zh-CN": "置换之石掉落几率：每"
+ },
+ "One random prefix of a rare becomes a suffix of its kind (sharing a tag where one exists, as far below its best tier as the old one was), and one random suffix becomes a prefix the same way.": {
+  "ru": "One random prefix of a rare becomes a suffix of its kind (sharing a tag where one exists, as far below its best tier as the old one was), and one random suffix becomes a prefix the same way.",
+  "zh-CN": "稀有物品的一条随机前缀变为同类的后缀（存在标签时共享标签，其低于最高阶的程度与原词缀相同），一条随机后缀也以同样方式变为前缀。"
+ },
+ "Orb of Crystallization drop chance: 1 in": {
+  "ru": "Orb of Crystallization drop chance: 1 in",
+  "zh-CN": "结晶之石掉落几率：每"
+ },
+ "A random modifier leaves a rare item and comes back as a corrupted Crimson, Viridian or Cobalt Jewel holding only that modifier.": {
+  "ru": "A random modifier leaves a rare item and comes back as a corrupted Crimson, Viridian or Cobalt Jewel holding only that modifier.",
+  "zh-CN": "一条随机词缀离开稀有物品，变为一颗仅含该词缀的腐化深红、翠绿或钴蓝珠宝。"
+ },
+ "Orb of Crystallization: modifiers the item needs": {
+  "ru": "Orb of Crystallization: modifiers the item needs",
+  "zh-CN": "结晶之石：物品所需的词缀数"
+ },
+ "Orb of Crystallization destroys an item left with fewer": {
+  "ru": "Orb of Crystallization destroys an item left with fewer",
+  "zh-CN": "结晶之石会摧毁词缀不足的物品"
+ },
+ "On: an item left with fewer modifiers than the number above shatters. Off: it stays.": {
+  "ru": "On: an item left with fewer modifiers than the number above shatters. Off: it stays.",
+  "zh-CN": "开启：剩余词缀少于上述数值的物品会碎裂。关闭：物品保留。"
+ },
+ "Sculptor's Chisel of Delirium drop chance: 1 in": {
+  "ru": "Sculptor's Chisel of Delirium drop chance: 1 in",
+  "zh-CN": "惊悸迷雾雕凿石掉落几率：每"
+ },
+ "A rare Cluster Jewel gets one more notable and more small passives.": {
+  "ru": "A rare Cluster Jewel gets one more notable and more small passives.",
+  "zh-CN": "一颗稀有星团珠宝获得一个额外核心天赋和更多小型天赋。"
+ },
+ "Sculptor's Chisel: small passives added": {
+  "ru": "Sculptor's Chisel: small passives added",
+  "zh-CN": "雕凿石：增加的小型天赋数"
+ },
+ "Also how far past the base's own most the jewel may go.": {
+  "ru": "Also how far past the base's own most the jewel may go.",
+  "zh-CN": "也决定珠宝可超出其基底自身上限多少。"
+ },
+ "Sculptor's Chisel: most notables on a Large Cluster Jewel": {
+  "ru": "Sculptor's Chisel: most notables on a Large Cluster Jewel",
+  "zh-CN": "雕凿石：大型星团珠宝的核心天赋上限"
+ },
+ "Sculptor's Chisel: most notables on a Medium Cluster Jewel": {
+  "ru": "Sculptor's Chisel: most notables on a Medium Cluster Jewel",
+  "zh-CN": "雕凿石：中型星团珠宝的核心天赋上限"
+ },
+ "Sculptor's Chisel: most notables on a Small Cluster Jewel": {
+  "ru": "Sculptor's Chisel: most notables on a Small Cluster Jewel",
+  "zh-CN": "雕凿石：小型星团珠宝的核心天赋上限"
+ },
+ "Crucible's Ash drop chance: 1 in": {
+  "ru": "Crucible's Ash drop chance: 1 in",
+  "zh-CN": "熔炉之灰掉落几率：每"
+ },
+ "A weapon's or armour piece's base becomes the next one up of its kind (same class, same attribute kind, same size), keeping modifiers, sockets and links.": {
+  "ru": "A weapon's or armour piece's base becomes the next one up of its kind (same class, same attribute kind, same size), keeping modifiers, sockets and links.",
+  "zh-CN": "武器或护甲的基底变为同类中更高一级（同类别、同属性种类、同尺寸），并保留词缀、插槽与连接。"
+ },
+ "Crucible's Ash also on influenced, synthesised and fractured items": {
+  "ru": "Crucible's Ash also on influenced, synthesised and fractured items",
+  "zh-CN": "熔炉之灰也可用于带势力、合成与破裂的物品"
+ },
+ "Eldritch Overclock drop chance: 1 in": {
+  "ru": "Eldritch Overclock drop chance: 1 in",
+  "zh-CN": "邪魔超频石掉落几率：每"
+ },
+ "Searing Exarch and Eater of Worlds implicits go up tiers; the item gets a curse implicit and one of its modifiers turns negative. Once per item.": {
+  "ru": "Searing Exarch and Eater of Worlds implicits go up tiers; the item gets a curse implicit and one of its modifiers turns negative. Once per item.",
+  "zh-CN": "焚界者与灭界者的固定词缀提升阶位；物品获得一条诅咒固定词缀，且其中一条词缀变为负值。每件物品仅限一次。"
+ },
+ "Eldritch Overclock: tiers gained": {
+  "ru": "Eldritch Overclock: tiers gained",
+  "zh-CN": "邪魔超频石：提升的阶位数"
+ },
+ "Eldritch Overclock: stronger per tier past the game's highest (%)": {
+  "ru": "Eldritch Overclock: stronger per tier past the game's highest (%)",
+  "zh-CN": "邪魔超频石：超出游戏最高阶后每阶增强（%）"
+ },
+ "The game has six tiers. Each tier the orb would go past the sixth makes the implicit this much stronger instead.": {
+  "ru": "The game has six tiers. Each tier the orb would go past the sixth makes the implicit this much stronger instead.",
+  "zh-CN": "游戏共有六阶。宝珠每超出第六阶一阶，固定词缀就增强相应幅度。"
+ },
+ "Eldritch Overclock: the flipped modifier's size (%)": {
+  "ru": "Eldritch Overclock: the flipped modifier's size (%)",
+  "zh-CN": "邪魔超频石：被翻转词缀的幅度（%）"
+ },
+ "One random modifier becomes this much of itself, negative. 0: none.": {
+  "ru": "One random modifier becomes this much of itself, negative. 0: none.",
+  "zh-CN": "一条随机词缀变为自身数值的该倍数，取负值。0：无。"
+ },
+ "Eldritch Overclock adds a curse implicit": {
+  "ru": "Eldritch Overclock adds a curse implicit",
+  "zh-CN": "邪魔超频石添加诅咒固定词缀"
+ },
+ "Eldritch Overclock: 1 in this many Eldritch bosses": {
+  "ru": "Eldritch Overclock: 1 in this many Eldritch bosses",
+  "zh-CN": "邪魔超频石：每 N 个邪魔首领中 1 个"
+ },
+ "Dropped outright by the bosses named below; 0: never.": {
+  "ru": "Dropped outright by the bosses named below; 0: never.",
+  "zh-CN": "由下列首领直接掉落；0：从不。"
+ },
+ "Eldritch bosses": {
+  "ru": "Eldritch bosses",
+  "zh-CN": "邪魔首领"
+ },
+ "Unique monsters whose name contains one of these.": {
+  "ru": "Unique monsters whose name contains one of these.",
+  "zh-CN": "名称包含这些字样之一的传奇怪物。"
+ },
+ "Endgame bosses": {
+  "ru": "Endgame bosses",
+  "zh-CN": "终局首领"
+ },
+ "Unique monsters whose name contains one of these: they can drop the Orb of Usurpation and the Orb of the Twin-Soul.": {
+  "ru": "Unique monsters whose name contains one of these: they can drop the Orb of Usurpation and the Orb of the Twin-Soul.",
+  "zh-CN": "名称包含这些字样之一的传奇怪物：它们可掉落篡位之石与双魂之石。"
+ },
+ "Orb of Usurpation drop chance: 1 in": {
+  "ru": "Orb of Usurpation drop chance: 1 in",
+  "zh-CN": "篡位之石掉落几率：每"
+ },
+ "Two uses: first on the rare to destroy, then on the rare of the same class that gets one of its modifiers.": {
+  "ru": "Two uses: first on the rare to destroy, then on the rare of the same class that gets one of its modifiers.",
+  "zh-CN": "两次使用：先用于要销毁的稀有物品，再用于同类、将获得其一条词缀的稀有物品。"
+ },
+ "Orb of Usurpation: 1 in this many endgame bosses": {
+  "ru": "Orb of Usurpation: 1 in this many endgame bosses",
+  "zh-CN": "篡位之石：每 N 个终局首领中 1 个"
+ },
+ "Orb of Usurpation: Elevated strength (%)": {
+  "ru": "Orb of Usurpation: Elevated strength (%)",
+  "zh-CN": "篡位之石：提升强度（%）"
+ },
+ "A stolen modifier that replaces another rises a tier; one already at its best tier becomes this much stronger than its best roll instead.": {
+  "ru": "A stolen modifier that replaces another rises a tier; one already at its best tier becomes this much stronger than its best roll instead.",
+  "zh-CN": "一条窃取词缀若替换了另一条，则提升一阶；若已处于最高阶，则比其最高掷值增强相应幅度。"
+ },
+ "Mote of Convergence drop chance: 1 in": {
+  "ru": "Mote of Convergence drop chance: 1 in",
+  "zh-CN": "汇聚微粒掉落几率：每"
+ },
+ "Two uses: first on the unique to destroy, then on a rare of the same class with an open prefix or suffix, which gets one of the unique's modifiers as a fractured one.": {
+  "ru": "Two uses: first on the unique to destroy, then on a rare of the same class with an open prefix or suffix, which gets one of the unique's modifiers as a fractured one.",
+  "zh-CN": "两次使用：先用于要销毁的传奇物品，再用于同类且有空余前缀或后缀的稀有物品，使其获得该传奇的一条词缀作为破裂词缀。"
+ },
+ "Mote of Convergence takes any modifier": {
+  "ru": "Mote of Convergence takes any modifier",
+  "zh-CN": "汇聚微粒可取任意词缀"
+ },
+ "Off: only modifiers made of stats ordinary prefixes and suffixes roll too (life, resistances, damage and the like), so no build-defining ones. On: every modifier of the unique.": {
+  "ru": "Off: only modifiers made of stats ordinary prefixes and suffixes roll too (life, resistances, damage and the like), so no build-defining ones. On: every modifier of the unique.",
+  "zh-CN": "关闭：只取普通前缀与后缀也会掷出的属性（生命、抗性、伤害之类），因此不会取决定流派的词缀。开启：传奇物品的任意词缀。"
+ },
+ "Mote of Convergence: modifiers it never takes": {
+  "ru": "Mote of Convergence: modifiers it never takes",
+  "zh-CN": "汇聚微粒：永不获取的词缀"
+ },
+ "Mods.dat Ids.": {
+  "ru": "Mods.dat Ids.",
+  "zh-CN": "Mods.dat 中的 ID。"
+ },
+ "Tincture of Severance drop chance: 1 in": {
+  "ru": "Tincture of Severance drop chance: 1 in",
+  "zh-CN": "断绝酊剂掉落几率：每"
+ },
+ "A rare with two influences loses one of them, with its modifiers, to a normal item of the same class in the inventory.": {
+  "ru": "A rare with two influences loses one of them, with its modifiers, to a normal item of the same class in the inventory.",
+  "zh-CN": "一件带两种势力的稀有物品会将其中一种势力及其词缀转移给背包中同类别的普通物品。"
+ },
+ "Orb of the Twin-Soul drop chance: 1 in": {
+  "ru": "Orb of the Twin-Soul drop chance: 1 in",
+  "zh-CN": "双魂之石掉落几率：每"
+ },
+ "A mirrored copy of a rare; the modifiers are split between the two and both are corrupted.": {
+  "ru": "A mirrored copy of a rare; the modifiers are split between the two and both are corrupted.",
+  "zh-CN": "生成稀有物品的镜像副本；词缀在两者之间分配，且两者均被腐化。"
+ },
+ "Orb of the Twin-Soul: 1 in this many endgame bosses": {
+  "ru": "Orb of the Twin-Soul: 1 in this many endgame bosses",
+  "zh-CN": "双魂之石：每 N 个终局首领中 1 个"
+ },
+ "Orb of the Twin-Soul: values of the split modifiers (%)": {
+  "ru": "Orb of the Twin-Soul: values of the split modifiers (%)",
+  "zh-CN": "双魂之石：分配后词缀的数值（%）"
+ },
+ "Vial of Symbiosis drop chance: 1 in": {
+  "ru": "Vial of Symbiosis drop chance: 1 in",
+  "zh-CN": "共生之瓶掉落几率：每"
+ },
+ "Seals an empty socket (it is removed) for an implicit by its colour. /exciting vial 3 chooses the third socket for the next one; otherwise the last empty socket.": {
+  "ru": "Seals an empty socket (it is removed) for an implicit by its colour. /exciting vial 3 chooses the third socket for the next one; otherwise the last empty socket.",
+  "zh-CN": "按其颜色封印一个空插槽（该插槽被移除）以获得固定词缀。/exciting vial 3 为下一次选择第 3 个插槽；否则选择最后一个空插槽。"
+ },
+ "Vial of Symbiosis: size of its bonuses (%)": {
+  "ru": "Vial of Symbiosis: size of its bonuses (%)",
+  "zh-CN": "共生之瓶：其加成幅度（%）"
+ },
+ "Vaal Resonator drop chance: 1 in": {
+  "ru": "Vaal Resonator drop chance: 1 in",
+  "zh-CN": "瓦尔共鸣器掉落几率：每"
+ },
+ "On a corrupted rare: takes Fossils from the inventory, rerolls the item by their rules and gives it a new Vaal implicit, or destroys it.": {
+  "ru": "On a corrupted rare: takes Fossils from the inventory, rerolls the item by their rules and gives it a new Vaal implicit, or destroys it.",
+  "zh-CN": "对腐化稀有物品使用：从背包取用化石，按其规则重铸物品并赋予新的瓦尔固定词缀，或将其摧毁。"
+ },
+ "Vaal Resonator: different Fossils it needs": {
+  "ru": "Vaal Resonator: different Fossils it needs",
+  "zh-CN": "瓦尔共鸣器：所需的化石种类数"
+ },
+ "Vaal Resonator: chance to destroy the item (%)": {
+  "ru": "Vaal Resonator: chance to destroy the item (%)",
+  "zh-CN": "瓦尔共鸣器：摧毁物品的几率（%）"
+ },
+ "Scribe's Chisel drop chance: 1 in": {
+  "ru": "Scribe's Chisel drop chance: 1 in",
+  "zh-CN": "抄写员凿子掉落几率：每"
+ },
+ "Locks an item to a modifier tag: the next currency used on it must add, remove or reroll a modifier with that tag. /exciting chisel fire chooses the tag for the next one; otherwise a random tag of the item's modifiers.": {
+  "ru": "Locks an item to a modifier tag: the next currency used on it must add, remove or reroll a modifier with that tag. /exciting chisel fire chooses the tag for the next one; otherwise a random tag of the item's modifiers.",
+  "zh-CN": "将物品锁定到某个词缀标签：下一次对其使用的通货必须添加、移除或重铸带该标签的词缀。/exciting chisel fire 为下一次选择标签；否则随机选取物品词缀的一个标签。"
+ },
+ "Compass of Heresy drop chance: 1 in": {
+  "ru": "Compass of Heresy drop chance: 1 in",
+  "zh-CN": "异端罗盘掉落几率：每"
+ },
+ "Inverts the downside of one allocated Atlas keystone for the next maps. /exciting heresy <keystone> chooses it. Needs the local server build's Atlas hook.": {
+  "ru": "Inverts the downside of one allocated Atlas keystone for the next maps. /exciting heresy <keystone> chooses it. Needs the local server build's Atlas hook.",
+  "zh-CN": "在接下来的地图中反转一个已分配的图鉴基石天赋的负面效果。/exciting heresy <keystone> 可进行选择。需要本地服务器版本的图鉴钩子。"
+ },
+ "Compass of Heresy: maps a Compass lasts": {
+  "ru": "Compass of Heresy: maps a Compass lasts",
+  "zh-CN": "异端罗盘：单个罗盘持续的地图数"
+ },
+ "Compasses on the same keystone add up; one on another keystone replaces what was left.": {
+  "ru": "Compasses on the same keystone add up; one on another keystone replaces what was left.",
+  "zh-CN": "同一基石天赋上的罗盘会叠加；用在另一基石天赋上的会替换其剩余效果。"
+ },
+ "Compass of Heresy: rare monsters more likely Possessed (%)": {
+  "ru": "Compass of Heresy: rare monsters more likely Possessed (%)",
+  "zh-CN": "异端罗盘：稀有怪物更易被附身（%）"
+ },
+ "Applied to the map's own chance.": {
+  "ru": "Applied to the map's own chance.",
+  "zh-CN": "叠加到地图自身的几率上。"
+ },
+ "Compass of Heresy: Possessed chance in a map that has none (%)": {
+  "ru": "Compass of Heresy: Possessed chance in a map that has none (%)",
+  "zh-CN": "异端罗盘：本无附身几率的地图中的附身几率（%）"
+ },
+ "Compass of Heresy: the inversions": {
+  "ru": "Compass of Heresy: the inversions",
+  "zh-CN": "异端罗盘：反转内容"
+ },
+ "One keystone per line: its name, a colon, then the stats of its node while inverted (stat=value, 0 takes the stat away). A keystone not listed cannot be inverted.": {
+  "ru": "One keystone per line: its name, a colon, then the stats of its node while inverted (stat=value, 0 takes the stat away). A keystone not listed cannot be inverted.",
+  "zh-CN": "每行一个基石天赋：其名称、一个冒号，然后是反转后该节点的属性（属性=数值，0 表示移除该属性）。未列出的基石天赋无法反转。"
+ },
+ "Cartographer's Pendulum drop chance: 1 in": {
+  "ru": "Cartographer's Pendulum drop chance: 1 in",
+  "zh-CN": "制图师钟摆掉落几率：每"
+ },
+ "Only from monsters of the level below or higher. On a rare map: its modifiers grow and Atlas Notables have more effect in it.": {
+  "ru": "Only from monsters of the level below or higher. On a rare map: its modifiers grow and Atlas Notables have more effect in it.",
+  "zh-CN": "仅从等级不低于此值的怪物掉落。对稀有地图：其词缀成长，图鉴核心天赋在其中效果更强。"
+ },
+ "Cartographer's Pendulum: monster level it drops from": {
+  "ru": "Cartographer's Pendulum: monster level it drops from",
+  "zh-CN": "制图师钟摆：掉落所需怪物等级"
+ },
+ "83 is a tier 16 map.": {
+  "ru": "83 is a tier 16 map.",
+  "zh-CN": "83 为 16 阶地图。"
+ },
+ "Cartographer's Pendulum: 1 in this many unique monsters of that level": {
+  "ru": "Cartographer's Pendulum: 1 in this many unique monsters of that level",
+  "zh-CN": "制图师钟摆：该等级下每 N 个传奇怪物中 1 个"
+ },
+ "Cartographer's Pendulum: 1 in this many unique monsters of the areas below": {
+  "ru": "Cartographer's Pendulum: 1 in this many unique monsters of the areas below",
+  "zh-CN": "制图师钟摆：下列区域中每 N 个传奇怪物中 1 个"
+ },
+ "Cartographer's Pendulum: areas where it drops far more often": {
+  "ru": "Cartographer's Pendulum: areas where it drops far more often",
+  "zh-CN": "制图师钟摆：掉落率高得多的区域"
+ },
+ "Parts of WorldAreas ids: the Hall of Grandmasters to start.": {
+  "ru": "Parts of WorldAreas ids: the Hall of Grandmasters to start.",
+  "zh-CN": "WorldAreas ID 的片段：从宗师大厅开始。"
+ },
+ "Cartographer's Pendulum: 1 in this many unique monsters of a tier 17 map": {
+  "ru": "Cartographer's Pendulum: 1 in this many unique monsters of a tier 17 map",
+  "zh-CN": "制图师钟摆：17 阶地图中每 N 个传奇怪物中 1 个"
+ },
+ "1: always.": {
+  "ru": "1: always.",
+  "zh-CN": "1：始终掉落。"
+ },
+ "Cartographer's Pendulum: the tier 17 maps": {
+  "ru": "Cartographer's Pendulum: the tier 17 maps",
+  "zh-CN": "制图师钟摆：17 阶地图"
+ },
+ "WorldAreas ids.": {
+  "ru": "WorldAreas ids.",
+  "zh-CN": "WorldAreas 的 ID。"
+ },
+ "Cartographer's Pendulum: least more effect of Atlas Notables (%)": {
+  "ru": "Cartographer's Pendulum: least more effect of Atlas Notables (%)",
+  "zh-CN": "制图师钟摆：图鉴核心天赋最少增强（%）"
+ },
+ "Cartographer's Pendulum: most more effect of Atlas Notables (%)": {
+  "ru": "Cartographer's Pendulum: most more effect of Atlas Notables (%)",
+  "zh-CN": "制图师钟摆：图鉴核心天赋最多增强（%）"
+ },
+ "Cartographer's Pendulum: the map's modifiers become this much (%)": {
+  "ru": "Cartographer's Pendulum: the map's modifiers become this much (%)",
+  "zh-CN": "制图师钟摆：地图词缀变为原来的（%）"
+ },
+ "Blueprint of the Forged drop chance: 1 in": {
+  "ru": "Blueprint of the Forged drop chance: 1 in",
+  "zh-CN": "伪造蓝图掉落几率：每"
+ },
+ "It drops only from monsters inside a Heist, and works anywhere. A unique becomes a Twisted Replica: the same unique with some of its lines twisted (another element with its ailment, aura and herald; another defence, charge, weapon, support gem, keystone, granted skill ... about 3,500 twists of 1,500 modifiers, twistedmods.json), sometimes a build-defining modifier borrowed from another unique of its class, and wider roll ranges.": {
+  "ru": "It drops only from monsters inside a Heist, and works anywhere. A unique becomes a Twisted Replica: the same unique with some of its lines twisted (another element with its ailment, aura and herald; another defence, charge, weapon, support gem, keystone, granted skill ... about 3,500 twists of 1,500 modifiers, twistedmods.json), sometimes a build-defining modifier borrowed from another unique of its class, and wider roll ranges.",
+  "zh-CN": "它只从夺宝奇兵内的怪物掉落，且可在任意地点使用。一件传奇变为扭曲复制品：同一传奇的部分词条被扭曲（换成另一种元素及其异常、光环与先驱；换另一种防御、充能球、武器、辅助宝石、基石天赋、授予技能……1500 条词缀约 3500 种扭曲，见 twistedmods.json），有时会借用同类另一传奇的决定流派词缀，且掷骰范围更宽。"
+ },
+ "Blueprint of the Forged: a Twisted Replica's look": {
+  "ru": "Blueprint of the Forged: a Twisted Replica's look",
+  "zh-CN": "伪造蓝图：扭曲复制品的外观"
+ },
+ "A foil effect, the shimmer the game gives relic uniques. twisted: this mod's own foil, sickly green into purple (content/twistedfoil.json); the Amethyst foil where the game data lacks it. A foil's name gives that foil. A foil's name gives that foil. elder or shaper gives that influence's item background instead, and the item then counts as having that influence. none: no mark.": {
+  "ru": "A foil effect, the shimmer the game gives relic uniques. twisted: this mod's own foil, sickly green into purple (content/twistedfoil.json); the Amethyst foil where the game data lacks it. A foil's name gives that foil. A foil's name gives that foil. elder or shaper gives that influence's item background instead, and the item then counts as having that influence. none: no mark.",
+  "zh-CN": "箔光效果，即游戏赋予遗物传奇物品的光泽。twisted：本模组自带的箔光，病态绿过渡到紫（content/twistedfoil.json）；游戏数据缺失时使用紫水晶箔光。写出箔光名称即采用该箔光。写出箔光名称即采用该箔光。elder 或 shaper 则改为该势力的物品背景，且物品视为具有该势力。none：无标记。"
+ },
+ "Blueprint of the Forged: chance of each twist (%)": {
+  "ru": "Blueprint of the Forged: chance of each twist (%)",
+  "zh-CN": "伪造蓝图：每种扭曲的几率（%）"
+ },
+ "The first twist rolls at the first percent, the second at the next only if the first came, and so on; the last percent repeats. 100,30,10,1: always one, 30% a second, 10% a third, 1% a fourth, 1% each after that.": {
+  "ru": "The first twist rolls at the first percent, the second at the next only if the first came, and so on; the last percent repeats. 100,30,10,1: always one, 30% a second, 10% a third, 1% a fourth, 1% each after that.",
+  "zh-CN": "第一次扭曲按第一个百分比掷骰，第二次仅在第一次成功时按下一个百分比掷骰，依此类推；最后一个百分比重复。100,30,10,1：始终一条，30% 两条，10% 三条，1% 四条，其后每条 1%。"
+ },
+ "Blueprint of the Forged: replaced modifier ranges wider by (%)": {
+  "ru": "Blueprint of the Forged: replaced modifier ranges wider by (%)",
+  "zh-CN": "伪造蓝图：被替换词缀的范围加宽（%）"
+ },
+ "Each replaced/twisted modifier's low end goes that much lower and its high end that much higher. Untouched original lines keep their normal ranges.": {
+  "ru": "Each replaced/twisted modifier's low end goes that much lower and its high end that much higher. Untouched original lines keep their normal ranges.",
+  "zh-CN": "每条被替换／扭曲词缀的下限降低相应幅度，上限提高相应幅度。未改动的原始词条保留正常范围。"
+ },
+ "Blueprint of the Forged: random uncurated borrow chance (%)": {
+  "ru": "Blueprint of the Forged: random uncurated borrow chance (%)",
+  "zh-CN": "伪造蓝图：随机未筛选借用的几率（%）"
+ },
+ "Default 0 (off): borrowed unique modifiers are curated per unique as their rarest weighted chase outcome in uniquetwists.json. Set above 0 only if you also want extra random same-class borrows during normal twists.": {
+  "ru": "Default 0 (off): borrowed unique modifiers are curated per unique as their rarest weighted chase outcome in uniquetwists.json. Set above 0 only if you also want extra random same-class borrows during normal twists.",
+  "zh-CN": "默认 0（关闭）：借用的传奇词缀在 uniquetwists.json 中按每件传奇物品精选为其最稀有的加权追求结果。仅当你还想在正常扭曲时额外随机借用同类词缀时，才设为大于 0。"
+ },
+ "Blueprint of the Forged: twists the server's code does not name": {
+  "ru": "Blueprint of the Forged: twists the server's code does not name",
+  "zh-CN": "伪造蓝图：服务器代码未命名的扭曲"
+ },
+ "Off: only twists whose stats the server's code or data names (about 1,700 of 3,500), so each line surely does something. On: every twist whose line the game can show; some may only show.": {
+  "ru": "Off: only twists whose stats the server's code or data names (about 1,700 of 3,500), so each line surely does something. On: every twist whose line the game can show; some may only show.",
+  "zh-CN": "关闭：仅服务器代码或数据命名了属性的扭曲（约 3500 中的 1700），因此每条词条必定生效。开启：游戏能显示的每条扭曲；有些可能仅供显示。"
+ },
+ "Blueprint of the Forged: how many best-fitting modifiers it borrows from": {
+  "ru": "Blueprint of the Forged: how many best-fitting modifiers it borrows from",
+  "zh-CN": "伪造蓝图：从多少条最贴合的词缀中借用"
+ },
+ "Small: always close to the unique's theme. Large: wilder.": {
+  "ru": "Small: always close to the unique's theme. Large: wilder.",
+  "zh-CN": "小：始终贴近该传奇物品的主题。大：更为狂野。"
+ },
+ "Twisted Replica: special unique-specific rare outcome chance (%)": {
+  "ru": "Twisted Replica: special unique-specific rare outcome chance (%)",
+  "zh-CN": "扭曲复制品：传奇专属特殊稀有结果几率（%）"
+ },
+ "Every unique has 2 special thematic rare twisted outcomes (including signature mods such as Original Sin's nearby zero resistance or elemental-to-chaos conversion). 0: disabled.": {
+  "ru": "Every unique has 2 special thematic rare twisted outcomes (including signature mods such as Original Sin's nearby zero resistance or elemental-to-chaos conversion). 0: disabled.",
+  "zh-CN": "每件传奇都有 2 个特殊的主题稀有扭曲结果（含标志性词缀，如原罪的附近敌人抗性归零或元素转混沌）。0：禁用。"
+ },
+ "Grand Heist Curios: Twisted Replica chance in unique cases (%)": {
+  "ru": "Grand Heist Curios: Twisted Replica chance in unique cases (%)",
+  "zh-CN": "大型夺宝奇兵珍品：传奇柜中扭曲复制品几率（%）"
+ },
+ "Chance for Replica Unique or Heist Unique curio display cases at the end of a Grand Heist Blueprint wing to become a Twisted Replica. Never replaces trinkets, experimented bases, enchanted gear or currency.": {
+  "ru": "Chance for Replica Unique or Heist Unique curio display cases at the end of a Grand Heist Blueprint wing to become a Twisted Replica. Never replaces trinkets, experimented bases, enchanted gear or currency.",
+  "zh-CN": "大型夺宝奇兵蓝图某一翼末端，复制品传奇或夺宝奇兵传奇珍品展示柜变为扭曲复制品的几率。从不替换饰品、试验基底、附魔装备或通货。"
+ },
+ "Grand Heist Curios: rare Exciting Items orb chance in currency cases (%)": {
+  "ru": "Grand Heist Curios: rare Exciting Items orb chance in currency cases (%)",
+  "zh-CN": "大型夺宝奇兵珍品：通货柜中稀有惊喜宝珠几率（%）"
+ },
+ "Chance for currency curio display cases at the end of a Grand Heist Blueprint wing to contain rare Exciting Items orbs (Blueprint of the Forged, Eternal Orb, Radiant Orb, Reflecting Mist, Enshrinement Orb, Twin-Soul Orb, etc.). Half this chance on common currency stacks.": {
+  "ru": "Chance for currency curio display cases at the end of a Grand Heist Blueprint wing to contain rare Exciting Items orbs (Blueprint of the Forged, Eternal Orb, Radiant Orb, Reflecting Mist, Enshrinement Orb, Twin-Soul Orb, etc.). Half this chance on common currency stacks.",
+  "zh-CN": "大型夺宝奇兵蓝图某一翼末端的通货珍品展示柜内含稀有惊喜装备宝珠（伪造蓝图、永恒石、辉光石、映照之雾、封存之石、双魂之石等）的几率。普通通货堆叠上为此几率的一半。"
+ },
+ "Twisted Replica: natural unique chance from any source (1 in X)": {
+  "ru": "Twisted Replica: natural unique chance from any source (1 in X)",
+  "zh-CN": "扭曲复制品：任意来源的天然传奇几率（1/X）"
+ },
+ "Chance (1 in X) for any unique item from any source (monster drops, bosses, chests, strongboxes, reliquary vaults, league encounters, gambling, divination cards, Orb of Chance, Ancient Orb, Tainted Mythic Orb) to become a Twisted Replica automatically. 0: disabled. Default: 200 (1 in 200).": {
+  "ru": "Chance (1 in X) for any unique item from any source (monster drops, bosses, chests, strongboxes, reliquary vaults, league encounters, gambling, divination cards, Orb of Chance, Ancient Orb, Tainted Mythic Orb) to become a Twisted Replica automatically. 0: disabled. Default: 200 (1 in 200).",
+  "zh-CN": "任意来源（怪物掉落、首领、宝箱、宝箱柜、圣物库、联盟遭遇、赌博、命运卡、机遇石、远古石、污秽神话石）的传奇物品自动变为扭曲复制品的几率（1/X）。0：禁用。默认：200（1/200）。"
+ },
+ "Ink of the Ancestors drop chance: 1 in": {
+  "ru": "Ink of the Ancestors drop chance: 1 in",
+  "zh-CN": "先祖之墨掉落几率：每"
+ },
+ "Right-click. A tattooed passive gets its own bonus back beside the tattoo's, and one small bonus from the list below. /exciting ink chooses the passive.": {
+  "ru": "Right-click. A tattooed passive gets its own bonus back beside the tattoo's, and one small bonus from the list below. /exciting ink chooses the passive.",
+  "zh-CN": "右键使用。一个已刺青天赋会在刺青加成之外恢复其自身加成，并获得下方列表中的一项小加成。/exciting ink 可选择天赋。"
+ },
+ "Ink of the Ancestors: its small bonuses": {
+  "ru": "Ink of the Ancestors: its small bonuses",
+  "zh-CN": "先祖之墨：其小加成"
+ },
+ "One per line: a stat (Stats.dat Id) and its value. An inked passive gets one at random.": {
+  "ru": "One per line: a stat (Stats.dat Id) and its value. An inked passive gets one at random.",
+  "zh-CN": "每行一项：一个属性（Stats.dat 的 ID）及其数值。被上墨的天赋随机获得一项。"
+ },
+ "Gemcutter's Parable drop chance: 1 in": {
+  "ru": "Gemcutter's Parable drop chance: 1 in",
+  "zh-CN": "切石匠寓言掉落几率：每"
+ },
+ "Corrupts an active skill gem and gives it one more tag, so that tag's supports apply to it. Needs the local server build's gem-tag hook.": {
+  "ru": "Corrupts an active skill gem and gives it one more tag, so that tag's supports apply to it. Needs the local server build's gem-tag hook.",
+  "zh-CN": "腐化一颗主动技能宝石并为其增加一个标签，使该标签的辅助宝石可作用于它。需要本地服务器版本的宝石标签钩子。"
+ },
+ "Gemcutter's Parable: gem level needed": {
+  "ru": "Gemcutter's Parable: gem level needed",
+  "zh-CN": "切石匠寓言：所需宝石等级"
+ },
+ "Gemcutter's Parable: higher cost (%)": {
+  "ru": "Gemcutter's Parable: higher cost (%)",
+  "zh-CN": "切石匠寓言：更高消耗（%）"
+ },
+ "Gemcutter's Parable keeps the gem's quality": {
+  "ru": "Gemcutter's Parable keeps the gem's quality",
+  "zh-CN": "切石匠寓言保留宝石品质"
+ },
+ "Off: quality becomes 0%.": {
+  "ru": "Off: quality becomes 0%.",
+  "zh-CN": "关闭：品质变为 0%。"
+ },
+ "Gemcutter's Parable: tags it can give": {
+  "ru": "Gemcutter's Parable: tags it can give",
+  "zh-CN": "切石匠寓言：可赋予的标签"
+ },
+ "One per line: the tag's name, a colon, then the skill types (ActiveSkillType Ids) that open that tag's supports.": {
+  "ru": "One per line: the tag's name, a colon, then the skill types (ActiveSkillType Ids) that open that tag's supports.",
+  "zh-CN": "每行一项：标签名称、一个冒号，然后是开启该标签辅助宝石的技能类型（ActiveSkillType 的 ID）。"
+ },
+ "Orb of the Unwritten drop chance: 1 in": {
+  "ru": "Orb of the Unwritten drop chance: 1 in",
+  "zh-CN": "无名之石掉落几率：每"
+ },
+ "Merges two Rare items into an 8-mod item (4 prefixes, 4 suffixes) with both implicit sets and zero brick risk.": {
+  "ru": "Merges two Rare items into an 8-mod item (4 prefixes, 4 suffixes) with both implicit sets and zero brick risk.",
+  "zh-CN": "将两件稀有物品合并为一件 8 词缀物品（4 前缀、4 后缀），保留两组的固定词缀且无报废风险。"
+ },
+ "Tears of Kalandra drop chance: 1 in": {
+  "ru": "Tears of Kalandra drop chance: 1 in",
+  "zh-CN": "卡兰德拉之泪掉落几率：每"
+ },
+ "Turns a Corrupted or Mirrored Unique into a modifiable Rare keeping one signature modifier as a permanent implicit.": {
+  "ru": "Turns a Corrupted or Mirrored Unique into a modifiable Rare keeping one signature modifier as a permanent implicit.",
+  "zh-CN": "将腐化或镜像的传奇物品变为可修改的稀有物品，并保留一条标志性词缀作为永久固定词缀。"
+ },
+ "Horned Scarab of the Apocrypha drop chance: 1 in": {
+  "ru": "Horned Scarab of the Apocrypha drop chance: 1 in",
+  "zh-CN": "伪经角圣甲虫掉落几率：每"
+ },
+ "Spawns an infused Uber Pinnacle Boss in your map dropping a Foil T0 Unique or Awakened Exceptional Gem.": {
+  "ru": "Spawns an infused Uber Pinnacle Boss in your map dropping a Foil T0 Unique or Awakened Exceptional Gem.",
+  "zh-CN": "在你的地图中生成一只被灌注的终极巅峰首领，掉落箔光 T0 传奇物品或觉醒特殊宝石。"
+ },
+ "Horned Scarab of the Kaleidoscope drop chance: 1 in": {
+  "ru": "Horned Scarab of the Kaleidoscope drop chance: 1 in",
+  "zh-CN": "万花筒角圣甲虫掉落几率：每"
+ },
+ "Stops other Scarabs in the Map Device from being consumed and multiplies their effects by empty slots or distinct Scarabs.": {
+  "ru": "Stops other Scarabs in the Map Device from being consumed and multiplies their effects by empty slots or distinct Scarabs.",
+  "zh-CN": "阻止地图装置中的其他圣甲虫被消耗，并按空槽数或不同圣甲虫数倍增其效果。"
+ },
+ "Symbiotic pairs": {
+  "ru": "Symbiotic pairs",
+  "zh-CN": "共生配对"
+ },
+ "A unique monster or a strongbox sometimes drops two linked rares of different kinds. Some of each one's modifiers are fractured, and each one's note names its pair and its Resonance: a set effect that is only there while both are worn. /exciting pair makes the next monster killed drop one.": {
+  "ru": "A unique monster or a strongbox sometimes drops two linked rares of different kinds. Some of each one's modifiers are fractured, and each one's note names its pair and its Resonance: a set effect that is only there while both are worn. /exciting pair makes the next monster killed drop one.",
+  "zh-CN": "传奇怪物或宝箱有时会掉落两件相连的不同种类稀有物品。每件物品的部分词缀为破裂词缀，且各自的说明会注明其配对与共鸣：一种仅在两件同时装备时才存在的套装效果。/exciting pair 使下一次击杀的怪物掉落一对。"
+ },
+ "Symbiotic pairs drop": {
+  "ru": "Symbiotic pairs drop",
+  "zh-CN": "共生配对掉落"
+ },
+ "1 in this many unique monsters": {
+  "ru": "1 in this many unique monsters",
+  "zh-CN": "每 N 个传奇怪物中 1 个"
+ },
+ "0: never.": {
+  "ru": "0: never.",
+  "zh-CN": "0：从不。"
+ },
+ "1 in this many strongboxes": {
+  "ru": "1 in this many strongboxes",
+  "zh-CN": "每 N 个宝箱中 1 个"
+ },
+ "Modifiers on each item": {
+  "ru": "Modifiers on each item",
+  "zh-CN": "每件物品上的词缀数"
+ },
+ "Of them fractured": {
+  "ru": "Of them fractured",
+  "zh-CN": "其中为破裂词缀的数量"
+ },
+ "Item classes a pair is made of": {
+  "ru": "Item classes a pair is made of",
+  "zh-CN": "配对所由构成的物品类别"
+ },
+ "Two different ones each time, so both can be worn.": {
+  "ru": "Two different ones each time, so both can be worn.",
+  "zh-CN": "每次为两种不同的类别，以便两件都能装备。"
+ },
+ "Resonances": {
+  "ru": "Resonances",
+  "zh-CN": "共鸣"
+ },
+ "One per line: a name, a colon, then stats (Stats.dat Ids) with their values, separated by commas. A pair gets one at random; changing a line changes the pairs that already carry that name.": {
+  "ru": "One per line: a name, a colon, then stats (Stats.dat Ids) with their values, separated by commas. A pair gets one at random; changing a line changes the pairs that already carry that name.",
+  "zh-CN": "每行一项：一个名称、一个冒号，然后是带数值的属性（Stats.dat 的 ID），以逗号分隔。配对随机获得一项；修改某行会改变已带该名称的配对。"
+ },
+ "Say so in chat when a pair drops": {
+  "ru": "Say so in chat when a pair drops",
+  "zh-CN": "配对掉落时在聊天中提示"
+ },
+ "Volatile items": {
+  "ru": "Volatile items",
+  "zh-CN": "易逝物品"
+ },
+ "In corrupted maps a rare weapon, armour piece or piece of jewellery sometimes drops Volatile: identified, with 7 or 8 modifiers, and a time written on it. Use a Divine Orb on it before the time runs out and it stays for good, but nothing can modify it again; otherwise it vanishes, wherever it is. /exciting volatile makes the next such drop Volatile.": {
+  "ru": "In corrupted maps a rare weapon, armour piece or piece of jewellery sometimes drops Volatile: identified, with 7 or 8 modifiers, and a time written on it. Use a Divine Orb on it before the time runs out and it stays for good, but nothing can modify it again; otherwise it vanishes, wherever it is. /exciting volatile makes the next such drop Volatile.",
+  "zh-CN": "在腐化地图中，稀有武器、护甲或饰品有时会以易逝状态掉落：已鉴定，带 7 或 8 条词缀，且写有倒计时。在时间耗尽前对其使用神圣石可使其永久保留，但此后任何手段都不能再修改它；否则无论身在何处都会消失。/exciting volatile 使下一次此类掉落为易逝物品。"
+ },
+ "Volatile items drop": {
+  "ru": "Volatile items drop",
+  "zh-CN": "易逝物品掉落"
+ },
+ "1 in this many rare drops in a corrupted map": {
+  "ru": "1 in this many rare drops in a corrupted map",
+  "zh-CN": "腐化地图中每 N 次稀有掉落中 1 次"
+ },
+ "Seconds before it vanishes": {
+  "ru": "Seconds before it vanishes",
+  "zh-CN": "消失前的秒数"
+ },
+ "Fewest modifiers": {
+  "ru": "Fewest modifiers",
+  "zh-CN": "最少词缀数"
+ },
+ "Most modifiers": {
+  "ru": "Most modifiers",
+  "zh-CN": "最多词缀数"
+ },
+ "Good tiers only from this item level": {
+  "ru": "Good tiers only from this item level",
+  "zh-CN": "从此物品等级起才有好阶位"
+ },
+ "83 is a tier 16 map. Below it any tier can roll.": {
+  "ru": "83 is a tier 16 map. Below it any tier can roll.",
+  "zh-CN": "83 为 16 阶地图。低于此等级时任意阶位都可掷出。"
+ },
+ "Worst tier at that level": {
+  "ru": "Worst tier at that level",
+  "zh-CN": "该等级下的最差阶位"
+ },
+ "5: every modifier is tier 5 or better of those the item level allows.": {
+  "ru": "5: every modifier is tier 5 or better of those the item level allows.",
+  "zh-CN": "5：每条词缀都是物品等级允许阶位中的第 5 阶或更好。"
+ },
+ "A stabilised item is corrupted": {
+  "ru": "A stabilised item is corrupted",
+  "zh-CN": "稳定后的物品为腐化状态"
+ },
+ "On: the game itself then refuses the crafting bench and the like. Off: only currencies are refused.": {
+  "ru": "On: the game itself then refuses the crafting bench and the like. Off: only currencies are refused.",
+  "zh-CN": "开启：此后游戏本身会拒绝工艺台等操作。关闭：仅拒绝通货。"
+ },
+ "Warnings at 60 and 15 seconds": {
+  "ru": "Warnings at 60 and 15 seconds",
+  "zh-CN": "在 60 秒与 15 秒时警告"
+ },
+ "Limit Break Orb": {
+  "ru": "Limit Break Orb",
+  "zh-CN": "突破极限石"
+ },
+ "A currency of this mod's own (content/limitbreakorb.json): one more socket than the item could have, up to the most below. The game's own socket limits stay as they are, so this orb is the only way past them.": {
+  "ru": "A currency of this mod's own (content/limitbreakorb.json): one more socket than the item could have, up to the most below. The game's own socket limits stay as they are, so this orb is the only way past them.",
+  "zh-CN": "本模组自带的通货（content/limitbreakorb.json）：比物品原本可拥有的多一个插槽，最多不超过下述数量。游戏自身的插槽上限保持不变，因此该石是突破上限的唯一途径。"
+ },
+ "Limit Break Orbs drop and work": {
+  "ru": "Limit Break Orbs drop and work",
+  "zh-CN": "突破极限石掉落并生效"
+ },
+ "Most sockets it gives": {
+  "ru": "Most sockets it gives",
+  "zh-CN": "可提供的最大插槽数"
+ },
+ "The new socket is linked": {
+  "ru": "The new socket is linked",
+  "zh-CN": "新插槽为已连接"
+ },
+ "On: it joins the item's last link group. Off: it comes unlinked, for a Fusing to link.": {
+  "ru": "On: it joins the item's last link group. Off: it comes unlinked, for a Fusing to link.",
+  "zh-CN": "开启：它并入物品最后一组连接。关闭：它未连接，需用链接石连接。"
+ },
+ "Krangle Orb": {
+  "ru": "Krangle Orb",
+  "zh-CN": "克拉格尔石"
+ },
+ "A currency of this mod's own (content/krangleorb.json): the Blood Crucible's and Dream Furnace's transform. The item or map becomes corrupted and gets one Scourge upside and one downside, replacing a pair it had. Off by default; turn on here if you want Krangle Orbs to drop.": {
+  "ru": "A currency of this mod's own (content/krangleorb.json): the Blood Crucible's and Dream Furnace's transform. The item or map becomes corrupted and gets one Scourge upside and one downside, replacing a pair it had. Off by default; turn on here if you want Krangle Orbs to drop.",
+  "zh-CN": "本模组自带的通货（content/krangleorb.json）：血色坩埚与梦之熔炉的转化。物品或地图变为腐化并获得一条异度天灾正面效果与一条负面效果，替换其原有的一对。默认关闭；若想让克拉格尔石掉落请在此开启。"
+ },
+ "Krangle Orbs drop and work": {
+  "ru": "Krangle Orbs drop and work",
+  "zh-CN": "克拉格尔石掉落并生效"
+ },
+ "Tier 4: 1 in": {
+  "ru": "Tier 4: 1 in",
+  "zh-CN": "第 4 阶：每"
+ },
+ "Of the transforms at item level 68 or more, how many are tier 4 (the strongest upsides).": {
+  "ru": "Of the transforms at item level 68 or more, how many are tier 4 (the strongest upsides).",
+  "zh-CN": "在物品等级 68 及以上的转化中，有多少为第 4 阶（最强的正面效果）。"
+ },
+ "Items it works on": {
+  "ru": "Items it works on",
+  "zh-CN": "可用于的物品"
+ },
+ "The Blood Crucible took rares (uniques with a skill of its tree).": {
+  "ru": "The Blood Crucible took rares (uniques with a skill of its tree).",
+  "zh-CN": "血色坩埚接受稀有物品（带其天赋树技能的传奇物品）。"
+ },
+ "Works on maps": {
+  "ru": "Works on maps",
+  "zh-CN": "可用于地图"
+ },
+ "Legacy affixes": {
+  "ru": "Legacy affixes",
+  "zh-CN": "遗产词缀"
+ },
+ "Modifiers that could roll in an older patch (3.9 to 3.19 data, and ones that no longer roll at all) and no longer do, such as item quantity on amulets and rings. The list is legacymods.json in this mod's folder: remove a line to stop one. They do not make an item exciting.": {
+  "ru": "Modifiers that could roll in an older patch (3.9 to 3.19 data, and ones that no longer roll at all) and no longer do, such as item quantity on amulets and rings. The list is legacymods.json in this mod's folder: remove a line to stop one. They do not make an item exciting.",
+  "zh-CN": "在旧版本（3.9 至 3.19 数据，以及完全不再出现的）中可掷出、如今不再出现的词缀，例如项链与戒指上的物品数量。列表为本模组文件夹中的 legacymods.json：删除一行即可停用某条。它们不会使物品成为惊喜装备。"
+ },
+ "Legacy affixes drop": {
+  "ru": "Legacy affixes drop",
+  "zh-CN": "遗产词缀掉落"
+ },
+ "Chance per item: 1 in": {
+  "ru": "Chance per item: 1 in",
+  "zh-CN": "每件物品的几率：每"
+ },
+ "Of the magic and rare drops that can take one.": {
+  "ru": "Of the magic and rare drops that can take one.",
+  "zh-CN": "在可获得一条遗产词缀的魔法与稀有掉落中。"
+ },
+ "Items that can get one": {
+  "ru": "Items that can get one",
+  "zh-CN": "可获得遗产词缀的物品"
+ },
+ "Legacy affixes per item": {
+  "ru": "Legacy affixes per item",
+  "zh-CN": "每件物品的遗产词缀数"
+ },
+ "Replace an affix when the item is full": {
+  "ru": "Replace an affix when the item is full",
+  "zh-CN": "物品已满时替换一条词缀"
+ },
+ "Off: a full item only gets one on its free side.": {
+  "ru": "Off: a full item only gets one on its free side.",
+  "zh-CN": "关闭：已满的物品只在其空余一侧获得一条。"
+ },
+ "Legacy mark": {
+  "ru": "Legacy mark",
+  "zh-CN": "遗产标记"
+ },
+ "The item gets the Legacy mark, and the loot filters show it with an orange border and an orange beam (needs content/legacymarker.json applied).": {
+  "ru": "The item gets the Legacy mark, and the loot filters show it with an orange border and an orange beam (needs content/legacymarker.json applied).",
+  "zh-CN": "物品获得遗产标记，物品过滤器以橙色边框与橙色光柱显示它（需应用 content/legacymarker.json）。"
+ },
+ "Recombinators": {
+  "ru": "Recombinators",
+  "zh-CN": "重组器"
+ },
+ "The Sentinel league's Armour, Weapon and Jewellery Recombinators, as strong as in 3.18. Use one on an item, then on a second item of the same class: both are destroyed and one is made from their properties. Each later change (nerf) is a switch below, off by default.": {
+  "ru": "The Sentinel league's Armour, Weapon and Jewellery Recombinators, as strong as in 3.18. Use one on an item, then on a second item of the same class: both are destroyed and one is made from their properties. Each later change (nerf) is a switch below, off by default.",
+  "zh-CN": "哨兵联盟的护甲、武器与饰品重组器，强度与 3.18 版本相同。对一件物品使用，再对同类的第二件物品使用：两者都被销毁，并由其属性生成一件。此后的每项改动（削弱）都是下方的一个开关，默认关闭。"
+ },
+ "Recombinators drop and work": {
+  "ru": "Recombinators drop and work",
+  "zh-CN": "重组器掉落并生效"
+ },
+ "Armour Recombinator drop chance: 1 in": {
+  "ru": "Armour Recombinator drop chance: 1 in",
+  "zh-CN": "护甲重组器掉落几率：每"
+ },
+ "Per normal monster killed; magic 3 times as likely, rare 6, unique 10. 0: never.": {
+  "ru": "Per normal monster killed; magic 3 times as likely, rare 6, unique 10. 0: never.",
+  "zh-CN": "按击杀的普通怪物计算；魔法 3 倍，稀有 6 倍，传奇 10 倍。0：从不。"
+ },
+ "Weapon Recombinator drop chance: 1 in": {
+  "ru": "Weapon Recombinator drop chance: 1 in",
+  "zh-CN": "武器重组器掉落几率：每"
+ },
+ "Jewellery Recombinator drop chance: 1 in": {
+  "ru": "Jewellery Recombinator drop chance: 1 in",
+  "zh-CN": "饰品重组器掉落几率：每"
+ },
+ "Items they combine": {
+  "ru": "Items they combine",
+  "zh-CN": "它们可组合的物品"
+ },
+ "Combine corrupted items": {
+  "ru": "Combine corrupted items",
+  "zh-CN": "组合腐化物品"
+ },
+ "3.18: yes. 3.26 stopped it.": {
+  "ru": "3.18: yes. 3.26 stopped it.",
+  "zh-CN": "3.18：可以。3.26 停止了这一行为。"
+ },
+ "Combine mirrored items": {
+  "ru": "Combine mirrored items",
+  "zh-CN": "组合镜像物品"
+ },
+ "3.18: yes (the result is not mirrored). 3.19 stopped it.": {
+  "ru": "3.18: yes (the result is not mirrored). 3.19 stopped it.",
+  "zh-CN": "3.18：可以（结果不镜像）。3.19 停止了这一行为。"
+ },
+ "Item level is the two items' average": {
+  "ru": "Item level is the two items' average",
+  "zh-CN": "物品等级为两件物品的平均值"
+ },
+ "3.18: the average. 3.30: the chosen base's own.": {
+  "ru": "3.18: the average. 3.30: the chosen base's own.",
+  "zh-CN": "3.18：取平均值。3.30：取所选基底自身的等级。"
+ },
+ "Every modifier as likely (3.18)": {
+  "ru": "Every modifier as likely (3.18)",
+  "zh-CN": "每条词缀等概率（3.18）"
+ },
+ "Common modifiers more likely": {
+  "ru": "Common modifiers more likely",
+  "zh-CN": "常见词缀更可能出现"
+ },
+ "Rarer modifiers more likely (3.25.1)": {
+  "ru": "Rarer modifiers more likely (3.25.1)",
+  "zh-CN": "稀有词缀更可能出现（3.25.1）"
+ },
+ "Which modifiers are kept": {
+  "ru": "Which modifiers are kept",
+  "zh-CN": "保留哪些词缀"
+ },
+ "Sentinel modifier: 1 in": {
+  "ru": "Sentinel modifier: 1 in",
+  "zh-CN": "哨兵词缀：每"
+ },
+ "3.18: about 1 in 50 results got one of the 52 Sentinel-only modifiers (keystones on body armours, +1 maximum charges on rings ...). 0: never (3.25).": {
+  "ru": "3.18: about 1 in 50 results got one of the 52 Sentinel-only modifiers (keystones on body armours, +1 maximum charges on rings ...). 0: never (3.25).",
+  "zh-CN": "3.18：约每 50 次结果中有 1 次获得 52 条哨兵专属词缀之一（胸甲上的基石天赋、戒指上的最大充能球 +1……）。0：从不（3.25）。"
+ },
+ "Chance a modifier goes up a tier (%)": {
+  "ru": "Chance a modifier goes up a tier (%)",
+  "zh-CN": "词缀提升一阶的几率（%）"
+ },
+ "3.18 moved tiers up or down at random; 3.25 stopped it.": {
+  "ru": "3.18 moved tiers up or down at random; 3.25 stopped it.",
+  "zh-CN": "3.18 会随机上下移动阶位；3.25 停止了这一行为。"
+ },
+ "Chance a modifier goes down a tier (%)": {
+  "ru": "Chance a modifier goes down a tier (%)",
+  "zh-CN": "词缀降低一阶的几率（%）"
+ },
+ "Fractured modifiers stay fractured": {
+  "ru": "Fractured modifiers stay fractured",
+  "zh-CN": "破裂词缀保持破裂"
+ },
+ "3.18: up to 6 fractured modifiers on one item.": {
+  "ru": "3.18: up to 6 fractured modifiers on one item.",
+  "zh-CN": "3.18：一件物品上最多 6 条破裂词缀。"
+ },
+ "Two modifiers of one group cannot both be kept": {
+  "ru": "Two modifiers of one group cannot both be kept",
+  "zh-CN": "同一组的两条词缀不能同时保留"
+ },
+ "Off: as 3.18's bug, which 3.19 fixed, sometimes allowed.": {
+  "ru": "Off: as 3.18's bug, which 3.19 fixed, sometimes allowed.",
+  "zh-CN": "关闭：如 3.18 的错误（3.19 已修复），有时允许。"
+ },
+ "Nerf: only modifiers the base can roll": {
+  "ru": "Nerf: only modifiers the base can roll",
+  "zh-CN": "削弱：只保留基底可掷出的词缀"
+ },
+ "3.25: a modifier the chosen base could not roll is dropped (spell suppression on a strength base ...).": {
+  "ru": "3.25: a modifier the chosen base could not roll is dropped (spell suppression on a strength base ...).",
+  "zh-CN": "3.25：所选基底无法掷出的词缀会被丢弃（力量基底上的法术压制……）。"
+ },
+ "Nerf off: dropped modifiers still count": {
+  "ru": "Nerf off: dropped modifiers still count",
+  "zh-CN": "关闭削弱：丢弃的词缀仍计入"
+ },
+ "With the nerf above: on, they still raise the number of modifiers (3.25); off, they do not (3.30).": {
+  "ru": "With the nerf above: on, they still raise the number of modifiers (3.25); off, they do not (3.30).",
+  "zh-CN": "在上述削弱开启时：开启则它们仍计入词缀数量（3.25）；关闭则不计入（3.30）。"
+ },
+ "Nerf: only one exclusive modifier": {
+  "ru": "Nerf: only one exclusive modifier",
+  "zh-CN": "削弱：仅限一条专属词缀"
+ },
+ "3.25: one crafted, essence, veiled, delve, incursion or breach modifier at most.": {
+  "ru": "3.25: one crafted, essence, veiled, delve, incursion or breach modifier at most.",
+  "zh-CN": "3.25：最多一条工艺、精华、隐匿、挖矿、穿越或裂隙词缀。"
+ },
+ "Nerf: fractured modifiers need a fractured base": {
+  "ru": "Nerf: fractured modifiers need a fractured base",
+  "zh-CN": "削弱：破裂词缀需要破裂基底"
+ },
+ "3.25.": {
+  "ru": "3.25.",
+  "zh-CN": "3.25。"
+ },
+ "Defiled Vaal Orb": {
+  "ru": "Defiled Vaal Orb",
+  "zh-CN": "亵渎瓦尔石"
+ },
+ "A currency of this mod's own (content/defiledorb.json): corrupts a corrupted item a second time. Gems can reach two levels over their cap (22) or have their quality moved again; gear can get a second corrupted implicit or another Vaal Orb outcome; a map, jewel or flask that dropped corrupted gets a Vaal Orb's outcome.": {
+  "ru": "A currency of this mod's own (content/defiledorb.json): corrupts a corrupted item a second time. Gems can reach two levels over their cap (22) or have their quality moved again; gear can get a second corrupted implicit or another Vaal Orb outcome; a map, jewel or flask that dropped corrupted gets a Vaal Orb's outcome.",
+  "zh-CN": "本模组自带的通货（content/defiledorb.json）：对已腐化的物品二次腐化。宝石可超出等级上限两级（22）或再次改变品质；装备可获得第二条腐化固定词缀或另一个瓦尔石结果；掉落时已腐化的地图、珠宝或药剂会获得一个瓦尔石结果。"
+ },
+ "Defiled Vaal Orbs drop and work": {
+  "ru": "Defiled Vaal Orbs drop and work",
+  "zh-CN": "亵渎瓦尔石掉落并生效"
+ },
+ "Vaal side area monsters: 1 in": {
+  "ru": "Vaal side area monsters: 1 in",
+  "zh-CN": "瓦尔支线区域怪物：每"
+ },
+ "Magic 3 times as likely, rare 6, unique 10. 0: never.": {
+  "ru": "Magic 3 times as likely, rare 6, unique 10. 0: never.",
+  "zh-CN": "魔法 3 倍，稀有 6 倍，传奇 10 倍。0：从不。"
+ },
+ "Vaal side area chests (the vessel at the end): 1 in": {
+  "ru": "Vaal side area chests (the vessel at the end): 1 in",
+  "zh-CN": "瓦尔支线区域宝箱（尽头的容器）：每"
+ },
+ "Monsters in corrupted maps: 1 in": {
+  "ru": "Monsters in corrupted maps: 1 in",
+  "zh-CN": "腐化地图中的怪物：每"
+ },
+ "While Vaal side areas do not work.": {
+  "ru": "While Vaal side areas do not work.",
+  "zh-CN": "当瓦尔支线区域不生效时。"
+ },
+ "Corrupted strongboxes: 1 in": {
+  "ru": "Corrupted strongboxes: 1 in",
+  "zh-CN": "腐化宝箱：每"
+ },
+ "Also mirrored items": {
+  "ru": "Also mirrored items",
+  "zh-CN": "也包含镜像物品"
+ },
+ "Gem levels over the cap it can reach": {
+  "ru": "Gem levels over the cap it can reach",
+  "zh-CN": "宝石可超出上限的等级"
+ },
+ "2: a level 20 gem can reach 22.": {
+  "ru": "2: a level 20 gem can reach 22.",
+  "zh-CN": "2：20 级宝石可达 22 级。"
+ },
+ "Gem quality cap (%)": {
+  "ru": "Gem quality cap (%)",
+  "zh-CN": "宝石品质上限（%）"
+ },
+ "Gem: no change (weight)": {
+  "ru": "Gem: no change (weight)",
+  "zh-CN": "宝石：无变化（权重）"
+ },
+ "Gem: level up or down (weight)": {
+  "ru": "Gem: level up or down (weight)",
+  "zh-CN": "宝石：升级或降级（权重）"
+ },
+ "Gem: quality up or down by 1 to 10 (weight)": {
+  "ru": "Gem: quality up or down by 1 to 10 (weight)",
+  "zh-CN": "宝石：品质上下 1 至 10（权重）"
+ },
+ "Gem: its Vaal gem (weight)": {
+  "ru": "Gem: its Vaal gem (weight)",
+  "zh-CN": "宝石：其瓦尔宝石（权重）"
+ },
+ "Gear: a second corrupted implicit (weight)": {
+  "ru": "Gear: a second corrupted implicit (weight)",
+  "zh-CN": "装备：第二条腐化固定词缀（权重）"
+ },
+ "Gear: a Vaal Orb outcome (weight)": {
+  "ru": "Gear: a Vaal Orb outcome (weight)",
+  "zh-CN": "装备：瓦尔石结果（权重）"
+ },
+ "Gear: no change (weight)": {
+  "ru": "Gear: no change (weight)",
+  "zh-CN": "装备：无变化（权重）"
+ },
+ "Most corrupted implicits on one item": {
+  "ru": "Most corrupted implicits on one item",
+  "zh-CN": "一件物品上最多的腐化固定词缀数"
+ },
+ "Reflecting Mist": {
+  "ru": "Reflecting Mist",
+  "zh-CN": "映照之雾"
+ },
+ "The server has no use of its own for Reflecting Mist: this mod gives it one. The item becomes two mirrored halves; each explicit modifier's values are multiplied by one roll, positive on one half and reflected (negative) on the other. content/reflectingmist.json lets the client offer it on any magic, rare or unique item.": {
+  "ru": "The server has no use of its own for Reflecting Mist: this mod gives it one. The item becomes two mirrored halves; each explicit modifier's values are multiplied by one roll, positive on one half and reflected (negative) on the other. content/reflectingmist.json lets the client offer it on any magic, rare or unique item.",
+  "zh-CN": "服务器本身没有映照之雾的用途：本模组为其赋予一个。物品变为两个镜像半体；每条词缀的数值乘以一个掷骰值，在一半为正，在另一半被映照（为负）。content/reflectingmist.json 使客户端可对任意魔法、稀有或传奇物品使用它。"
+ },
+ "Reflecting Mist drops and works": {
+  "ru": "Reflecting Mist drops and works",
+  "zh-CN": "映照之雾掉落并生效"
+ },
+ "Per monster killed of the kind below; magic 3 times as likely, rare 6, unique 10. 0: never.": {
+  "ru": "Per monster killed of the kind below; magic 3 times as likely, rare 6, unique 10. 0: never.",
+  "zh-CN": "按击杀下列种类的怪物计算；魔法 3 倍，稀有 6 倍，传奇 10 倍。0：从不。"
+ },
+ "Delirium monsters": {
+  "ru": "Delirium monsters",
+  "zh-CN": "惊悸迷雾怪物"
+ },
+ "Any monster": {
+  "ru": "Any monster",
+  "zh-CN": "任意怪物"
+ },
+ "Bosses (unique monsters) only": {
+  "ru": "Bosses (unique monsters) only",
+  "zh-CN": "仅限首领（传奇怪物）"
+ },
+ "It drops from": {
+  "ru": "It drops from",
+  "zh-CN": "掉落自"
+ },
+ "Rare rings and amulets (the game's)": {
+  "ru": "Rare rings and amulets (the game's)",
+  "zh-CN": "稀有戒指与项链（游戏原生的）"
+ },
+ "Any non-unique item with modifiers": {
+  "ru": "Any non-unique item with modifiers",
+  "zh-CN": "任意带词缀的非传奇物品"
+ },
+ "Any item, uniques too": {
+  "ru": "Any item, uniques too",
+  "zh-CN": "任意物品，也含传奇"
+ },
+ "Items it reflects": {
+  "ru": "Items it reflects",
+  "zh-CN": "可映照的物品"
+ },
+ "Smallest modifier effect (%)": {
+  "ru": "Smallest modifier effect (%)",
+  "zh-CN": "最小词缀效果（%）"
+ },
+ "3.29: 130 to 160 in steps of 1. Before 3.29: 150 to 210 in steps of 2.5.": {
+  "ru": "3.29: 130 to 160 in steps of 1. Before 3.29: 150 to 210 in steps of 2.5.",
+  "zh-CN": "3.29：130 至 160，步长 1。3.29 之前：150 至 210，步长 2.5。"
+ },
+ "Largest modifier effect (%)": {
+  "ru": "Largest modifier effect (%)",
+  "zh-CN": "最大词缀效果（%）"
+ },
+ "250 for more variance, and so on.": {
+  "ru": "250 for more variance, and so on.",
+  "zh-CN": "250 可获得更大差异，依此类推。"
+ },
+ "Step (%)": {
+  "ru": "Step (%)",
+  "zh-CN": "步长（%）"
+ },
+ "Chance the halves split evenly (%)": {
+  "ru": "Chance the halves split evenly (%)",
+  "zh-CN": "两半均分的几率（%）"
+ },
+ "The game's: about 92% of 6-modifier items split 3 and 3.": {
+  "ru": "The game's: about 92% of 6-modifier items split 3 and 3.",
+  "zh-CN": "游戏原生：约 92% 的 6 词缀物品按 3 与 3 分配。"
+ },
+ "Also corrupted items (twice corrupted too)": {
+  "ru": "Also corrupted items (twice corrupted too)",
+  "zh-CN": "也包含腐化物品（含二次腐化）"
+ },
+ "Also influenced items": {
+  "ru": "Also influenced items",
+  "zh-CN": "也包含带势力的物品"
+ },
+ "Also veiled items": {
+  "ru": "Also veiled items",
+  "zh-CN": "也包含隐匿物品"
+ },
+ "Also synthesised items": {
+  "ru": "Also synthesised items",
+  "zh-CN": "也包含合成物品"
+ },
+ "Jackpots": {
+  "ru": "Jackpots",
+  "zh-CN": "头奖"
+ },
+ "Now and then a drop gets several exciting effects at once: a unique implicit, an empowered modifier, an extra fractured modifier and a legacy affix (magic and rare items) and a custom implicit, drawn from those the item can take. On top of the ordinary rolls, which can already land together by chance.": {
+  "ru": "Now and then a drop gets several exciting effects at once: a unique implicit, an empowered modifier, an extra fractured modifier and a legacy affix (magic and rare items) and a custom implicit, drawn from those the item can take. On top of the ordinary rolls, which can already land together by chance.",
+  "zh-CN": "偶尔一次掉落会同时获得多个惊喜效果：传奇固定词缀、强化词缀、一条额外破裂词缀，以及遗产词缀（魔法与稀有物品）和自定义固定词缀，均从该物品可承载的效果中抽取。这叠加在普通掷骰之上，而普通掷骰本身也可能偶然同时出现。"
+ },
+ "2 effects at once: 1 in": {
+  "ru": "2 effects at once: 1 in",
+  "zh-CN": "同时 2 个效果：每"
+ },
+ "Per magic, rare or unique drop. 0: never.": {
+  "ru": "Per magic, rare or unique drop. 0: never.",
+  "zh-CN": "按魔法、稀有或传奇掉落计算。0：从不。"
+ },
+ "3 effects at once: 1 in": {
+  "ru": "3 effects at once: 1 in",
+  "zh-CN": "同时 3 个效果：每"
+ },
+ "4 effects at once: 1 in": {
+  "ru": "4 effects at once: 1 in",
+  "zh-CN": "同时 4 个效果：每"
+ },
+ "Custom implicits": {
+  "ru": "Custom implicits",
+  "zh-CN": "自定义固定词缀"
+ },
+ "New implicits built from effect rules (a trigger and an effect, such as \"8% chance to gain Onslaught for 4 seconds on Critical Strike\"), about 100 per gear slot, each slot with its own kind of effects: damage on weapons and gloves, movement and cleansing on boots, buffs and curses on helmets and shields, defences on body armours, flasks on belts. A roll of their own, apart from the unique implicits. Needs the private build and content/customimplicits.json applied.": {
+  "ru": "New implicits built from effect rules (a trigger and an effect, such as \"8% chance to gain Onslaught for 4 seconds on Critical Strike\"), about 100 per gear slot, each slot with its own kind of effects: damage on weapons and gloves, movement and cleansing on boots, buffs and curses on helmets and shields, defences on body armours, flasks on belts. A roll of their own, apart from the unique implicits. Needs the private build and content/customimplicits.json applied.",
+  "zh-CN": "由效果规则（一个触发器与一个效果，如「暴击时有 8% 几率获得 4 秒猛攻」）构建的新固定词缀，每个装备部位约 100 条，各部位有各自的效果类型：武器与手套为伤害，靴子为移动与净化，头盔与盾牌为增益与诅咒，胸甲为防御，腰带为药剂。独立于传奇固定词缀的单独掷骰。需要私人版本并应用 content/customimplicits.json。"
+ },
+ "Chance per drop: 1 in": {
+  "ru": "Chance per drop: 1 in",
+  "zh-CN": "每次掉落的几率：每"
+ },
+ "Of the magic, rare and unique drops of the rarities below.": {
+  "ru": "Of the magic, rare and unique drops of the rarities below.",
+  "zh-CN": "在下列稀有度的魔法、稀有与传奇掉落中。"
+ },
+ "Custom implicits per roll": {
+  "ru": "Custom implicits per roll",
+  "zh-CN": "每次掷骰的自定义固定词缀数"
+ },
+ "One for now: every custom implicit uses the same pair of item stats (the game cannot take new ones).": {
+  "ru": "One for now: every custom implicit uses the same pair of item stats (the game cannot take new ones).",
+  "zh-CN": "目前为一条：所有自定义固定词缀都使用同一对物品属性（游戏无法接受新的属性）。"
+ },
+ "One-handed weapons": {
+  "ru": "One-handed weapons",
+  "zh-CN": "单手武器"
+ },
+ "Two-handed weapons": {
+  "ru": "Two-handed weapons",
+  "zh-CN": "双手武器"
+ },
+ "Gear slots": {
+  "ru": "Gear slots",
+  "zh-CN": "装备部位"
+ },
+ "Any implicit on any slot": {
+  "ru": "Any implicit on any slot",
+  "zh-CN": "任意部位可出现任意固定词缀"
+ },
+ "Off: each slot rolls its own list. On: every slot rolls from all of them.": {
+  "ru": "Off: each slot rolls its own list. On: every slot rolls from all of them.",
+  "zh-CN": "关闭：每个部位掷自己的列表。开启：所有部位从全部列表中掷取。"
+ },
+ "Offensive boosts (damage, speed, crit ...)": {
+  "ru": "Offensive boosts (damage, speed, crit ...)",
+  "zh-CN": "进攻增益（伤害、速度、暴击……）"
+ },
+ "Defensive boosts (armour, resistances, block ...)": {
+  "ru": "Defensive boosts (armour, resistances, block ...)",
+  "zh-CN": "防御增益（护甲、抗性、格挡……）"
+ },
+ "Utility boosts (cooldowns, flasks, mana ...)": {
+  "ru": "Utility boosts (cooldowns, flasks, mana ...)",
+  "zh-CN": "功能增益（冷却、药剂、魔力……）"
+ },
+ "Onslaught, Arcane Surge, Phasing, Unholy Might": {
+  "ru": "Onslaught, Arcane Surge, Phasing, Unholy Might",
+  "zh-CN": "猛攻、秘术涌动、相位、邪秽之力"
+ },
+ "Endurance, Frenzy and Power Charges": {
+  "ru": "Endurance, Frenzy and Power Charges",
+  "zh-CN": "耐力、狂怒与力量充能球"
+ },
+ "Debuffs and exposures on enemies": {
+  "ru": "Debuffs and exposures on enemies",
+  "zh-CN": "对敌人的减益与暴露"
+ },
+ "Ailments on enemies": {
+  "ru": "Ailments on enemies",
+  "zh-CN": "对敌人的异常状态"
+ },
+ "Curses": {
+  "ru": "Curses",
+  "zh-CN": "诅咒"
+ },
+ "Life, Mana and Energy Shield recovery": {
+  "ru": "Life, Mana and Energy Shield recovery",
+  "zh-CN": "生命、魔力与能量护盾回复"
+ },
+ "Damage reflected to attackers": {
+  "ru": "Damage reflected to attackers",
+  "zh-CN": "反射给攻击者的伤害"
+ },
+ "Removing ailments from yourself": {
+  "ru": "Removing ailments from yourself",
+  "zh-CN": "移除自身异常状态"
+ },
+ "Unique effects (flasks, during their effect)": {
+  "ru": "Unique effects (flasks, during their effect)",
+  "zh-CN": "传奇效果（药剂，在其效果期间）"
+ },
+ "Kinds of effect": {
+  "ru": "Kinds of effect",
+  "zh-CN": "效果种类"
+ },
+ "On Hit": {
+  "ru": "On Hit",
+  "zh-CN": "击中时"
+ },
+ "On Critical Strike": {
+  "ru": "On Critical Strike",
+  "zh-CN": "暴击时"
+ },
+ "On Kill": {
+  "ru": "On Kill",
+  "zh-CN": "击杀时"
+ },
+ "On Hitting a Rare or Unique": {
+  "ru": "On Hitting a Rare or Unique",
+  "zh-CN": "击中稀有或传奇时"
+ },
+ "On Killing a Rare or Unique": {
+  "ru": "On Killing a Rare or Unique",
+  "zh-CN": "击杀稀有或传奇时"
+ },
+ "When Hit": {
+  "ru": "When Hit",
+  "zh-CN": "被击中时"
+ },
+ "When Hit by a Critical Strike": {
+  "ru": "When Hit by a Critical Strike",
+  "zh-CN": "被暴击时"
+ },
+ "When you Block": {
+  "ru": "When you Block",
+  "zh-CN": "格挡时"
+ },
+ "When you Stun": {
+  "ru": "When you Stun",
+  "zh-CN": "眩晕时"
+ },
+ "When you use a Flask": {
+  "ru": "When you use a Flask",
+  "zh-CN": "使用药剂时"
+ },
+ "When you use a Life Flask": {
+  "ru": "When you use a Life Flask",
+  "zh-CN": "使用生命药剂时"
+ },
+ "When you use a Mana Flask": {
+  "ru": "When you use a Mana Flask",
+  "zh-CN": "使用魔力药剂时"
+ },
+ "When you use a Utility Flask": {
+  "ru": "When you use a Utility Flask",
+  "zh-CN": "使用功能药剂时"
+ },
+ "When you use a Skill": {
+  "ru": "When you use a Skill",
+  "zh-CN": "使用技能时"
+ },
+ "When you use a Warcry": {
+  "ru": "When you use a Warcry",
+  "zh-CN": "使用战吼时"
+ },
+ "When you use a Movement Skill": {
+  "ru": "When you use a Movement Skill",
+  "zh-CN": "使用位移技能时"
+ },
+ "When you Cast a Spell": {
+  "ru": "When you Cast a Spell",
+  "zh-CN": "施放法术时"
+ },
+ "When you Attack": {
+  "ru": "When you Attack",
+  "zh-CN": "攻击时"
+ },
+ "On Spell Hit": {
+  "ru": "On Spell Hit",
+  "zh-CN": "法术击中时"
+ },
+ "On Melee Hit": {
+  "ru": "On Melee Hit",
+  "zh-CN": "近战击中时"
+ },
+ "During a flask's effect": {
+  "ru": "During a flask's effect",
+  "zh-CN": "药剂效果期间"
+ },
+ "When the flask is used": {
+  "ru": "When the flask is used",
+  "zh-CN": "使用药剂时"
+ },
+ "Triggers": {
+  "ru": "Triggers",
+  "zh-CN": "触发器"
+ },
+ "Tier 1 weight (item level 1+)": {
+  "ru": "Tier 1 weight (item level 1+)",
+  "zh-CN": "第 1 阶权重（物品等级 1+）"
+ },
+ "Tier 2 weight (item level 45+)": {
+  "ru": "Tier 2 weight (item level 45+)",
+  "zh-CN": "第 2 阶权重（物品等级 45+）"
+ },
+ "Tier 3 weight (item level 75+)": {
+  "ru": "Tier 3 weight (item level 75+)",
+  "zh-CN": "第 3 阶权重（物品等级 75+）"
+ },
+ "Any tier at any item level": {
+  "ru": "Any tier at any item level",
+  "zh-CN": "任意物品等级可出现任意阶位"
+ },
+ "Exclude lowest tier on rares above item level": {
+  "ru": "Exclude lowest tier on rares above item level",
+  "zh-CN": "物品等级高于此值时排除稀有物品的最低阶"
+ },
+ "Rare items above this item level skip the lowest custom implicit tier (Tier 1) whenever higher tiers can roll. 0: allow all tiers.": {
+  "ru": "Rare items above this item level skip the lowest custom implicit tier (Tier 1) whenever higher tiers can roll. 0: allow all tiers.",
+  "zh-CN": "物品等级高于此值的稀有物品，在能掷出更高阶时跳过最低的自定义固定词缀阶（第 1 阶）。0：允许所有阶位。"
+ },
+ "Values (% of the rolled numbers)": {
+  "ru": "Values (% of the rolled numbers)",
+  "zh-CN": "数值（掷出数值的百分比）"
+ },
+ "200 doubles every custom implicit's number. The text shows the scaled number.": {
+  "ru": "200 doubles every custom implicit's number. The text shows the scaled number.",
+  "zh-CN": "200 会使每条自定义固定词缀的数值翻倍。文本显示缩放后的数值。"
+ },
+ "Can be one of a jackpot's effects": {
+  "ru": "Can be one of a jackpot's effects",
+  "zh-CN": "可成为头奖效果之一"
+ },
+ "Never roll (words)": {
+  "ru": "Never roll (words)",
+  "zh-CN": "永不掷出（关键词）"
+ },
+ "Lines whose id or text has one of these words, such as \"Freeze\" or \"curse_\".": {
+  "ru": "Lines whose id or text has one of these words, such as \"Freeze\" or \"curse_\".",
+  "zh-CN": "ID 或文本包含这些关键词之一的行，如「Freeze」或「curse_」。"
+ },
+ "Flasks: a custom implicit, 1 in": {
+  "ru": "Flasks: a custom implicit, 1 in",
+  "zh-CN": "药剂：自定义固定词缀，每"
+ },
+ "Of the flasks that drop (any rarity): one of 214 flask implicits that act when the flask is used, during its effect (\"During Effect, ...\"), or give a unique's effect during it (Headhunter's and 69 more). Marked, so loot filters show them. 0: never.": {
+  "ru": "Of the flasks that drop (any rarity): one of 214 flask implicits that act when the flask is used, during its effect (\"During Effect, ...\"), or give a unique's effect during it (Headhunter's and 69 more). Marked, so loot filters show them. 0: never.",
+  "zh-CN": "在掉落的药剂（任意稀有度）中：214 条药剂固定词缀之一，在使用药剂时、其效果期间（「效果期间，……」）生效，或在其期间赋予传奇的效果（猎首及另外 69 种）。会被标记，以便物品过滤器显示。0：从不。"
+ },
+ "Better effects are rarer": {
+  "ru": "Better effects are rarer",
+  "zh-CN": "更好的效果更稀有"
+ },
+ "A unique's effect is as likely as that unique is to drop, as the unique implicits on gear are. Off: every effect as likely.": {
+  "ru": "A unique's effect is as likely as that unique is to drop, as the unique implicits on gear are. Off: every effect as likely.",
+  "zh-CN": "传奇效果的几率与该传奇的掉落几率相同，如同装备上的传奇固定词缀。关闭：每种效果等概率。"
+ },
+ "Legacy uniques": {
+  "ru": "Legacy uniques",
+  "zh-CN": "遗产传奇"
+ },
+ "Old versions of uniques (Kaom's Heart before 1.0.0, Bramblejack before 3.19.0 ...) and uniques the game removed, from Path of Building's records (legacyuniques.json: 819 uniques, 692 with old versions, 163 removed). They drop from bosses.": {
+  "ru": "Old versions of uniques (Kaom's Heart before 1.0.0, Bramblejack before 3.19.0 ...) and uniques the game removed, from Path of Building's records (legacyuniques.json: 819 uniques, 692 with old versions, 163 removed). They drop from bosses.",
+  "zh-CN": "传奇物品的旧版本（1.0.0 之前的卡姆之心、3.19.0 之前的荆棘夹克……）以及游戏移除的传奇，来自 Path of Building 的记录（legacyuniques.json：819 件传奇，692 件有旧版本，163 件被移除）。它们由首领掉落。"
+ },
+ "Legacy uniques drop": {
+  "ru": "Legacy uniques drop",
+  "zh-CN": "遗产传奇掉落"
+ },
+ "Bosses (unique monsters): 1 in": {
+  "ru": "Bosses (unique monsters): 1 in",
+  "zh-CN": "首领（传奇怪物）：每"
+ },
+ "Rare monsters: 1 in": {
+  "ru": "Rare monsters: 1 in",
+  "zh-CN": "稀有怪物：每"
+ },
+ "0: never (the default).": {
+  "ru": "0: never (the default).",
+  "zh-CN": "0：从不（默认）。"
+ },
+ "The oldest version": {
+  "ru": "The oldest version",
+  "zh-CN": "最旧的版本"
+ },
+ "The newest old version": {
+  "ru": "The newest old version",
+  "zh-CN": "最新的旧版本"
+ },
+ "A random old version": {
+  "ru": "A random old version",
+  "zh-CN": "随机的旧版本"
+ },
+ "Which version drops": {
+  "ru": "Which version drops",
+  "zh-CN": "掉落哪个版本"
+ },
+ "Versions per unique": {
+  "ru": "Versions per unique",
+  "zh-CN": "每件传奇的版本"
+ },
+ "A unique's name to the version it drops as (as /exciting legacyuniques lists them: \"Pre 3.25.0\"), or random or newest. The others follow the setting above.": {
+  "ru": "A unique's name to the version it drops as (as /exciting legacyuniques lists them: \"Pre 3.25.0\"), or random or newest. The others follow the setting above.",
+  "zh-CN": "写出传奇名称及其掉落的版本（如 /exciting legacyuniques 所列：「3.25.0 之前」），或 random、newest。其余遵循上面的设置。"
+ },
+ "Old versions of uniques still in the game": {
+  "ru": "Old versions of uniques still in the game",
+  "zh-CN": "仍存在于游戏中的传奇旧版本"
+ },
+ "Uniques the game removed": {
+  "ru": "Uniques the game removed",
+  "zh-CN": "游戏移除的传奇"
+ },
+ "Body": {
+  "ru": "Body",
+  "zh-CN": "胸甲"
+ },
+ "Bow": {
+  "ru": "Bow",
+  "zh-CN": "弓"
+ },
+ "Claw": {
+  "ru": "Claw",
+  "zh-CN": "爪"
+ },
+ "Fishing": {
+  "ru": "Fishing",
+  "zh-CN": "钓鱼"
+ },
+ "Helmet": {
+  "ru": "Helmet",
+  "zh-CN": "头盔"
+ },
+ "Jewel": {
+  "ru": "Jewel",
+  "zh-CN": "珠宝"
+ },
+ "Quiver": {
+  "ru": "Quiver",
+  "zh-CN": "箭袋"
+ },
+ "Staff": {
+  "ru": "Staff",
+  "zh-CN": "法杖"
+ },
+ "Wand": {
+  "ru": "Wand",
+  "zh-CN": "权杖"
+ },
+ "Kinds of item": {
+  "ru": "Kinds of item",
+  "zh-CN": "物品种类"
+ },
+ "The item gets the Legacy mark: the loot filters show it with an orange border and beam.": {
+  "ru": "The item gets the Legacy mark: the loot filters show it with an orange border and beam.",
+  "zh-CN": "物品获得遗产标记：物品过滤器以橙色边框与光柱显示它。"
+ },
+ "Note which patch a legacy unique is from": {
+  "ru": "Note which patch a legacy unique is from",
+  "zh-CN": "在物品说明中注明遗产传奇来自哪个版本"
+ },
+ "A line at the bottom of the item with the last patch its version was in, e.g. \"Legacy version: last in patch 3.18 (changed in 3.19.0)\" or \"Legacy unique: last in patch 3.18 (removed in 3.19.0)\", as Sealed Cosmetics say where they dropped. Applies to legacy uniques made from now on.": {
+  "ru": "A line at the bottom of the item with the last patch its version was in, e.g. \"Legacy version: last in patch 3.18 (changed in 3.19.0)\" or \"Legacy unique: last in patch 3.18 (removed in 3.19.0)\", as Sealed Cosmetics say where they dropped. Applies to legacy uniques made from now on.",
+  "zh-CN": "物品底部一行标注其版本最后所在的版本，如「遗产版本：最后出现于 3.18 版本（3.19.0 中改动）」或「遗产传奇：最后出现于 3.18 版本（3.19.0 中移除）」，如同封存外观注明其掉落出处。适用于此后生成的遗产传奇。"
+ },
+ "Say in chat when one drops": {
+  "ru": "Say in chat when one drops",
+  "zh-CN": "掉落时在聊天中提示"
+ },
+ "Never drop (names or parts of names)": {
+  "ru": "Never drop (names or parts of names)",
+  "zh-CN": "永不掉落（名称或名称片段）"
+ },
+ "Legacy currencies": {
+  "ru": "Legacy currencies",
+  "zh-CN": "遗产通货"
+ },
+ "Currencies the game no longer drops: Harbinger's (Orb of Binding, Ancient Orb, Orb of Horizons, Harbinger's Orb, shards), Scourge's Tainted ones and the Orb of Dominance. The server already uses most of them; this mod gives Orb of Horizons, Harbinger's Orb, Tainted Mythic Orb, Tainted Divine Teardrop and Orb of Dominance their use (private build). Eternal Orbs and Enchants are in the legacy group.": {
+  "ru": "Currencies the game no longer drops: Harbinger's (Orb of Binding, Ancient Orb, Orb of Horizons, Harbinger's Orb, shards), Scourge's Tainted ones and the Orb of Dominance. The server already uses most of them; this mod gives Orb of Horizons, Harbinger's Orb, Tainted Mythic Orb, Tainted Divine Teardrop and Orb of Dominance their use (private build). Eternal Orbs and Enchants are in the legacy group.",
+  "zh-CN": "游戏不再掉落的通货：先驱的（束缚石、远古石、地平线石、先驱石、碎片）、异度天灾的污秽系列以及统治之石。服务器已能使用其中大多数；本模组为地平线石、先驱石、污秽神话石、污秽神圣泪滴与统治之石赋予用途（私人版本）。永恒石与附魔属于遗产组。"
+ },
+ "Legacy currencies drop": {
+  "ru": "Legacy currencies drop",
+  "zh-CN": "遗产通货掉落"
+ },
+ "Monster drop chances: 1 in": {
+  "ru": "Monster drop chances: 1 in",
+  "zh-CN": "怪物掉落几率：每"
+ },
+ "A currency's name to 1 in this many normal monsters (magic 3 times as likely, rare 6, unique 10). 0 or removing a line: never. Any stackable currency the client has can be added.": {
+  "ru": "A currency's name to 1 in this many normal monsters (magic 3 times as likely, rare 6, unique 10). 0 or removing a line: never. Any stackable currency the client has can be added.",
+  "zh-CN": "写出通货名称及每 N 个普通怪物中 1 个（魔法 3 倍，稀有 6 倍，传奇 10 倍）。0 或删除一行：从不。客户端拥有的任意可堆叠通货都可加入。"
+ },
+ "Strongbox drop chances: 1 in": {
+  "ru": "Strongbox drop chances: 1 in",
+  "zh-CN": "宝箱掉落几率：每"
+ },
+ "A currency's name to 1 in this many strongboxes opened (private build).": {
+  "ru": "A currency's name to 1 in this many strongboxes opened (private build).",
+  "zh-CN": "写出通货名称及每 N 个开启的宝箱中 1 个（私人版本）。"
+ },
+ "Uses for the five without one": {
+  "ru": "Uses for the five without one",
+  "zh-CN": "为五种尚无用途的通货赋予用途"
+ },
+ "Orb of Horizons (another map of its tier), Harbinger's Orb (a map of the next tier), Tainted Mythic Orb (a corrupted rare becomes a corrupted unique), Tainted Divine Teardrop (a modifier of a corrupted item moves a tier), Orb of Dominance (elevates an influenced modifier).": {
+  "ru": "Orb of Horizons (another map of its tier), Harbinger's Orb (a map of the next tier), Tainted Mythic Orb (a corrupted rare becomes a corrupted unique), Tainted Divine Teardrop (a modifier of a corrupted item moves a tier), Orb of Dominance (elevates an influenced modifier).",
+  "zh-CN": "地平线石（同阶的另一张地图）、先驱石（高一阶的地图）、污秽神话石（腐化稀有变为腐化传奇）、污秽神圣泪滴（腐化物品的一条词缀移动一阶）、统治之石（提升一条势力词缀）。"
+ },
+ "Harbinger's Orb: highest map tier": {
+  "ru": "Harbinger's Orb: highest map tier",
+  "zh-CN": "先驱石：最高地图阶位"
+ },
+ "Orb of Horizons keeps the map's modifiers": {
+  "ru": "Orb of Horizons keeps the map's modifiers",
+  "zh-CN": "地平线石保留地图词缀"
+ },
+ "Tainted Divine Teardrop: chance to go down a tier instead (%)": {
+  "ru": "Tainted Divine Teardrop: chance to go down a tier instead (%)",
+  "zh-CN": "污秽神圣泪滴：反而降低一阶的几率（%）"
+ },
+ "Tainted Mythic Orb: any unique of the item's class": {
+  "ru": "Tainted Mythic Orb: any unique of the item's class",
+  "zh-CN": "污秽神话石：可变为该物品类别的任意传奇"
+ },
+ "Off: only uniques of the same base type.": {
+  "ru": "Off: only uniques of the same base type.",
+  "zh-CN": "关闭：仅同基底类型的传奇。"
+ },
+ "Orb of Dominance removes another influenced modifier": {
+  "ru": "Orb of Dominance removes another influenced modifier",
+  "zh-CN": "统治之石会移除另一条势力词缀"
+ },
+ "As the game did. Off: it only elevates.": {
+  "ru": "As the game did. Off: it only elevates.",
+  "zh-CN": "与游戏原有一致。关闭：它只提升。"
+ },
+ "Legacy of Phrecia's Idols from more places, each with its own chance (1 in X; 0: never). They go in the Idol inventory (the map device's storage grid in the Atlas screen's side panel) when the server's Idols module is on in your league, and work beside the scarabs in the device. Now and then an Idol has a scarab's effect as an implicit.": {
+  "ru": "Legacy of Phrecia's Idols from more places, each with its own chance (1 in X; 0: never). They go in the Idol inventory (the map device's storage grid in the Atlas screen's side panel) when the server's Idols module is on in your league, and work beside the scarabs in the device. Now and then an Idol has a scarab's effect as an implicit.",
+  "zh-CN": "弗雷西亚遗产的神像可从更多地方掉落，各有其几率（1/X；0：从不）。当服务器的神像模块在你的联盟中开启时，它们会进入神像背包（图鉴界面侧栏中地图装置的存储格），并在装置中与圣甲虫一同生效。偶尔神像会将圣甲虫效果作为固定词缀。"
+ },
+ "Idols drop": {
+  "ru": "Idols drop",
+  "zh-CN": "神像掉落"
+ },
+ "In maps only": {
+  "ru": "In maps only",
+  "zh-CN": "仅限地图内"
+ },
+ "Normal monsters: 1 in": {
+  "ru": "Normal monsters: 1 in",
+  "zh-CN": "普通怪物：每"
+ },
+ "Magic monsters: 1 in": {
+  "ru": "Magic monsters: 1 in",
+  "zh-CN": "魔法怪物：每"
+ },
+ "Rogue Exiles: 1 in": {
+  "ru": "Rogue Exiles: 1 in",
+  "zh-CN": "流亡者：每"
+ },
+ "Strongboxes: 1 in": {
+  "ru": "Strongboxes: 1 in",
+  "zh-CN": "宝箱：每"
+ },
+ "Private build.": {
+  "ru": "Private build.",
+  "zh-CN": "私人版本。"
+ },
+ "Rare Idols (%)": {
+  "ru": "Rare Idols (%)",
+  "zh-CN": "稀有神像（%）"
+ },
+ "The rest are magic.": {
+  "ru": "The rest are magic.",
+  "zh-CN": "其余为魔法品质。"
+ },
+ "Unique Idols: 1 in": {
+  "ru": "Unique Idols: 1 in",
+  "zh-CN": "传奇神像：每"
+ },
+ "Of the Idols that drop. 0: never.": {
+  "ru": "Of the Idols that drop. 0: never.",
+  "zh-CN": "在掉落的神像中。0：从不。"
+ },
+ "A scarab's effect as an implicit: 1 in": {
+  "ru": "A scarab's effect as an implicit: 1 in",
+  "zh-CN": "圣甲虫效果作为固定词缀：每"
+ },
+ "Of the Idols that drop: one of the 198 scarab effects' own map modifiers on the Idol. 0: never.": {
+  "ru": "Of the Idols that drop: one of the 198 scarab effects' own map modifiers on the Idol. 0: never.",
+  "zh-CN": "在掉落的神像中：198 种圣甲虫效果之一自身的地图词缀出现在神像上。0：从不。"
+ },
+ "Scarab effects on such an Idol": {
+  "ru": "Scarab effects on such an Idol",
+  "zh-CN": "此类神像上的圣甲虫效果"
+ },
+ "Drop unidentified": {
+  "ru": "Drop unidentified",
+  "zh-CN": "未鉴定掉落"
+ },
+ "As the game's: an unidentified Idol does nothing until identified.": {
+  "ru": "As the game's: an unidentified Idol does nothing until identified.",
+  "zh-CN": "与游戏一致：未鉴定的神像在鉴定前不生效。"
+ },
+ "Exciting Idols: 1 in": {
+  "ru": "Exciting Idols: 1 in",
+  "zh-CN": "惊喜神像：每"
+ },
+ "Of the Idols that drop: one of 182 map modifiers (old leaguestones, Atlas sextants and other map modifiers) that change maps in fun ways (more Rogue Exiles, Strongboxes with Rare Items, extra Shrines, Harbingers, Essences, Tormented Spirits ...) as an implicit, and the Exciting mark. 0: never.": {
+  "ru": "Of the Idols that drop: one of 182 map modifiers (old leaguestones, Atlas sextants and other map modifiers) that change maps in fun ways (more Rogue Exiles, Strongboxes with Rare Items, extra Shrines, Harbingers, Essences, Tormented Spirits ...) as an implicit, and the Exciting mark. 0: never.",
+  "zh-CN": "在掉落的神像中：182 种地图词缀之一（旧赛季石、图鉴六分仪及其他地图词缀）作为固定词缀，以有趣的方式改变地图（更多流亡者、含稀有物品的宝箱、额外神龛、先驱、精华、受折磨的灵魂……），并带惊喜标记。0：从不。"
+ },
+ "Fun map modifiers on such an Idol": {
+  "ru": "Fun map modifiers on such an Idol",
+  "zh-CN": "此类神像上的趣味地图词缀"
+ },
+ "Never on Idols (words)": {
+  "ru": "Never on Idols (words)",
+  "zh-CN": "永不出现在神像上（关键词）"
+ },
+ "Map modifiers whose stat or text has one of these words (idolimplicits.json lists them).": {
+  "ru": "Map modifiers whose stat or text has one of these words (idolimplicits.json lists them).",
+  "zh-CN": "属性或文本包含这些关键词之一的地图词缀（idolimplicits.json 列出了它们）。"
+ },
+ "Better ones are rarer": {
+  "ru": "Better ones are rarer",
+  "zh-CN": "更好的更稀有"
+ },
+ "Atlas sextant modifiers keep their old sextant weights (a Winged Scarab's 50 against a Rusted's 520); the others are as likely as the most common. Off: all as likely.": {
+  "ru": "Atlas sextant modifiers keep their old sextant weights (a Winged Scarab's 50 against a Rusted's 520); the others are as likely as the most common. Off: all as likely.",
+  "zh-CN": "图鉴六分仪词缀保留其旧的六分仪权重（翼状圣甲虫为 50，锈蚀圣甲虫为 520）；其余与最常见者等概率。关闭：全部等概率。"
+ },
+ "Mirage": {
+  "ru": "Mirage",
+  "zh-CN": "幻象"
+ },
+ "What the Mirage league left that the server can use (its Mirage encounters are not built): The Black Barya, which opens Saresh, of the Weeping Black's arena in the map device, Saresh's Mirage uniques, and Screams of the Desiccated with two shrine buffs. Each chance is 1 in X; 0: never.": {
+  "ru": "What the Mirage league left that the server can use (its Mirage encounters are not built): The Black Barya, which opens Saresh, of the Weeping Black's arena in the map device, Saresh's Mirage uniques, and Screams of the Desiccated with two shrine buffs. Each chance is 1 in X; 0: never.",
+  "zh-CN": "幻象联盟遗留、服务器可用之物（其幻象遭遇尚未实装）：黑巴尔雅，可在地图装置中开启「泣黑者」萨雷什的竞技场；萨雷什的幻象传奇；以及带两种神龛加成的干枯尖啸。每项几率为 1/X；0：从不。"
+ },
+ "Mirage drops": {
+  "ru": "Mirage drops",
+  "zh-CN": "幻象掉落"
+ },
+ "The Black Barya drops in maps only": {
+  "ru": "The Black Barya drops in maps only",
+  "zh-CN": "黑巴尔雅只在地图内掉落"
+ },
+ "The Black Barya from bosses (unique monsters): 1 in": {
+  "ru": "The Black Barya from bosses (unique monsters): 1 in",
+  "zh-CN": "首领（传奇怪物）掉落黑巴尔雅：每"
+ },
+ "The Black Barya from rare monsters: 1 in": {
+  "ru": "The Black Barya from rare monsters: 1 in",
+  "zh-CN": "稀有怪物掉落黑巴尔雅：每"
+ },
+ "The Black Barya from strongboxes: 1 in": {
+  "ru": "The Black Barya from strongboxes: 1 in",
+  "zh-CN": "宝箱掉落黑巴尔雅：每"
+ },
+ "The Black Barya from Faridun Rogue Exiles: 1 in": {
+  "ru": "The Black Barya from Faridun Rogue Exiles: 1 in",
+  "zh-CN": "法里顿流亡者掉落黑巴尔雅：每"
+ },
+ "Saresh drops a Mirage unique: 1 in": {
+  "ru": "Saresh drops a Mirage unique: 1 in",
+  "zh-CN": "萨雷什掉落幻象传奇：每"
+ },
+ "One of the 13, as likely as each drops elsewhere (Screams of the Desiccated and The Sands of Time the rarest).": {
+  "ru": "One of the 13, as likely as each drops elsewhere (Screams of the Desiccated and The Sands of Time the rarest).",
+  "zh-CN": "13 件之一，其几率与各处掉落时相同（干枯尖啸与时之沙最为稀有）。"
+ },
+ "Saresh drops Screams of the Desiccated: 1 in": {
+  "ru": "Saresh drops Screams of the Desiccated: 1 in",
+  "zh-CN": "萨雷什掉落干枯尖啸：每"
+ },
+ "Dedicated chance on Saresh's Mirage unique drop (default 1 in 5 = 20%). 0: use normal global unique weight (~1 in 143).": {
+  "ru": "Dedicated chance on Saresh's Mirage unique drop (default 1 in 5 = 20%). 0: use normal global unique weight (~1 in 143).",
+  "zh-CN": "萨雷什掉落幻象传奇时的专属几率（默认 1/5，即 20%）。0：使用普通的全局传奇权重（约 1/143）。"
+ },
+ "Other bosses drop a Mirage unique: 1 in": {
+  "ru": "Other bosses drop a Mirage unique: 1 in",
+  "zh-CN": "其他首领掉落幻象传奇：每"
+ },
+ "0: only Saresh.": {
+  "ru": "0: only Saresh.",
+  "zh-CN": "0：仅萨雷什掉落。"
+ },
+ "Screams of the Desiccated has two shrine buffs": {
+  "ru": "Screams of the Desiccated has two shrine buffs",
+  "zh-CN": "干枯尖啸带有两种神龛加成"
+ },
+ "The server's data has only its first version (always Acceleration Shrine).": {
+  "ru": "The server's data has only its first version (always Acceleration Shrine).",
+  "zh-CN": "服务器数据中只有它的第一版（始终为加速神龛）。"
+ },
+ "Any two of its thirteen shrines": {
+  "ru": "Any two of its thirteen shrines",
+  "zh-CN": "其十三种神龛中的任意两种"
+ },
+ "On (a buff): any two different ones (Divine Shrine was never one of them). Off: as the game did, one offensive shrine and one other.": {
+  "ru": "On (a buff): any two different ones (Divine Shrine was never one of them). Off: as the game did, one offensive shrine and one other.",
+  "zh-CN": "开启（加成）：任意两种不同的（神圣神龛从来不在其中）。关闭：与游戏原有一致，一个进攻神龛加另一个。"
+ },
+ "Unobtainable uniques aquirable?": {
+  "ru": "Unobtainable uniques aquirable?",
+  "zh-CN": "不可获得的传奇可获取？"
+ },
+ "Uniques the server has no working source for yet (295 when this was made: their league content, boss or card isn't built, such as Heist's Replicas, Sanctum, the Incursion temple, Abyssal Depths, Breach lords, Delve, Ancestor and race rewards) drop from the normal drops, bosses, Rogue Exiles and strongboxes instead. One the server starts dropping normally leaves the list by itself. Each chance is 1 in X; 0: never.": {
+  "ru": "Uniques the server has no working source for yet (295 when this was made: their league content, boss or card isn't built, such as Heist's Replicas, Sanctum, the Incursion temple, Abyssal Depths, Breach lords, Delve, Ancestor and race rewards) drop from the normal drops, bosses, Rogue Exiles and strongboxes instead. One the server starts dropping normally leaves the list by itself. Each chance is 1 in X; 0: never.",
+  "zh-CN": "服务器尚无有效来源的传奇（编写此说明时为 295 件：其联盟内容、首领或卡片尚未实装，如夺宝奇兵复制品、圣所、穿越神庙、深渊、裂隙领主、挖矿、先祖及竞速奖励）改为从普通掉落、首领、流亡者与宝箱中掉落。服务器一旦开始正常掉落某件，它便自动移出列表。每项几率为 1/X；0：从不。"
+ },
+ "Unobtainable uniques can drop": {
+  "ru": "Unobtainable uniques can drop",
+  "zh-CN": "不可获得的传奇可掉落"
+ },
+ "A unique that drops is one of these instead: 1 in": {
+  "ru": "A unique that drops is one of these instead: 1 in",
+  "zh-CN": "掉落的传奇改为这些之一：每"
+ },
+ "Puts them in the normal drop pool without more uniques dropping overall.": {
+  "ru": "Puts them in the normal drop pool without more uniques dropping overall.",
+  "zh-CN": "把它们放入普通掉落池，但传奇掉落总量不会增加。"
+ },
+ "Bosses (unique monsters) drop one: 1 in": {
+  "ru": "Bosses (unique monsters) drop one: 1 in",
+  "zh-CN": "首领（传奇怪物）掉落一件：每"
+ },
+ "Pinnacle bosses drop one: 1 in": {
+  "ru": "Pinnacle bosses drop one: 1 in",
+  "zh-CN": "巅峰首领掉落一件：每"
+ },
+ "The Shaper, the Elder, the Maven, Sirus, the Eater of Worlds, the Searing Exarch, Atziri and uber bosses.": {
+  "ru": "The Shaper, the Elder, the Maven, Sirus, the Eater of Worlds, the Searing Exarch, Atziri and uber bosses.",
+  "zh-CN": "塑界者、裂界者、释界、赛勒斯、灭界者、焚界者、阿兹里以及终极首领。"
+ },
+ "Rogue Exiles drop one: 1 in": {
+  "ru": "Rogue Exiles drop one: 1 in",
+  "zh-CN": "流亡者掉落一件：每"
+ },
+ "Strongboxes hold one: 1 in": {
+  "ru": "Strongboxes hold one: 1 in",
+  "zh-CN": "宝箱含有一件：每"
+ },
+ "Bosses, Rogue Exiles and strongboxes in maps only": {
+  "ru": "Bosses, Rogue Exiles and strongboxes in maps only",
+  "zh-CN": "仅限地图内的首领、流亡者与宝箱"
+ },
+ "The in-place-of chance works everywhere either way.": {
+  "ru": "The in-place-of chance works everywhere either way.",
+  "zh-CN": "无论此开关如何，替代掉落的几率在所有地方都生效。"
+ },
+ "Heist: Replicas and Curio Display uniques": {
+  "ru": "Heist: Replicas and Curio Display uniques",
+  "zh-CN": "夺宝奇兵：复制品与珍品展示传奇"
+ },
+ "Sanctum: Lycia's uniques and the relics": {
+  "ru": "Sanctum: Lycia's uniques and the relics",
+  "zh-CN": "圣所：莉西亚的传奇与遗物"
+ },
+ "Ultimatum: the Trialmaster's uniques": {
+  "ru": "Ultimatum: the Trialmaster's uniques",
+  "zh-CN": "最后通牒：试炼之主的传奇"
+ },
+ "Race and event rewards": {
+  "ru": "Race and event rewards",
+  "zh-CN": "竞速与活动奖励"
+ },
+ "Demigod's items, Star of Wraeclast, Talisman of the Victor. The real game never dropped these.": {
+  "ru": "Demigod's items, Star of Wraeclast, Talisman of the Victor. The real game never dropped these.",
+  "zh-CN": "半神物品、瓦拉克拉斯之星、胜利者护符。真实游戏从未掉落这些。"
+ },
+ "Unique idols": {
+  "ru": "Unique idols",
+  "zh-CN": "传奇神像"
+ },
+ "The Idols part drops these already.": {
+  "ru": "The Idols part drops these already.",
+  "zh-CN": "神像部分已经掉落这些。"
+ },
+ "All the others": {
+  "ru": "All the others",
+  "zh-CN": "所有其他"
+ },
+ "League uniques such as the Incursion temple's, Abyssal Depths', the Breach lords', Delve's, Ancestor's and Betrayal's.": {
+  "ru": "League uniques such as the Incursion temple's, Abyssal Depths', the Breach lords', Delve's, Ancestor's and Betrayal's.",
+  "zh-CN": "联盟传奇，如穿越神庙、深渊、裂隙领主、挖矿、先祖与背叛的传奇。"
+ },
+ "Never these (unique names)": {
+  "ru": "Never these (unique names)",
+  "zh-CN": "永不这些（传奇名称）"
+ },
+ "Also these (unique names)": {
+  "ru": "Also these (unique names)",
+  "zh-CN": "也包括这些（传奇名称）"
+ },
+ "Any unique, even one that drops normally.": {
+  "ru": "Any unique, even one that drops normally.",
+  "zh-CN": "任意传奇，即使是可正常掉落的。"
+ },
+ "Rarer uniques are rarer": {
+  "ru": "Rarer uniques are rarer",
+  "zh-CN": "越稀有的传奇越稀有"
+ },
+ "Each weighs what the server's drop tables give it; off: all weigh the same.": {
+  "ru": "Each weighs what the server's drop tables give it; off: all weigh the same.",
+  "zh-CN": "每件按其服务器掉落表赋予的权重；关闭：全部等权重。"
+ },
+ "Weight of one with no weight of its own (or all, with the setting above off)": {
+  "ru": "Weight of one with no weight of its own (or all, with the setting above off)",
+  "zh-CN": "无自身权重者的权重（或上述设置关闭时的全部）"
+ },
+ "How often divination cards drop, every card in every area (The Doctor in Burial Chambers too), from monsters, chests and strongboxes.": {
+  "ru": "How often divination cards drop, every card in every area (The Doctor in Burial Chambers too), from monsters, chests and strongboxes.",
+  "zh-CN": "命运卡掉落的频率，每张卡在每个区域都可掉落（葬骨之室的「医生」亦然），来自怪物、宝箱与宝箱柜。"
+ },
+ "Card drop chance": {
+  "ru": "Card drop chance",
+  "zh-CN": "卡片掉落几率"
+ },
+ "How often a kill drops a divination card: 1 as the server has it, 3 three times as often, 0.5 half as often. Each card still drops one at a time.": {
+  "ru": "How often a kill drops a divination card: 1 as the server has it, 3 three times as often, 0.5 half as often. Each card still drops one at a time.",
+  "zh-CN": "每次击杀掉落命运卡的频率：1 为服务器原样，3 为三倍，0.5 为一半。每张卡仍一次掉落一张。"
+ },
+ "One card's own chance (card name: factor)": {
+  "ru": "One card's own chance (card name: factor)",
+  "zh-CN": "单张卡的几率（卡名：系数）"
+ },
+ "How much likelier that card is to be the one that drops, e.g. \"The Doctor\": 5.": {
+  "ru": "How much likelier that card is to be the one that drops, e.g. \"The Doctor\": 5.",
+  "zh-CN": "该卡成为掉落卡片的几率高多少，如「医生」：5。"
+ },
+ "Copies of each card that drops": {
+  "ru": "Copies of each card that drops",
+  "zh-CN": "每张掉落卡片的份数"
+ },
+ "Not the chance: every card that drops comes this many times (2: two of it). 1: one, as the server has it.": {
+  "ru": "Not the chance: every card that drops comes this many times (2: two of it). 1: one, as the server has it.",
+  "zh-CN": "不是几率：每张掉落的卡片都以此份数出现（2：两张）。1：一张，与服务器一致。"
+ },
+ "One card's own copies (card name: copies)": {
+  "ru": "One card's own copies (card name: copies)",
+  "zh-CN": "单张卡的份数（卡名：份数）"
+ },
+ "Over the copies above, e.g. \"The Doctor\": 2.": {
+  "ru": "Over the copies above, e.g. \"The Doctor\": 2.",
+  "zh-CN": "覆盖上面的份数，如「医生」：2。"
+ },
+ "Ascendant jewels": {
+  "ru": "Ascendant jewels",
+  "zh-CN": "升华珠宝"
+ },
+ "Jewels can roll \"Allocates <ascendancy passive>\" implicits that grant that Ascendancy node while socketed in the passive tree, on any class. Multi-choice nodes roll one of their options directly on the jewel.": {
+  "ru": "Jewels can roll \"Allocates <ascendancy passive>\" implicits that grant that Ascendancy node while socketed in the passive tree, on any class. Multi-choice nodes roll one of their options directly on the jewel.",
+  "zh-CN": "珠宝可掷出「分配〈升华天赋〉」固定词缀，镶嵌在天赋树中时为任意职业授予该升华节点。多选节点会将其某个选项直接掷在珠宝上。"
+ },
+ "On": {
+  "ru": "On",
+  "zh-CN": "开启"
+ },
+ "Normal Jewel chance (0.002 = 0.2%)": {
+  "ru": "Normal Jewel chance (0.002 = 0.2%)",
+  "zh-CN": "普通珠宝几率（0.002 = 0.2%）"
+ },
+ "Chance for a dropped normal Jewel to roll Ascendancy node implicit(s).": {
+  "ru": "Chance for a dropped normal Jewel to roll Ascendancy node implicit(s).",
+  "zh-CN": "掉落的普通珠宝掷出升华节点固定词缀的几率。"
+ },
+ "Abyss Jewel chance (0.001 = 0.1%)": {
+  "ru": "Abyss Jewel chance (0.001 = 0.1%)",
+  "zh-CN": "深渊珠宝几率（0.001 = 0.1%）"
+ },
+ "Chance for a dropped Abyss Jewel to roll Ascendancy node implicit(s).": {
+  "ru": "Chance for a dropped Abyss Jewel to roll Ascendancy node implicit(s).",
+  "zh-CN": "掉落的深渊珠宝掷出升华节点固定词缀的几率。"
+ },
+ "Cluster Jewel chance": {
+  "ru": "Cluster Jewel chance",
+  "zh-CN": "星团珠宝几率"
+ },
+ "Chance for a dropped Cluster Jewel to roll Ascendancy node implicit(s). Works in open cluster sockets too.": {
+  "ru": "Chance for a dropped Cluster Jewel to roll Ascendancy node implicit(s). Works in open cluster sockets too.",
+  "zh-CN": "掉落的星团珠宝掷出升华节点固定词缀的几率。对开放的星团插槽也生效。"
+ },
+ "Chance for 2 Ascendancy nodes": {
+  "ru": "Chance for 2 Ascendancy nodes",
+  "zh-CN": "出现 2 个升华节点的几率"
+ },
+ "Chance for 3 Ascendancy nodes": {
+  "ru": "Chance for 3 Ascendancy nodes",
+  "zh-CN": "出现 3 个升华节点的几率"
+ },
+ "Subset of the 2-node roll: e.g. 0.15 and 0.001 give 14.9% two nodes and 0.1% three nodes.": {
+  "ru": "Subset of the 2-node roll: e.g. 0.15 and 0.001 give 14.9% two nodes and 0.1% three nodes.",
+  "zh-CN": "为 2 节点掷骰的子集：如 0.15 与 0.001 产生 14.9% 的两节点与 0.1% 的三节点。"
+ },
+ "Normal ascendancies' nodes": {
+  "ru": "Normal ascendancies' nodes",
+  "zh-CN": "普通升华的节点"
+ },
+ "Phrecia ascendancies' nodes": {
+  "ru": "Phrecia ascendancies' nodes",
+  "zh-CN": "弗雷西亚升华的节点"
+ },
+ "Their own nodes (Aristocrat, Polytheist, Surfcaster...), in every league. The Harbinger's companion summons stay out: only the Phrecia league runs them.": {
+  "ru": "Their own nodes (Aristocrat, Polytheist, Surfcaster...), in every league. The Harbinger's companion summons stay out: only the Phrecia league runs them.",
+  "zh-CN": "其专属节点（贵族、多神论者、冲浪者……），在所有联盟中生效。先驱者的随从召唤除外：只有弗雷西亚联盟会运行它们。"
+ },
+ "Reliquarian and Luminary nodes": {
+  "ru": "Reliquarian and Luminary nodes",
+  "zh-CN": "圣物师与光辉者的节点"
+ },
+ "Nodes the game no longer uses ([UNUSED])": {
+  "ru": "Nodes the game no longer uses ([UNUSED])",
+  "zh-CN": "游戏不再使用的节点（[UNUSED]）"
+ },
+ "Old nodes still in the game data. Some may do little or nothing.": {
+  "ru": "Old nodes still in the game data. Some may do little or nothing.",
+  "zh-CN": "仍存在于游戏数据中的旧节点。有些可能收效甚微或无效。"
+ },
+ "Notables only": {
+  "ru": "Notables only",
+  "zh-CN": "仅核心天赋"
+ },
+ "Off: the small ascendancy nodes can roll too.": {
+  "ru": "Off: the small ascendancy nodes can roll too.",
+  "zh-CN": "关闭：小型升华节点也可掷出。"
+ },
+ "Unique jewels can get them too": {
+  "ru": "Unique jewels can get them too",
+  "zh-CN": "传奇珠宝也可获得"
+ },
+ "Only roll in Maps": {
+  "ru": "Only roll in Maps",
+  "zh-CN": "仅在地图内掷出"
+ },
+ "Also roll on Jewels from chests and strongboxes": {
+  "ru": "Also roll on Jewels from chests and strongboxes",
+  "zh-CN": "也掷出在宝箱与宝箱柜掉落的珠宝上"
+ },
+ "Say so in chat when one drops": {
+  "ru": "Say so in chat when one drops",
+  "zh-CN": "掉落时在聊天中提示"
+ },
+ "Describe passives in item note": {
+  "ru": "Describe passives in item note",
+  "zh-CN": "在物品说明中描述天赋"
+ },
+ "Write what each allocated passive or ascendancy does into the jewel's item note when it drops.": {
+  "ru": "Write what each allocated passive or ascendancy does into the jewel's item note when it drops.",
+  "zh-CN": "掉落时，将每个已分配的天赋或升华的效果写入珠宝的物品说明。"
+ },
+ "Weight of a normal ascendancy node": {
+  "ru": "Weight of a normal ascendancy node",
+  "zh-CN": "普通升华节点的权重"
+ },
+ "Weight of a Phrecia node": {
+  "ru": "Weight of a Phrecia node",
+  "zh-CN": "弗雷西亚节点的权重"
+ },
+ "Weight of a Reliquarian or Luminary node": {
+  "ru": "Weight of a Reliquarian or Luminary node",
+  "zh-CN": "圣物师或光辉者节点的权重"
+ },
+ "Weight of an unused node": {
+  "ru": "Weight of an unused node",
+  "zh-CN": "未使用节点的权重"
+ },
+ "Never roll these": {
+  "ru": "Never roll these",
+  "zh-CN": "永不掷出这些"
+ },
+ "Node names or ascendancy names (Juggernaut, Polytheist...).": {
+  "ru": "Node names or ascendancy names (Juggernaut, Polytheist...).",
+  "zh-CN": "节点名称或升华名称（坚魂、多神论者……）。"
+ },
+ "Own weights": {
+  "ru": "Own weights",
+  "zh-CN": "自身权重"
+ },
+ "By node name (its weight) or ascendancy name (multiplies its nodes' weight): Unbreakable 5, Surfcaster 0.5.": {
+  "ru": "By node name (its weight) or ascendancy name (multiplies its nodes' weight): Unbreakable 5, Surfcaster 0.5.",
+  "zh-CN": "按节点名称（其权重）或升华名称（乘以其节点权重）：坚不可摧 5，冲浪者 0.5。"
+ },
+ "Dedicated bonus drop sources (monsters, bosses & chests)": {
+  "ru": "Dedicated bonus drop sources (monsters, bosses & chests)",
+  "zh-CN": "专属额外掉落来源（怪物、首领与宝箱）"
+ },
+ "Optional extra Ascendant Jewel drops from specific monster rarities, bosses, or chests. 3 nodes is rolled first, then 2, then 1 (at most one bonus jewel per kill or chest).": {
+  "ru": "Optional extra Ascendant Jewel drops from specific monster rarities, bosses, or chests. 3 nodes is rolled first, then 2, then 1 (at most one bonus jewel per kill or chest).",
+  "zh-CN": "从特定怪物稀有度、首领或宝箱额外掉落升华珠宝的可选设置。先掷 3 节点，再掷 2 节点，最后 1 节点（每次击杀或每个宝箱最多一颗额外珠宝）。"
+ },
+ "Normal (white) monsters": {
+  "ru": "Normal (white) monsters",
+  "zh-CN": "普通（白色）怪物"
+ },
+ "1 in N: a jewel with one node (0: never)": {
+  "ru": "1 in N: a jewel with one node (0: never)",
+  "zh-CN": "每 N 中 1：一颗带 1 个节点的珠宝（0：从不）"
+ },
+ "1 in N: a jewel with two nodes (0: never)": {
+  "ru": "1 in N: a jewel with two nodes (0: never)",
+  "zh-CN": "每 N 中 1：一颗带 2 个节点的珠宝（0：从不）"
+ },
+ "1 in N: a jewel with three nodes (0: never)": {
+  "ru": "1 in N: a jewel with three nodes (0: never)",
+  "zh-CN": "每 N 中 1：一颗带 3 个节点的珠宝（0：从不）"
+ },
+ "Lowest map tier (0: anywhere)": {
+  "ru": "Lowest map tier (0: anywhere)",
+  "zh-CN": "最低地图阶位（0：任意）"
+ },
+ "Above 0: only in maps of that tier or higher (16: T16 and up).": {
+  "ru": "Above 0: only in maps of that tier or higher (16: T16 and up).",
+  "zh-CN": "大于 0：仅在该阶位及以上的地图中（16：T16 及以上）。"
+ },
+ "Magic monsters": {
+  "ru": "Magic monsters",
+  "zh-CN": "魔法怪物"
+ },
+ "Rare monsters": {
+  "ru": "Rare monsters",
+  "zh-CN": "稀有怪物"
+ },
+ "Map bosses": {
+  "ru": "Map bosses",
+  "zh-CN": "地图首领"
+ },
+ "Unique monsters in maps that are not pinnacle or uber bosses.": {
+  "ru": "Unique monsters in maps that are not pinnacle or uber bosses.",
+  "zh-CN": "地图中非巅峰或终极首领的传奇怪物。"
+ },
+ "Pinnacle bosses": {
+  "ru": "Pinnacle bosses",
+  "zh-CN": "巅峰首领"
+ },
+ "The Shaper, the Elder, the conquerors, Sirus, the Maven, the Searing Exarch, the Eater of Worlds, Atziri and the like.": {
+  "ru": "The Shaper, the Elder, the conquerors, Sirus, the Maven, the Searing Exarch, the Eater of Worlds, Atziri and the like.",
+  "zh-CN": "塑界者、裂界者、征服者、赛勒斯、释界、焚界者、灭界者、阿兹里等。"
+ },
+ "Uber bosses": {
+  "ru": "Uber bosses",
+  "zh-CN": "终极首领"
+ },
+ "The uber versions of the pinnacle bosses.": {
+  "ru": "The uber versions of the pinnacle bosses.",
+  "zh-CN": "巅峰首领的终极版本。"
+ },
+ "Rogue exiles": {
+  "ru": "Rogue exiles",
+  "zh-CN": "流亡者"
+ },
+ "Each time he dies in the Labyrinth.": {
+  "ru": "Each time he dies in the Labyrinth.",
+  "zh-CN": "它每次在迷宫中死亡时。"
+ },
+ "Labyrinth chests": {
+  "ru": "Labyrinth chests",
+  "zh-CN": "迷宫宝箱"
+ },
+ "The server has no treasure room chests yet: these are rolled when Izaro dies (see below), and from real ones once they exist.": {
+  "ru": "The server has no treasure room chests yet: these are rolled when Izaro dies (see below), and from real ones once they exist.",
+  "zh-CN": "服务器尚无宝藏室宝箱：这些在伊扎罗死亡时掷取（见下），待真实宝箱存在后从其掷取。"
+ },
+ "Strongboxes": {
+  "ru": "Strongboxes",
+  "zh-CN": "宝箱"
+ },
+ "Bosses outside maps": {
+  "ru": "Bosses outside maps",
+  "zh-CN": "地图外的首领"
+ },
+ "Unique monsters in the campaign and elsewhere outside maps (not Izaro).": {
+  "ru": "Unique monsters in the campaign and elsewhere outside maps (not Izaro).",
+  "zh-CN": "剧情及地图外其他地方的传奇怪物（不含伊扎罗）。"
+ },
+ "Item quantity raises the monster chances": {
+  "ru": "Item quantity raises the monster chances",
+  "zh-CN": "物品数量提高怪物几率"
+ },
+ "Like the other drops: 50% more quantity makes each 1 in N 1.5 times as likely.": {
+  "ru": "Like the other drops: 50% more quantity makes each 1 in N 1.5 times as likely.",
+  "zh-CN": "与其他掉落一样：物品数量提高 50% 会使每个 1/N 的几率变为 1.5 倍。"
+ },
+ "Roll the Labyrinth chests when Izaro dies": {
+  "ru": "Roll the Labyrinth chests when Izaro dies",
+  "zh-CN": "伊扎罗死亡时掷取迷宫宝箱"
+ },
+ "Until the server has the treasure room's chests.": {
+  "ru": "Until the server has the treasure room's chests.",
+  "zh-CN": "直到服务器拥有宝藏室的宝箱为止。"
+ },
+ "How many Labyrinth chests that counts as": {
+  "ru": "How many Labyrinth chests that counts as",
+  "zh-CN": "这算作多少个迷宫宝箱"
+ },
+ "Jewel bases they drop as": {
+  "ru": "Jewel bases they drop as",
+  "zh-CN": "它们掉落的珠宝基底"
+ },
+ "Abyss jewels (Murderous Eye Jewel...) and others can be added.": {
+  "ru": "Abyss jewels (Murderous Eye Jewel...) and others can be added.",
+  "zh-CN": "可加入深渊珠宝（凶眼珠宝……）及其他。"
+ },
+ "Mark them for loot filters": {
+  "ru": "Mark them for loot filters",
+  "zh-CN": "为物品过滤器标记它们"
+ },
+ "The Exciting enchantment (filters match it with HasEnchantment \"Exciting\"; the Exciting filter rule gives them the beam, sound and minimap star).": {
+  "ru": "The Exciting enchantment (filters match it with HasEnchantment \"Exciting\"; the Exciting filter rule gives them the beam, sound and minimap star).",
+  "zh-CN": "惊喜附魔（过滤器以 HasEnchantment \"Exciting\" 匹配它；惊喜过滤器规则为其赋予光柱、音效与小地图星标）。"
+ },
+ "Their influence look": {
+  "ru": "Their influence look",
+  "zh-CN": "其势力外观"
+ },
+ "The look an influence gives an item, on every ascendant jewel: one influence, both (Shaper and Elder), or all six. Only the look: a jewel has no influenced modifiers.": {
+  "ru": "The look an influence gives an item, on every ascendant jewel: one influence, both (Shaper and Elder), or all six. Only the look: a jewel has no influenced modifiers.",
+  "zh-CN": "势力赋予物品的外观，应用于每颗升华珠宝：一种势力、两种（塑界者与裂界者），或全部六种。仅外观：珠宝不含势力词缀。"
+ },
+ "Awakened gems from map bosses": {
+  "ru": "Awakened gems from map bosses",
+  "zh-CN": "地图首领掉落觉醒宝石"
+ },
+ "Map bosses have a very rare chance to drop an Awakened Support Gem (default: 1 in 150).": {
+  "ru": "Map bosses have a very rare chance to drop an Awakened Support Gem (default: 1 in 150).",
+  "zh-CN": "地图首领有极低几率掉落觉醒辅助宝石（默认：1/150）。"
+ },
+ "Map bosses can drop Awakened gems": {
+  "ru": "Map bosses can drop Awakened gems",
+  "zh-CN": "地图首领可掉落觉醒宝石"
+ },
+ "Map boss drop chance: 1 in": {
+  "ru": "Map boss drop chance: 1 in",
+  "zh-CN": "地图首领掉落几率：每"
+ },
+ "1 in this many map bosses drops an Awakened Support Gem (0: never).": {
+  "ru": "1 in this many map bosses drops an Awakened Support Gem (0: never).",
+  "zh-CN": "每 N 个地图首领中有 1 个掉落觉醒辅助宝石（0：从不）。"
+ },
+ "Lowest map tier (0: any map)": {
+  "ru": "Lowest map tier (0: any map)",
+  "zh-CN": "最低地图阶位（0：任意地图）"
+ },
+ "Above 0: only map bosses in maps of that tier or higher (14: red maps, 16: T16 and up).": {
+  "ru": "Above 0: only map bosses in maps of that tier or higher (14: red maps, 16: T16 and up).",
+  "zh-CN": "大于 0：仅该阶位及以上地图的首领（14：红色地图，16：T16 及以上）。"
+ },
+ "Also pinnacle and uber bosses": {
+  "ru": "Also pinnacle and uber bosses",
+  "zh-CN": "也包含巅峰与终极首领"
+ },
+ "On: pinnacle, guardian and uber bosses in map arenas can also roll this drop. Off: regular map bosses only.": {
+  "ru": "On: pinnacle, guardian and uber bosses in map arenas can also roll this drop. Off: regular map bosses only.",
+  "zh-CN": "开启：地图竞技场中的巅峰、守卫与终极首领也可掷出此掉落。关闭：仅普通地图首领。"
+ },
+ "Include Awakened Empower, Enlighten and Enhance": {
+  "ru": "Include Awakened Empower, Enlighten and Enhance",
+  "zh-CN": "包含觉醒赋能、启蒙与增幅"
+ },
+ "Whether the three exceptional Awakened Support Gems are in the drop pool.": {
+  "ru": "Whether the three exceptional Awakened Support Gems are in the drop pool.",
+  "zh-CN": "三种特殊觉醒辅助宝石是否在掉落池中。"
+ },
+ "Exceptional Awakened weight": {
+  "ru": "Exceptional Awakened weight",
+  "zh-CN": "特殊觉醒宝石权重"
+ },
+ "Relative weight of Awakened Empower, Enlighten and Enhance compared to a regular Awakened Support Gem (100%: equal odds, 10%: 10x rarer, 0%: excluded).": {
+  "ru": "Relative weight of Awakened Empower, Enlighten and Enhance compared to a regular Awakened Support Gem (100%: equal odds, 10%: 10x rarer, 0%: excluded).",
+  "zh-CN": "觉醒赋能、启蒙与增幅相对普通觉醒辅助宝石的权重（100%：等概率，10%：稀有 10 倍，0%：排除）。"
+ },
+ "Item quantity raises the chance": {
+  "ru": "Item quantity raises the chance",
+  "zh-CN": "物品数量提高几率"
+ },
+ "Off: flat 1 in N per map boss kill. On: map item quantity scales the chance (e.g. +50% quantity makes it 1.5x as likely).": {
+  "ru": "Off: flat 1 in N per map boss kill. On: map item quantity scales the chance (e.g. +50% quantity makes it 1.5x as likely).",
+  "zh-CN": "关闭：每次击杀地图首领固定 1/N。开启：地图物品数量会缩放几率（如 +50% 数量使其几率为 1.5 倍）。"
+ },
+ "A chat line when a map boss drops an Awakened Support Gem.": {
+  "ru": "A chat line when a map boss drops an Awakened Support Gem.",
+  "zh-CN": "地图首领掉落觉醒辅助宝石时在聊天中提示。"
+ },
+ "Any unique anywhere": {
+  "ru": "Any unique anywhere",
+  "zh-CN": "任意传奇随处掉落"
+ },
+ "Allows normal unique drops to roll any equippable unique in the game (including boss, pinnacle, replica and league uniques) before Twisted Replica rolling is decided. When Vaalforged Drop is installed, follows its tier shares and weights; super-rare boss drops are placed in Tier 2 or Tier 1 (e.g. Original Sin, Progenesis, Nimis, Sublime Vision in Tier 1).": {
+  "ru": "Allows normal unique drops to roll any equippable unique in the game (including boss, pinnacle, replica and league uniques) before Twisted Replica rolling is decided. When Vaalforged Drop is installed, follows its tier shares and weights; super-rare boss drops are placed in Tier 2 or Tier 1 (e.g. Original Sin, Progenesis, Nimis, Sublime Vision in Tier 1).",
+  "zh-CN": "允许普通传奇掉落在进行扭曲复制品判定前，掷出游戏中任意可装备的传奇（含首领、巅峰、复制品与联盟传奇）。安装 Vaalforged Drop 时，遵循其阶位占比与权重；超稀有首领掉落置于第 2 阶或第 1 阶（如原罪、先驱、尼米斯、崇高视界在第 1 阶）。"
+ },
+ "Off by default. On: any normal unique drop can roll any equippable unique in the game before twisting is decided. Bosses' own dedicated encounter drops are kept as-is.": {
+  "ru": "Off by default. On: any normal unique drop can roll any equippable unique in the game before twisting is decided. Bosses' own dedicated encounter drops are kept as-is.",
+  "zh-CN": "默认关闭。开启：任意普通传奇掉落可在扭曲判定前掷出游戏中任意可装备的传奇。首领自身的专属遭遇掉落保持原样。"
+ },
+ "Respect item drop level": {
+  "ru": "Respect item drop level",
+  "zh-CN": "遵循物品掉落等级"
+ },
+ "Off: any unique can drop in any area regardless of level. On: respects unique drop levels (boss uniques capped at level 68 so they can drop in any map).": {
+  "ru": "Off: any unique can drop in any area regardless of level. On: respects unique drop levels (boss uniques capped at level 68 so they can drop in any map).",
+  "zh-CN": "关闭：任意传奇可在任意区域掉落，无视等级。开启：遵循传奇掉落等级（首领传奇上限为 68 级，以便在任何地图中掉落）。"
+ },
+ "Include Replica uniques": {
+  "ru": "Include Replica uniques",
+  "zh-CN": "包含复制品传奇"
+ },
+ "Include Heist Replica uniques in the pool (chase Replicas like Replica Headhunter, Replica Alberon's Warpath and Replica Farrul's Fur are Tier 1).": {
+  "ru": "Include Heist Replica uniques in the pool (chase Replicas like Replica Headhunter, Replica Alberon's Warpath and Replica Farrul's Fur are Tier 1).",
+  "zh-CN": "将夺宝奇兵复制品传奇纳入池中（追求型复制品如复制品猎首、复制品阿尔贝隆的征途与复制品法拉的毛皮为第 1 阶）。"
+ },
+ "Include naturally corrupted uniques": {
+  "ru": "Include naturally corrupted uniques",
+  "zh-CN": "包含天然腐化的传奇"
+ },
+ "Include uniques that always drop corrupted (such as Forbidden Flame, Forbidden Flesh, Voices and The Adorned).": {
+  "ru": "Include uniques that always drop corrupted (such as Forbidden Flame, Forbidden Flesh, Voices and The Adorned).",
+  "zh-CN": "包含总是以腐化状态掉落的传奇（如禁忌之焰、禁忌之肉、群星之音与华服）。"
+ }
+}

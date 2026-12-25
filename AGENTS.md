@@ -4,6 +4,13 @@ Waypoint is a Windows desktop tool for a [LocalExile](https://github.com/LocalEx
 [README.md](README.md) and [docs/launcher.md](docs/launcher.md) first; what to build next is in
 [docs/roadmap.md](docs/roadmap.md).
 
+## 汉化流程（先读后做）
+
+只要任务涉及本项目的界面文案、mod 展示名称／描述／设置文本、`待译清单.json`、三份 `Strings*.resx` 或汉化版
+`Waypoint.exe`，动手前必须先读 [汉化流程.md](汉化流程.md)，然后直接按其中第 3 节的顺序执行。不要沿用旧流程：
+不 `git checkout`／`git reset`／`git pull` 本工作区，不手改 resx，不直接改 `Mods\Binaries`，不把其他位置的
+汉化文本当作运行时来源。收尾以该文件第 3.5 节全部通过且 `待译清单.json` 为 `[]` 为准。
+
 ## Linux
 
 `src/Waypoint` is the Windows app and `src/Waypoint.Linux` the Linux one. The Linux project links the engine's files from

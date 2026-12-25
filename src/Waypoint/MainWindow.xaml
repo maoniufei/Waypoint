@@ -54,7 +54,11 @@
                 <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="14,12,0,10">
                     <!-- The emblem, recoloured with the scheme (Theme.cs). -->
                     <Image Source="{DynamicResource BrandArtwork}" Width="38" Height="38" RenderOptions.BitmapScalingMode="HighQuality" />
-                    <TextBlock Text="Waypoint" FontSize="21" FontWeight="Bold" Foreground="{DynamicResource Shell.SidebarStrong}" Margin="8,0,0,0" VerticalAlignment="Center" />
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                        <TextBlock Text="Waypoint" FontSize="18" FontWeight="Bold" Foreground="{DynamicResource Shell.SidebarStrong}" />
+                        <TextBlock x:Name="ChineseBadge" Text="{l:Loc 'Chinese translation'}" FontSize="12" FontWeight="SemiBold"
+                                   Foreground="{DynamicResource Shell.SidebarText}" Margin="6,2,0,0" VerticalAlignment="Center" />
+                    </StackPanel>
                 </StackPanel>
                 <!-- The LocalExile folder everything below works on, and the way to the others (FolderPicker). -->
                 <l:FolderPicker x:Name="Folders" DockPanel.Dock="Top" Margin="10,0,10,10" WindowChrome.IsHitTestVisibleInChrome="True" />

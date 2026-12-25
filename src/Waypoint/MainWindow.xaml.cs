@@ -403,7 +403,10 @@ public partial class MainWindow : Window
         if (Sections.SelectedItem is Section shown) SectionTitle.Text = shown.DisplayName;
         BranchName.Text = Repo.Branch() ?? L.Text("no git checkout");
         BranchChip.ToolTip = L.Text("The server checkout's branch ({0}): click to switch it", Environment.CurrentDirectory);
-        Title = Updates.IsReleaseBuild ? $"Waypoint {Updates.Current}" : L.Text("Waypoint (built from source)");
+        ChineseBadge.Visibility = L.Current.Language == "zh-CN" ? Visibility.Visible : Visibility.Collapsed;
+        Title = Updates.IsReleaseBuild
+            ? L.Current.Language == "zh-CN" ? L.Text("Waypoint {0} · Chinese translation", Updates.Current) : L.Text("Waypoint {0}", Updates.Current)
+            : L.Text("Waypoint (built from source)");
         Version.Text = Updates.IsReleaseBuild ? L.Text("Version {0}", Updates.Current) : L.Text("Built from source");
         Language = System.Windows.Markup.XmlLanguage.GetLanguage(L.Current.Culture.Name);
         _tray.ShowLanguage();

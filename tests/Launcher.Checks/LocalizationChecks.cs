@@ -29,10 +29,17 @@ static class LocalizationChecks
             foreach (var (key, source) in originals)
             {
                 if (string.IsNullOrWhiteSpace(translated.GetValueOrDefault(key))) throw new Exception($"Invalid {tag} translation resource: " + source);
-                if (CompositeFormat.Parse(source).MinimumArgumentCount != CompositeFormat.Parse(translated[key]).MinimumArgumentCount)
-                    throw new Exception($"{tag} translation placeholders differ: " + source);
                 static IEnumerable<string> Slots(string text) => Regex.Matches(text, @"(?<!\{)\{(\d+)(?=[,:}])").Select(m => m.Groups[1].Value).Order();
-                if (!Slots(source).SequenceEqual(Slots(translated[key]))) throw new Exception($"{tag} translation placeholder slots differ: " + source);
+                var sourceSlots = Slots(source).ToArray();
+                var translatedSlots = Slots(translated[key]).ToArray();
+                if (sourceSlots.Length > 0)
+                {
+                    if (CompositeFormat.Parse(source).MinimumArgumentCount != CompositeFormat.Parse(translated[key]).MinimumArgumentCount)
+                        throw new Exception($"{tag} translation placeholders differ: " + source);
+                    if (!sourceSlots.SequenceEqual(translatedSlots)) throw new Exception($"{tag} translation placeholder slots differ: " + source);
+                }
+                else if (translatedSlots.Length > 0)
+                    throw new Exception($"{tag} translation added placeholders: " + source);
             }
             check(true, $"{tag} translation identities, nonempty values and format placeholders are valid");
         }
