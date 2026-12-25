@@ -281,6 +281,135 @@ public class CrafterCatalogTests
     }
 
     [Fact]
+    public void A_unique_catalog_line_keeps_its_Foulborn_replacement_options()
+    {
+        const string lines = """
+            {"type":"unique","name":"Test Unique","base":"Metadata/Items/Amulets/Amulet1","class":"Amulet","itemLevel":1,"states":[],"fractured":0,"volatile":true,"mods":[{"id":"Original","section":"explicit","values":[15],"ranges":[[10,20]],"foulborn":[{"id":"Foulborn","values":[40],"ranges":[[30,40]]}]}]}
+            {"type":"unique","name":"Old Unique","base":"Metadata/Items/Amulets/Amulet1","class":"Amulet","itemLevel":1,"states":[],"fractured":0,"volatile":true,"mods":[{"id":"Original","section":"explicit","values":[15],"ranges":[[10,20]]}]}
+            """;
+
+        var catalog = CrafterCatalog.Parse(lines);
+        var replacement = Assert.Single(Assert.Single(catalog.Uniques[0].Mods).Foulborn!);
+        Assert.Equal("Foulborn", replacement.Id);
+        Assert.Equal([40], replacement.Values);
+        Assert.Equal([(30, 40)], replacement.Ranges);
+        Assert.Empty(Assert.Single(catalog.Uniques[1].Mods).Foulborn ?? []);
+    }
+
+    [Fact]
+    public void A_unique_catalog_line_keeps_its_random_roll_pools_and_drawn_mods()
+    {
+        const string lines = """
+            {"type":"unique","name":"Random Unique","base":"B","class":"Amulet","itemLevel":1,"states":[],"fractured":0,"volatile":true,"rolls":[{"distinct":"family","options":[{"id":"ModA","values":[12],"ranges":[[10,15]],"weight":0.25,"label":"Elemental Overload"},{"id":"ModB","values":[1],"ranges":[[1,2]]}]}],"mods":[{"id":"ModA","section":"explicit","values":[12],"ranges":[[10,15]],"roll":0},{"id":"Fixed","section":"implicit","values":[3],"ranges":[[3,3]]}]}
+            {"type":"unique","name":"Old Random Unique","base":"B","class":"Amulet","itemLevel":1,"states":[],"fractured":0,"volatile":true,"mods":[{"id":"Fixed","section":"explicit","values":[3],"ranges":[[3,3]]}]}
+            """;
+
+        var catalog = CrafterCatalog.Parse(lines);
+        var unique = catalog.Uniques[0];
+        var pool = Assert.Single(unique.Rolls!);
+        Assert.Equal("family", pool.Distinct);
+        Assert.Equal(2, pool.Options.Count);
+        var first = pool.Options[0];
+        Assert.Equal(("ModA", 0.25, "Elemental Overload"), (first.Id, first.Weight, first.Label));
+        Assert.Equal([12], first.Values);
+        Assert.Equal([(10, 15)], first.Ranges);
+        var second = pool.Options[1];
+        Assert.Equal(("ModB", 1.0, (string?)null), (second.Id, second.Weight, second.Label));
+        Assert.Equal([1], second.Values);
+        Assert.Equal([(1, 2)], second.Ranges);
+        Assert.Equal(0, unique.Mods[0].Roll);
+        Assert.Null(unique.Mods[1].Roll);
+        var old = catalog.Uniques[1];
+        Assert.Null(old.Rolls);
+        Assert.Null(old.Mods[0].Roll);
+    }
+
+    [Fact]
+    public void A_catalog_with_crafting_sources_keeps_them_and_marks_legacy_mods()
+    {
+        var catalog = CrafterCatalog.Parse(Lines + "\n" + """
+            {"type":"source","id":"beastcraft","name":"Beastcrafted"}
+            {"type":"source","id":"beastcraft","name":"Duplicate"}
+            {"type":"source","id":"","name":"Missing id"}
+            {"type":"source","id":"incursion","name":""}
+            {"type":"mod","id":"EssenceMod","name":"Essenced","generation":1,"domain":1,"level":1,"families":[0],"tags":[],"sources":["beastcraft","incursion"],"legacy":false,"stats":[{"id":"base_maximum_life","min":1,"max":2}]}
+            {"type":"mod","id":"LegacyMod","name":"Old","generation":2,"domain":1,"level":1,"families":[1],"tags":[],"sources":null,"legacy":true,"stats":[{"id":"mana_+%","min":-1,"max":-1}]}
+            {"type":"mod","id":"EnchantMod","name":"Enchanted","generation":10,"domain":1,"level":1,"families":[2],"tags":[],"stats":[{"id":"base_maximum_life","min":1,"max":1}]}
+            {"type":"mod","id":"ImplicitMod","name":"Implicit","generation":3,"domain":1,"level":1,"families":[3],"tags":[],"stats":[{"id":"base_maximum_life","min":1,"max":1}]}
+            """);
+
+        Assert.Equal([("beastcraft", "Beastcrafted"), ("incursion", "incursion")],
+            catalog.Sources.Select(s => (s.Id, s.Name)));
+        Assert.Equal(["beastcraft", "incursion"], catalog.Mods["EssenceMod"].Sources);
+        Assert.False(catalog.Mods["EssenceMod"].Legacy);
+        Assert.Null(catalog.Mods["LegacyMod"].Sources);
+        Assert.True(catalog.Mods["LegacyMod"].Legacy);
+        Assert.Equal("explicit", catalog.Mods["EssenceMod"].DefaultSection);
+        Assert.Equal("explicit", catalog.Mods["LegacyMod"].DefaultSection);
+        Assert.Equal("enchant", catalog.Mods["EnchantMod"].DefaultSection);
+        Assert.Equal("implicit", catalog.Mods["ImplicitMod"].DefaultSection);
+
+        // A Gateway from before crafting sources: the additive fields are simply absent.
+        var older = CrafterCatalog.Parse(Lines);
+        Assert.Empty(older.Sources);
+        Assert.Null(older.Mods["IncreasedLife6"].Sources);
+        Assert.False(older.Mods["IncreasedLife6"].Legacy);
+        Assert.Equal("explicit", older.Mods["IncreasedLife6"].DefaultSection);
+    }
+
+    [Fact]
+    public void A_quality_line_and_a_bases_quality_types_are_read()
+    {
+        const string lines = """
+            {"type":"quality","id":"JewelleryElementalQuality","name":"Quality (Elemental Damage Modifiers)","item":"Turbulent Catalyst","tags":["elemental_damage"],"raises":["implicit","prefix","suffix","explicit"]}
+            {"type":"base","id":"Metadata/Items/Rings/Ring1","name":"Iron Ring","class":"Ring","width":1,"height":1,"dropLevel":1,"requirements":[0,0,0],"sockets":0,"quality":false,"implicits":[],"pool":0,"influence":{},"crafted":0,"corrupted":0,"eldritch":0,"qualityTypes":["JewelleryElementalQuality","Unknown"]}
+            """;
+
+        var catalog = CrafterCatalog.Parse(lines);
+        var quality = catalog.Qualities["JewelleryElementalQuality"];
+        Assert.Equal("Turbulent Catalyst", quality.Item);
+        Assert.Equal(["elemental_damage"], quality.Tags);
+        Assert.Equal(["implicit", "prefix", "suffix", "explicit"], quality.Raises);
+        Assert.Equal(["JewelleryElementalQuality", "Unknown"], catalog.Bases[0].QualityTypes);
+        Assert.Equal([quality], catalog.QualitiesOf(catalog.Bases[0]));
+    }
+
+    [Fact]
+    public void A_quality_type_raises_only_the_mods_it_names_and_truncates_toward_zero()
+    {
+        var quality = new CraftQuality("Elemental", "Quality (Elemental Damage Modifiers)", "Turbulent Catalyst", ["elemental_damage"], ["prefix", "implicit"]);
+        var fire = new CraftMod("Fire1", "", 1, 1, 1, [0], ["elemental_damage"], [new CraftStat("fire", 10, 20)]);
+        var prefix = new CraftedMod { Id = "Fire1", Section = "explicit", Values = [15] };
+        Assert.Equal([19], CrafterCatalog.Raised(prefix, fire, quality, 30).Values);
+
+        var suffix = new CraftMod("Fire2", "", 2, 1, 1, [0], ["elemental_damage"], [new CraftStat("fire", 10, 20)]);
+        var suffixMod = new CraftedMod { Id = "Fire2", Section = "explicit", Values = [15] };
+        Assert.Same(suffixMod, CrafterCatalog.Raised(suffixMod, suffix, quality, 30));
+
+        var mana = new CraftMod("Mana1", "", 1, 1, 1, [0], ["mana"], [new CraftStat("mana", 10, 20)]);
+        Assert.Same(prefix, CrafterCatalog.Raised(prefix, mana, quality, 30));
+
+        var unscalable = new CraftMod("Fire3", "", 1, 1, 1, [0], ["elemental_damage"], [new CraftStat("fire", 10, 20)], Unscalable: true);
+        Assert.Same(prefix, CrafterCatalog.Raised(prefix, unscalable, quality, 30));
+        Assert.Same(prefix, CrafterCatalog.Raised(prefix, fire, null, 30));
+        Assert.Same(prefix, CrafterCatalog.Raised(prefix, fire, quality, 0));
+
+        // -15 times 1.3 is -19.5: toward zero, -19.
+        var cold = new CraftMod("Cold1", "", 3, 1, 1, [0], ["elemental_damage"], [new CraftStat("cold", -20, -10)]);
+        var rolled = new CraftedMod { Id = "Cold1", Section = "implicit", Values = [-15] };
+        Assert.Equal([-19], CrafterCatalog.Raised(rolled, cold, quality, 30).Values);
+    }
+
+    [Fact]
+    public void A_quality_type_is_in_the_spec_only_with_an_ordinary_quality_above_zero()
+    {
+        var item = new CraftedItem { Base = "B", Rarity = "normal", QualityType = "JewelleryElementalQuality", Quality = 20 };
+        Assert.Contains("\"qualityType\":\"JewelleryElementalQuality\"", item.Spec());
+        item.Quality = 0;
+        Assert.DoesNotContain("qualityType", item.Spec());
+    }
+
+    [Fact]
     public void A_line_break_in_a_description_makes_two_lines()
     {
         var description = new StatDescription(["charges"], [new DescriptionVariant(["#"], @"Used {0} times\nDoes not Queue", [])]);

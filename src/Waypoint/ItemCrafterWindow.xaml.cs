@@ -336,7 +336,8 @@ public partial class ItemCrafterWindow : FormWindow
         _base = b;
         _item.Base = b.Id;
         _item.Mods = [.. start, .. kept];
-        if (!b.Quality) _item.Quality = 0;
+        if (!_catalog.QualitiesOf(b).Any(q => q.Id == _item.QualityType)) _item.QualityType = null;
+        if (!b.Quality && _item.QualityType is null) _item.Quality = 0;
         if (b.Sockets == 0) _item.Sockets = null;
         ShowItem();
         ShowModKinds();
@@ -347,7 +348,7 @@ public partial class ItemCrafterWindow : FormWindow
     // --- The modifiers to add ---
 
     /// <summary>A kind in the picker: a pool of the base, the list its mods go into, and which of them.</summary>
-    sealed record ModKindChoice(string Label, string Pool, string Section, Func<CraftMod, bool> Filter)
+    sealed record ModKindChoice(string Label, string Pool, string Section, Func<CraftMod, bool> Filter, string Source = "")
     {
         public override string ToString() => Label;
     }
@@ -372,7 +373,9 @@ public partial class ItemCrafterWindow : FormWindow
         if (_base?.Enchants.Count > 0) kinds.Add(new(L.Text("Enchantments"), BaseEnchants, "enchant", _ => true));
         kinds.Add(new(L.Text("Corruption implicits"), "corrupted", "implicit", _ => true));
         kinds.Add(new(L.Text("Eldritch implicits"), "eldritch", "implicit", _ => true));
-        kinds.Add(new(L.Text("Any modifier (no rules)"), "", "explicit", _ => true));
+        foreach (var source in _catalog.Sources)
+            kinds.Add(new(L.Text(source.Name), "", "", _ => true, source.Id));
+        kinds.Add(new(L.Text("Any modifier (no rules)"), "", "", _ => true));
         ModKind.ItemsSource = kinds;
         ModKind.SelectedIndex = selected >= 0 && selected < kinds.Count ? selected : 0;
         ShowMods();
@@ -391,11 +394,18 @@ public partial class ItemCrafterWindow : FormWindow
         }
         if (ModKind.SelectedItem is not ModKindChoice kind) return;
         string search = ModSearch.Text.Trim();
+        HashSet<string> matchingSources = search.Length == 0
+            ? []
+            : _catalog.Sources.Where(s => Matches(s.Id, search) || Matches(s.Name, search) || Matches(L.Text(s.Name), search))
+                .Select(s => s.Id).ToHashSet(StringComparer.Ordinal);
         int level = _item.ItemLevel;
-        IEnumerable<(CraftMod Mod, int Pool)> mods = kind.Pool.Length == 0
+        IEnumerable<(CraftMod Mod, int Pool)> mods = kind.Source.Length > 0
+            ? _catalog.Mods.Values.Where(m => m.Sources?.Contains(kind.Source) == true).Select(m => (m, -1))
+            : kind.Pool.Length == 0
             ? _catalog.Mods.Values.Select(m => (m, -1))
             : kind.Pool == BaseEnchants ? _base.Enchants.Select(e => _catalog.Mods.GetValueOrDefault(e.Id)).OfType<CraftMod>().Select(m => (m, -1))
             : _catalog.PoolId(_base, kind.Pool, _item.Mods) is var pool && _catalog.Pools.TryGetValue(pool, out var listed) ? listed.Where(kind.Filter).Select(m => (m, pool)) : [];
+        mods = mods.Where(p => ShowLegacy.IsChecked == true || kind.Source.Length > 0 || !p.Mod.Legacy);
         var rows = new List<ModRow>();
         foreach (var group in mods.GroupBy(p => p.Mod.Group))
         {
@@ -412,11 +422,13 @@ public partial class ItemCrafterWindow : FormWindow
                 string text = lines.Count > 0 ? string.Join("\n", lines) : $"{mod.Id} ({string.Join(", ", mod.Stats.Select(s => s.Id))})";
                 if (search.Length > 0 && !Matches(text, search) && !Matches(mod.Id, search) && !Matches(name, search)
                     && !Matches(mod.Name, search) && !mod.Tags.Any(t => Matches(t, search))
+                    && !(mod.Sources?.Any(matchingSources.Contains) == true)
                     && !(_display.HasDescriptions && _catalog.Lines(mod, values).Any(line => Matches(line, search))))
                     continue;
                 int tier = poolId >= 0 ? _catalog.Tier(poolId, mod) : 0;
                 string detail = string.Join(" · ", new[] { name, L.Text("item level {0}", mod.Level), mod.Id }.Where(s => s.Length > 0));
-                rows.Add(new ModRow(mod, poolId, kind.Section, tier > 0 ? $"T{tier}" : "·", tier > 0 ? L.Text("Tier {0} of {1}", tier, tiers.Count) : "",
+                string section = kind.Section.Length > 0 ? kind.Section : mod.DefaultSection;
+                rows.Add(new ModRow(mod, poolId, section, tier > 0 ? $"T{tier}" : "·", tier > 0 ? L.Text("Tier {0} of {1}", tier, tiers.Count) : "",
                     text, detail, mod.Level <= level ? 1 : .5));
             }
             if (rows.Count > 1500) break;
@@ -484,6 +496,15 @@ public partial class ItemCrafterWindow : FormWindow
         ShowPreview();
     }
 
+    void QualityTypeChanged(object sender, SelectionChangedEventArgs e)
+    {
+        if (_updating) return;
+        _item.QualityType = QualityTypeBox.SelectedItem is QualityTypeRow row ? row.Id : null;
+        if (_item.QualityType is not null && _item.Quality == 0) _item.Quality = 20;
+        else if (_item.QualityType is null && _base is { Quality: false }) _item.Quality = 0;
+        ShowItem();
+    }
+
     void LevelTyped(object sender, RoutedEventArgs e)
     {
         if (int.TryParse(LevelBox.Text, out int level)) LevelSlider.Value = Math.Clamp(level, 1, 100);
@@ -492,7 +513,7 @@ public partial class ItemCrafterWindow : FormWindow
 
     void QualityTyped(object sender, RoutedEventArgs e)
     {
-        if (int.TryParse(QualityBox.Text, out int quality)) QualitySlider.Value = Math.Clamp(quality, 0, 30);
+        if (int.TryParse(QualityBox.Text, out int quality)) QualitySlider.Value = Math.Clamp(quality, 0, (int)QualitySlider.Maximum);
         QualityBox.Text = ((int)QualitySlider.Value).ToString();
     }
 
@@ -620,9 +641,16 @@ public partial class ItemCrafterWindow : FormWindow
             foreach (var (state, chip) in _stateButtons) chip.IsChecked = _item.States.Contains(state);
             LevelSlider.Value = _item.ItemLevel;
             LevelBox.Text = _item.ItemLevel.ToString();
-            QualityPanel.Visibility = _base?.Quality != false ? Visibility.Visible : Visibility.Collapsed;
+            IReadOnlyList<CraftQuality> qualityTypes = _catalog?.QualitiesOf(_base) ?? [];
+            QualityPanel.Visibility = _base is null || _base.Quality || qualityTypes.Count > 0 ? Visibility.Visible : Visibility.Collapsed;
+            var typeRows = CrafterCatalog.QualityTypeRows(_base, qualityTypes);
+            // Kept when it is the same list: this also runs while a type is being picked from it.
+            if (!QualityTypeBox.Items.OfType<QualityTypeRow>().SequenceEqual(typeRows)) QualityTypeBox.ItemsSource = typeRows;
+            QualityTypeBox.SelectedItem = QualityTypeBox.Items.OfType<QualityTypeRow>().FirstOrDefault(r => r.Id == _item.QualityType);
+            QualityTypeBox.Visibility = qualityTypes.Count > 0 ? Visibility.Visible : Visibility.Collapsed;
             QualitySlider.Value = _item.Quality;
             QualityBox.Text = _item.Quality.ToString();
+            QualitySlider.IsEnabled = QualityBox.IsEnabled = !(_base is { Quality: false } && qualityTypes.Count > 0 && _item.QualityType is null);
             SocketPanel.Visibility = _base is null || _base.Sockets > 0 ? Visibility.Visible : Visibility.Collapsed;
             if (SocketBox.Text != (_item.Sockets ?? "")) SocketBox.Text = _item.Sockets ?? "";
             ShowSockets();
@@ -942,8 +970,10 @@ public partial class ItemCrafterWindow : FormWindow
             PreviewBody.Children.Add(new Rectangle { Height = 1, Margin = new Thickness(24, 6, 24, 6), Fill = Tint(rarity, 120) });
         }
 
+        // The quality type the item has, which raises its mods in the preview (the editor rows keep the item's own values).
+        var raisedBy = _catalog.QualitiesOf(_base).FirstOrDefault(q => q.Id == _item.QualityType);
         Line(ClassName(_base.Class));
-        if (_item.Quality > 0) Line(L.Text("Quality: +{0}%", _item.Quality), Theme.Brush("Shell.Text"));
+        if (_item.Quality > 0) Line(raisedBy is null ? L.Text("Quality: +{0}%", _item.Quality) : L.Text("{0}: +{1}%", raisedBy.Name, _item.Quality), Theme.Brush("Shell.Text"));
         Separator();
         Line(L.Text("Item Level: {0}", _item.ItemLevel), Theme.Brush("Shell.Text"));
         string[] names = [L.Text("Str"), L.Text("Dex"), L.Text("Int")];
@@ -964,14 +994,14 @@ public partial class ItemCrafterWindow : FormWindow
         {
             foreach (var m in list)
                 if (_catalog.Mods.GetValueOrDefault(m.Id) is { } mod)
-                    foreach (string line in ModLine(m, mod).Split('\n'))
+                    foreach (string line in ModLine(CrafterCatalog.Raised(m, mod, raisedBy, _item.Quality), mod).Split('\n'))
                         Line(line, GameColour(mod.Domain == 9 ? "crafted" : "mod"));
         }
         if (enchants.Count > 0)
         {
             Separator();
             // A cluster jewel's theme reads after its passive count and its sockets, as on the game's item.
-            var lines = enchants.Where(m => _catalog.Mods.ContainsKey(m.Id)).SelectMany(m => ModLine(m, _catalog.Mods[m.Id]).Split('\n')).ToList();
+            var lines = enchants.Where(m => _catalog.Mods.ContainsKey(m.Id)).SelectMany(m => ModLine(CrafterCatalog.Raised(m, _catalog.Mods[m.Id], raisedBy, _item.Quality), _catalog.Mods[m.Id]).Split('\n')).ToList();
             foreach (string line in lines.OrderBy(l => l.StartsWith("Added Small Passive Skills grant:", StringComparison.Ordinal)))
                 Line(line, GameColour("mod"));
         }
@@ -1102,6 +1132,7 @@ public partial class ItemCrafterWindow : FormWindow
         BaseSearch.Text = ModSearch.Text = SavedSearch.Text = "";
         BestTiers.IsChecked = true;
         AnyLevel.IsChecked = false;
+        ShowLegacy.IsChecked = false;
         ModKind.SelectedIndex = 0;
         SavedList.UnselectAll();
         Open(new CraftedItem());
