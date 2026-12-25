@@ -1352,9 +1352,6 @@ Your saves were backed up before applying. Start the servers and log in to play.
   <data name="Text_126b8d3e1100" xml:space="preserve">
     <value>Reload accounts</value>
   </data>
-  <data name="Text_12a1ad5683c8" xml:space="preserve">
-    <value>Allow &lt; &gt; { }</value>
-  </data>
   <data name="Text_12b7dd3c2d60" xml:space="preserve">
     <value>Beastcrafted</value>
   </data>
