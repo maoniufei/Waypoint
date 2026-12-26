@@ -7,7 +7,7 @@ Waypoint is a Windows desktop tool for a [LocalExile](https://github.com/LocalEx
 ## 汉化流程（先读后做）
 
 只要任务涉及本项目的界面文案、mod 展示名称／描述／设置文本、`待译清单.json`、三份 `Strings*.resx` 或汉化版
-`Waypoint.exe`，动手前必须先读 [Waypoint 汉化流程](../Agents/docs/handbook/workflows/waypoint.md)，然后直接按其中第 3 节的顺序执行。不要沿用旧流程：
+`Waypoint.exe`，动手前必须先读 [Waypoint 汉化流程](<E:/LocalExile-Handbook/workflows/waypoint.md>)，然后直接按其中第 3 节的顺序执行。不要沿用旧流程：
 不 `git checkout`／`git reset`／`git pull` 本工作区，不手改 resx，不直接改 `Mods\Binaries`，不把其他位置的
 汉化文本当作运行时来源。收尾以该文件第 3.5 节全部通过且 `待译清单.json` 为 `[]` 为准。
 
@@ -78,4 +78,4 @@ rules: the server's are in its `AGENTS.md`.
 
 ## 个人记录与文档入口
 
-个人汉化流程正文与修复记录已集中到 [`E:/LocalExile/Agents/docs/handbook/`](../Agents/docs/handbook/README.md)：流程看 [workflows/waypoint.md](../Agents/docs/handbook/workflows/waypoint.md)，更新后只在 [records/waypoint.md](../Agents/docs/handbook/records/waypoint.md) 末尾追加；不再在本仓另建流程/记录副本。
+个人汉化流程正文与修复记录已迁到服务端仓库之外的 [E:/LocalExile-Handbook/](<E:/LocalExile-Handbook/README.md>)（只覆盖 Waypoint 与 mod）：流程看 [workflows/waypoint.md](<E:/LocalExile-Handbook/workflows/waypoint.md>)，更新后只在 [records/waypoint.md](<E:/LocalExile-Handbook/records/waypoint.md>) 末尾追加；不再在本仓另建流程/记录副本。
