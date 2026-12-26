@@ -28,7 +28,7 @@
     python -X utf8 zh_tool.py audit           只读校验三语资源、本地 batch 与无待译
     python -X utf8 zh_tool.py help            显示本说明（同 [3]）
 
-完整操作流程、字典/测试/安装要求见 汉化流程.md；路径固定为本工具所在目录与 E:\\LocalExile。
+完整操作流程、字典/测试/安装要求见 ../Agents/docs/handbook/workflows/waypoint.md；路径固定为本工具所在目录与 E:\\LocalExile。
 """
 import hashlib
 import json
@@ -297,7 +297,7 @@ def menu():
     print("   [2] 构建汉化 exe（注入+校验+构建+替换；不会 git pull）")
     print("   [3] 显示说明（1 扫描 → 补 batch_extra.json → 2 构建）")
     print("   [0] 退出")
-    print("  流程文件: 汉化流程.md")
+    print("  流程文件: ../Agents/docs/handbook/workflows/waypoint.md")
     print()
 
 
