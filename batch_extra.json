@@ -5514,5 +5514,21 @@
  "Atlas sextant modifiers keep their old sextant weights (a Winged Scarab's 50 against a Rusted's 520); the others are as likely as the most common. Off: all as likely.": {
   "ru": "Свойства секстантов Атласа сохраняют прежние веса (50 у крылатого скарабея против 520 у ржавого). Остальные имеют вес самых частых. При отключении шансы равны.",
   "zh-CN": "图鉴六分仪词缀保留其旧的六分仪权重（翼状圣甲虫为 50，锈蚀圣甲虫为 520）；其余与最常见者等概率。关闭：全部等概率。"
+ },
+ "Legacy Drops": {
+  "ru": "Legacy Drops",
+  "zh-CN": "遗产掉落"
+ },
+ "Mod Finder": {
+  "ru": "Mod Finder",
+  "zh-CN": "词缀查找器"
+ },
+ "Opt-in legacy and owner-directed drop policies: retired/legacy uniques on bosses, Delve/Mirage substitutes, shipping specials, Rotting Legion on Blighted maps, and half-weight quality currency.": {
+  "ru": "Opt-in legacy and owner-directed drop policies: retired/legacy uniques on bosses, Delve/Mirage substitutes, shipping specials, Rotting Legion on Blighted maps, and half-weight quality currency.",
+  "zh-CN": "可自选启用的遗产与服主指定掉落规则：首领掉落的已退役／遗产传奇、地心探索／幻象替代掉落、航运特产、菌潮地图上的腐朽军团，以及掉落权重减半的品质通货。"
+ },
+ "Pick the stats you want and matching magic and rare gear in the inventory and stash gets a border, with the matching lines and their tiers coloured on the tooltip (needs LECE).": {
+  "ru": "Pick the stats you want and matching magic and rare gear in the inventory and stash gets a border, with the matching lines and their tiers coloured on the tooltip (needs LECE).",
+  "zh-CN": "选择你想要的属性，背包与仓库中符合条件的魔法与稀有装备就会显示边框；提示框内匹配的属性行及其阶级也会着色（需 LECE）。"
  }
 }

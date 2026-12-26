@@ -347,6 +347,9 @@ Your saves were backed up before applying. Start the servers and log in to play.
   <data name="Text_04f72e43c0ef" xml:space="preserve">
     <value>The Allflame league's charts go into their tab of the Chart Locker (the Sovereign's deck) before any stash tab; a full locker tab leaves them for the stash.</value>
   </data>
+  <data name="Text_04fa9f878b74" xml:space="preserve">
+    <value>Pick the stats you want and matching magic and rare gear in the inventory and stash gets a border, with the matching lines and their tiers coloured on the tooltip (needs LECE).</value>
+  </data>
   <data name="Text_04fc6ba06c6e" xml:space="preserve">
     <value>The official mods could not be read: {0}</value>
   </data>
@@ -5772,6 +5775,9 @@ This checkout has modified tracked files.</value>
   <data name="Text_509d90ea6c2f" xml:space="preserve">
     <value>Christmas theme: on (click to turn off)</value>
   </data>
+  <data name="Text_50b2c20ff531" xml:space="preserve">
+    <value>Opt-in legacy and owner-directed drop policies: retired/legacy uniques on bosses, Delve/Mirage substitutes, shipping specials, Rotting Legion on Blighted maps, and half-weight quality currency.</value>
+  </data>
   <data name="Text_50b691352507" xml:space="preserve">
     <value>An endless run of Strand maps from level 1 to 100. Every boss drops a chest.</value>
   </data>
@@ -7965,6 +7971,9 @@ Switching to it builds and runs that code on this computer with your rights, liv
   </data>
   <data name="Text_70575c9189d5" xml:space="preserve">
     <value>Reveal unique name / 显示传奇名称</value>
+  </data>
+  <data name="Text_70608c6f67f0" xml:space="preserve">
+    <value>Mod Finder</value>
   </data>
   <data name="Text_7063e226c881" xml:space="preserve">
     <value>Stop services on exit</value>
@@ -15185,6 +15194,9 @@ Client: {2}</value>
   </data>
   <data name="Text_d7b563a3ba47" xml:space="preserve">
     <value>The saved items could not be written: {0}</value>
+  </data>
+  <data name="Text_d7cc380f6595" xml:space="preserve">
+    <value>Legacy Drops</value>
   </data>
   <data name="Text_d7cfab3c32d0" xml:space="preserve">
     <value>Waypoint</value>

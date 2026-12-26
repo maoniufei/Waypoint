@@ -347,6 +347,9 @@
   <data name="Text_04f72e43c0ef" xml:space="preserve">
     <value>Карты плаваний лиги Всепламени сначала отправляются на свою вкладку шкафа карт на палубе «Владыки». Если она заполнена, карты идут в тайник.</value>
   </data>
+  <data name="Text_04fa9f878b74" xml:space="preserve">
+    <value>Pick the stats you want and matching magic and rare gear in the inventory and stash gets a border, with the matching lines and their tiers coloured on the tooltip (needs LECE).</value>
+  </data>
   <data name="Text_04fc6ba06c6e" xml:space="preserve">
     <value>Не удалось прочитать официальные моды: {0}</value>
   </data>
@@ -5772,6 +5775,9 @@
   <data name="Text_509d90ea6c2f" xml:space="preserve">
     <value>Рождественская тема: вкл. (нажмите, чтобы выключить)</value>
   </data>
+  <data name="Text_50b2c20ff531" xml:space="preserve">
+    <value>Opt-in legacy and owner-directed drop policies: retired/legacy uniques on bosses, Delve/Mirage substitutes, shipping specials, Rotting Legion on Blighted maps, and half-weight quality currency.</value>
+  </data>
   <data name="Text_50b691352507" xml:space="preserve">
     <value>Бесконечная серия карт взморья с 1-го по 100-й уровень. Из каждого босса выпадает сундук.</value>
   </data>
@@ -7965,6 +7971,9 @@ Waypoint сначала создаст резервную копию. Экипи
   </data>
   <data name="Text_70575c9189d5" xml:space="preserve">
     <value>Показывать название уникального предмета</value>
+  </data>
+  <data name="Text_70608c6f67f0" xml:space="preserve">
+    <value>Mod Finder</value>
   </data>
   <data name="Text_7063e226c881" xml:space="preserve">
     <value>Остановить службы при выходе</value>
@@ -15185,6 +15194,9 @@ Waypoint сначала создаст резервную копию сохра�
   </data>
   <data name="Text_d7b563a3ba47" xml:space="preserve">
     <value>Не удалось записать сохранённые предметы: {0}</value>
+  </data>
+  <data name="Text_d7cc380f6595" xml:space="preserve">
+    <value>Legacy Drops</value>
   </data>
   <data name="Text_d7cfab3c32d0" xml:space="preserve">
     <value>Путевая точка</value>

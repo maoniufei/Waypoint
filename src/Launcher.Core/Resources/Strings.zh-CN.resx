@@ -347,6 +347,9 @@
   <data name="Text_04f72e43c0ef" xml:space="preserve">
     <value>万焰联盟的图表会优先进入图表柜（君主牌组）的对应页，其次才进入普通仓库页；若图表柜对应页已满，则留在普通仓库页。</value>
   </data>
+  <data name="Text_04fa9f878b74" xml:space="preserve">
+    <value>选择你想要的属性，背包与仓库中符合条件的魔法与稀有装备就会显示边框；提示框内匹配的属性行及其阶级也会着色（需 LECE）。</value>
+  </data>
   <data name="Text_04fc6ba06c6e" xml:space="preserve">
     <value>无法读取官方模组：{0}</value>
   </data>
@@ -5772,6 +5775,9 @@
   <data name="Text_509d90ea6c2f" xml:space="preserve">
     <value>圣诞主题：已开启（点击关闭）</value>
   </data>
+  <data name="Text_50b2c20ff531" xml:space="preserve">
+    <value>可自选启用的遗产与服主指定掉落规则：首领掉落的已退役／遗产传奇、地心探索／幻象替代掉落、航运特产、菌潮地图上的腐朽军团，以及掉落权重减半的品质通货。</value>
+  </data>
   <data name="Text_50b691352507" xml:space="preserve">
     <value>从 1 级到 100 级不断挑战致命岩滩地图，每个首领都会掉落一个宝箱。</value>
   </data>
@@ -7965,6 +7971,9 @@ Waypoint 会先创建备份。已装备物品、药剂、插槽/宝石、天赋�
   </data>
   <data name="Text_70575c9189d5" xml:space="preserve">
     <value>显示传奇物品名称</value>
+  </data>
+  <data name="Text_70608c6f67f0" xml:space="preserve">
+    <value>词缀查找器</value>
   </data>
   <data name="Text_7063e226c881" xml:space="preserve">
     <value>退出时停止服务</value>
@@ -15185,6 +15194,9 @@ Gateway 最近报告的事件。打开 Gateway 输出查看详情。</value>
   </data>
   <data name="Text_d7b563a3ba47" xml:space="preserve">
     <value>无法写入已保存的物品：{0}</value>
+  </data>
+  <data name="Text_d7cc380f6595" xml:space="preserve">
+    <value>遗产掉落</value>
   </data>
   <data name="Text_d7cfab3c32d0" xml:space="preserve">
     <value>传送点</value>
