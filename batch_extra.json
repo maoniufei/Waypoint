@@ -21,7 +21,7 @@
  },
  "Bigger Stacks": {
   "ru": "Увеличенные стопки",
-  "zh-CN": "更大堆叠"
+  "zh-CN": "更大堆叠(Bigger Stacks)"
  },
  "Chance in % that each dropped currency of ANY kind is a full stack. Overridden per item below.": {
   "ru": "Chance in % that each dropped currency of ANY kind is a full stack. Overridden per item below.",
@@ -65,11 +65,11 @@
  },
  "Expanded Currencies": {
   "ru": "Расширенная валюта",
-  "zh-CN": "扩展通货"
+  "zh-CN": "扩展通货(Expanded Currencies)"
  },
  "Full Stack Drops": {
   "ru": "Добыча полными стопками",
-  "zh-CN": "满堆叠掉落"
+  "zh-CN": "满堆叠掉落(Full Stack Drops)"
  },
  "Genesis Tree": {
   "ru": "Дерево зарождения",
@@ -85,7 +85,7 @@
  },
  "LE.trade Bridge": {
   "ru": "Интеграция LE.trade",
-  "zh-CN": "LE.trade 桥接"
+  "zh-CN": "LE.trade 桥接(LE.trade Bridge)"
  },
  "Labyrinth Orb": {
   "ru": "Сфера Лабиринта",
@@ -149,7 +149,7 @@
  },
  "Passive Multiplier": {
   "ru": "Множители очков пассивных умений",
-  "zh-CN": "被动倍数"
+  "zh-CN": "被动倍数(Passive Multiplier)"
  },
  "Passive skill tree": {
   "ru": "Древо пассивных умений",
@@ -185,7 +185,7 @@
  },
  "Unique Collection Tracker": {
   "ru": "Отслеживание коллекции уникальных предметов",
-  "zh-CN": "传奇收集追踪器"
+  "zh-CN": "传奇收集追踪器(Unique Collection Tracker)"
  },
  "Use numbered chat choices for these characters without opening a native picker. The client plugin is still required.": {
   "ru": "Для этих персонажей выбор выполняется по номеру в чате без открытия встроенного окна выбора. Клиентский плагин по-прежнему необходим.",
@@ -401,7 +401,7 @@
  },
  "Atlas Tree Expansion": {
   "ru": "Расширение древа Атласа",
-  "zh-CN": "图鉴天赋树扩展"
+  "zh-CN": "异界天赋树扩展(Atlas Tree Expansion)"
  },
  "Auto-collect gold (no ground drops)": {
   "ru": "Автосбор золота без выпадения на землю",
@@ -437,7 +437,7 @@
  },
  "Body Auras": {
   "ru": "Ауры для всего тела",
-  "zh-CN": "身体光环"
+  "zh-CN": "身体光环(Body Auras)"
  },
  "Body Auras on": {
   "ru": "Включить ауры для всего тела",
@@ -569,7 +569,7 @@
  },
  "Classic Harvest Crafts": {
   "ru": "Классические рецепты Жатвы",
-  "zh-CN": "经典庄园工艺"
+  "zh-CN": "经典庄园工艺(Classic Harvest Crafts)"
  },
  "Cold vibe weight": {
   "ru": "Вес холодной атмосферы",
@@ -625,7 +625,7 @@
  },
  "Cosmetic Drops": {
   "ru": "Добыча украшений",
-  "zh-CN": "外观掉落"
+  "zh-CN": "外观掉落(Cosmetic Drops)"
  },
  "Cosmetics drop (off: every cosmetic owned, as before)": {
   "ru": "Добыча украшений (если выключено, доступны все украшения, как раньше)",
@@ -693,7 +693,7 @@
  },
  "Dynamic Weather & Time": {
   "ru": "Динамическая погода и время",
-  "zh-CN": "动态天气与时间"
+  "zh-CN": "动态天气与时间(Dynamic Weather & Time)"
  },
  "Dynamic Weather & Time on": {
   "ru": "Включить динамическую погоду и время",
@@ -1049,7 +1049,7 @@
  },
  "LootSloots Wonderous Community Unique Antiques Emporium": {
   "ru": "Лавка диковинных уникальных древностей сообщества LootSloots",
-  "zh-CN": "LootSloots 奇妙社区传奇古董商店"
+  "zh-CN": "LootSloots 奇妙社区传奇古董商店(LootSloots Wonderous Community Unique Antiques Emporium)"
  },
  "Map and pinnacle bosses too": {
   "ru": "Включая боссов карт и вершинных боссов",
@@ -1105,7 +1105,7 @@
  },
  "Minions Rebuffed": {
   "ru": "Усиление приспешников",
-  "zh-CN": "召唤物增强"
+  "zh-CN": "召唤物增强(Minions Rebuffed)"
  },
  "Minions Rebuffed on": {
   "ru": "Включить усиление приспешников",
@@ -1161,7 +1161,7 @@
  },
  "Namesmith": {
   "ru": "Мастер имён",
-  "zh-CN": "命名工匠"
+  "zh-CN": "命名工匠(Namesmith)"
  },
  "Needs the game's option to show challenge notifications.": {
   "ru": "Требуются включённые уведомления об испытаниях в игре.",
@@ -1361,7 +1361,7 @@
  },
  "Quality of Life": {
   "ru": "Удобство игры",
-  "zh-CN": "生活质量"
+  "zh-CN": "生活质量(Quality of Life)"
  },
  "Rare by default. Unique: bosses lose their own names, so leave it off unless you want that.": {
   "ru": "По умолчанию только редкие. Если выбрать уникальных, боссы потеряют свои имена. Включайте, только если этого хотите.",
@@ -1517,7 +1517,7 @@
  },
  "Sentinel": {
   "ru": "Часовой",
-  "zh-CN": "哨兵"
+  "zh-CN": "哨兵(Sentinel)"
  },
  "Sentinel Drop Rate": {
   "ru": "Шанс выпадения Часовых",
@@ -1537,7 +1537,7 @@
  },
  "Socket Control": {
   "ru": "Управление гнёздами",
-  "zh-CN": "插槽控制"
+  "zh-CN": "插槽控制(Socket Control)"
  },
  "Socket colours": {
   "ru": "Цвета гнёзд",
@@ -1733,7 +1733,7 @@
  },
  "Transmog Outfits": {
   "ru": "Наряды трансмогрификации",
-  "zh-CN": "幻化套装"
+  "zh-CN": "幻化套装(Transmog Outfits)"
  },
  "Turning it off brings back everything you wore: the saves keep your picks.": {
   "ru": "После отключения все надетые ранее украшения вернутся. Ваш выбор хранится в сохранении.",
@@ -2044,7 +2044,7 @@
   "ru": "Горнило (3.21). Активируйте горнила в областях, чтобы раскрывать и развивать деревья пассивных умений оружия и щитов. Доступны награды при продаже, жеоды, остатки и объединение деревьев в Кузнице титанов."
  },
  "Crucible": {
-  "zh-CN": "熔火冥狱",
+  "zh-CN": "熔火冥狱(Crucible)",
   "ru": "Горнило"
  },
  "Crucible (3.21): channel in-zone Crucible Forges to reveal and level Passive Skill Trees on weapons and shields, sell-bonus rewards, Geodes and Remnants, and the Forge of the Titans combining bench. Includes an optional LECE client plugin restoring the native Forge popup, branch selector, XP preview bar, click-and-hold channelling, completion highlights, and KB/M Orb of Scouring node unallocation.": {
@@ -2509,7 +2509,7 @@
  },
  "QOL Mods": {
   "ru": "QOL Mods",
-  "zh-CN": "QOL 模组"
+  "zh-CN": "QOL 模组(QOL Mods)"
  },
  "Quality of life, set up on one web page: type /qolmod in game. QOL Filter: pick the stats you want, and when an item beats the one you're wearing, it drops identified, with its score in the chat. Ctrl + left click any item to see its score (you can change the shortcut). Auto Flask: drinks your flasks for you.": {
   "ru": "Quality of life, set up on one web page: type /qolmod in game. QOL Filter: pick the stats you want, and when an item beats the one you're wearing, it drops identified, with its score in the chat. Ctrl + left click any item to see its score (you can change the shortcut). Auto Flask: drinks your flasks for you.",
@@ -2541,7 +2541,7 @@
  },
  "Damage Numbers": {
   "ru": "Damage Numbers",
-  "zh-CN": "伤害数字"
+  "zh-CN": "伤害数字(Damage Numbers)"
  },
  "Damage numbers": {
   "ru": "Damage numbers",
@@ -2553,7 +2553,7 @@
  },
  "Filthy Cheater Mod": {
   "ru": "Filthy Cheater Mod",
-  "zh-CN": "污秽作弊模组"
+  "zh-CN": "污秽作弊模组(Filthy Cheater Mod)"
  },
  "Floating damage numbers above the monsters you hit. Off for everyone on this server; /dmgnumbers off turns it off for one character.": {
   "ru": "Floating damage numbers above the monsters you hit. Off for everyone on this server; /dmgnumbers off turns it off for one character.",
@@ -2581,7 +2581,7 @@
  },
  "Mercenary: Tuning": {
   "ru": "Mercenary: Tuning",
-  "zh-CN": "佣兵：调校"
+  "zh-CN": "佣兵：调校(Mercenary: Tuning)"
  },
  "Minion damage": {
   "ru": "Minion damage",
@@ -2593,7 +2593,7 @@
  },
  "Quest Gems: All Classes": {
   "ru": "Quest Gems: All Classes",
-  "zh-CN": "任务宝石：全职业"
+  "zh-CN": "任务宝石：全职业(Quest Gems: All Classes)"
  },
  "Remove damage penalty": {
   "ru": "Remove damage penalty",
@@ -2629,7 +2629,7 @@
  },
  "Balance Studio": {
   "ru": "Balance Studio",
-  "zh-CN": "平衡工作室"
+  "zh-CN": "平衡工作室(Balance Studio)"
  },
  "Custom enemy damage": {
   "ru": "Custom enemy damage",
@@ -2669,7 +2669,7 @@
  },
  "PoE Difficulty Modes": {
   "ru": "PoE Difficulty Modes",
-  "zh-CN": "PoE 难度模式"
+  "zh-CN": "PoE 难度模式(PoE Difficulty Modes)"
  },
  "Show Morgue HUD Button": {
   "ru": "Show Morgue HUD Button",
@@ -2861,7 +2861,7 @@
  },
  "Item Forge": {
   "ru": "Item Forge",
-  "zh-CN": "物品工坊"
+  "zh-CN": "物品工坊(Item Forge)"
  },
  "Edit the game's items, gems, passives and characters in TOML files: uniques, how many of a jewel your passive tree takes and how far it reaches, base items, every modifier's effects, rolls and weights, how many modifiers each type of items can have, map modifiers and scarabs, gem numbers at every level, the skills only items give, the skill tree, masteries, ascendancies, the Atlas tree, base stats and what attributes give. With past versions of uniques, gems, passives and masteries to copy from.": {
   "ru": "Edit the game's items, gems, passives and characters in TOML files: uniques, how many of a jewel your passive tree takes and how far it reaches, base items, every modifier's effects, rolls and weights, how many modifiers each type of items can have, map modifiers and scarabs, gem numbers at every level, the skills only items give, the skill tree, masteries, ascendancies, the Atlas tree, base stats and what attributes give. With past versions of uniques, gems, passives and masteries to copy from.",
@@ -2869,7 +2869,7 @@
  },
  "Stash Affinities": {
   "ru": "Stash Affinities",
-  "zh-CN": "仓库页亲和"
+  "zh-CN": "仓库页亲和(Stash Affinities)"
  },
  "Your own stash tab affinities: rules with priorities that send Ctrl+clicked items to the tabs you choose, by base type, item class, influence, gem kind, modifier tier, legacy modifiers, links, rolls, regex search and more.": {
   "ru": "Your own stash tab affinities: rules with priorities that send Ctrl+clicked items to the tabs you choose, by base type, item class, influence, gem kind, modifier tier, legacy modifiers, links, rolls, regex search and more.",
@@ -3749,7 +3749,7 @@
  },
  "Mirage": {
   "ru": "Мираж",
-  "zh-CN": "幻象"
+  "zh-CN": "幻象(Mirage)"
  },
  "Ailments on enemies": {
   "ru": "Состояния на врагах",
@@ -5517,11 +5517,11 @@
  },
  "Legacy Drops": {
   "ru": "Legacy Drops",
-  "zh-CN": "遗产掉落"
+  "zh-CN": "遗产掉落(Legacy Drops)"
  },
  "Mod Finder": {
   "ru": "Mod Finder",
-  "zh-CN": "词缀查找器"
+  "zh-CN": "词缀查找器(Mod Finder)"
  },
  "Opt-in legacy and owner-directed drop policies: retired/legacy uniques on bosses, Delve/Mirage substitutes, shipping specials, Rotting Legion on Blighted maps, and half-weight quality currency.": {
   "ru": "Opt-in legacy and owner-directed drop policies: retired/legacy uniques on bosses, Delve/Mirage substitutes, shipping specials, Rotting Legion on Blighted maps, and half-weight quality currency.",
@@ -5549,7 +5549,7 @@
  },
  "Atlas Ascendancy": {
   "ru": "Atlas Ascendancy",
-  "zh-CN": "异界图鉴升华"
+  "zh-CN": "异界图鉴升华(Atlas Ascendancy)"
  },
  "Auto (follow game client)": {
   "ru": "Auto (follow game client)",
@@ -5557,7 +5557,7 @@
  },
  "Auto Stash": {
   "ru": "Auto Stash",
-  "zh-CN": "自动存仓"
+  "zh-CN": "自动存仓(Auto Stash)"
  },
  "Batch autoprice % of Fair Value": {
   "ru": "Batch autoprice % of Fair Value",
@@ -5581,7 +5581,7 @@
  },
  "Character Model Switcher": {
   "ru": "Character Model Switcher",
-  "zh-CN": "角色模型切换器"
+  "zh-CN": "角色模型切换器(Character Model Switcher)"
  },
  "Corpse drop chance": {
   "ru": "Corpse drop chance",
@@ -5661,11 +5661,11 @@
  },
  "Kill Counter": {
   "ru": "Kill Counter",
-  "zh-CN": "击杀计数器"
+  "zh-CN": "击杀计数器(Kill Counter)"
  },
  "LE.trade Plus": {
   "ru": "LE.trade Plus",
-  "zh-CN": "LE.trade 增强版"
+  "zh-CN": "LE.trade 增强版(LE.trade Plus)"
  },
  "Language for in-game LE.trade messages, Trade Market data labels, and the LECE price check / price menu overlay. Auto follows the game client's active language.": {
   "ru": "Language for in-game LE.trade messages, Trade Market data labels, and the LECE price check / price menu overlay. Auto follows the game client's active language.",
@@ -5709,7 +5709,7 @@
  },
  "Necropolis League": {
   "ru": "Necropolis League",
-  "zh-CN": "亡城赛季"
+  "zh-CN": "亡城赛季(Necropolis League)"
  },
  "Order & sale toasts": {
   "ru": "Order & sale toasts",
@@ -5729,7 +5729,7 @@
  },
  "Server Filters": {
   "ru": "Server Filters",
-  "zh-CN": "服务器过滤器"
+  "zh-CN": "服务器过滤器(Server Filters)"
  },
  "Server-hosted loot filters: subscribe in game, receive updates, and keep local rule customizations.": {
   "ru": "Server-hosted loot filters: subscribe in game, receive updates, and keep local rule customizations.",
@@ -5782,5 +5782,237 @@
  "Visual character model, animations, and fitted equipment/MTX rig for the active character.": {
   "ru": "Visual character model, animations, and fitted equipment/MTX rig for the active character.",
   "zh-CN": "当前角色的视觉模型、动画以及配套的装备／MTX 绑定。"
+ },
+ "3.26 Mercenaries": {
+  "ru": "Наёмники 3.26",
+  "zh-CN": "3.26 雇佣兵(3.26 Mercenaries)"
+ },
+ "Affliction Relics": {
+  "ru": "Реликвии Заклятия",
+  "zh-CN": "荒林遗物(Affliction Relics)"
+ },
+ "Auto Identify": {
+  "ru": "Автоматическое опознание",
+  "zh-CN": "自动鉴定(Auto Identify)"
+ },
+ "Currency Aura": {
+  "ru": "Аура подбора валюты",
+  "zh-CN": "通货拾取光环(Currency Aura)"
+ },
+ "Currency Loot": {
+  "ru": "Дополнительная валюта",
+  "zh-CN": "额外通货掉落(Currency Loot)"
+ },
+ "Death Recap": {
+  "ru": "Сводка о смерти",
+  "zh-CN": "死亡回顾(Death Recap)"
+ },
+ "Deposit All": {
+  "ru": "Сложить всё в тайник",
+  "zh-CN": "一键存仓(Deposit All)"
+ },
+ "Endless Strand": {
+  "ru": "Бесконечное взморье",
+  "zh-CN": "无尽岩滩(Endless Strand)"
+ },
+ "Equipment Fusion": {
+  "ru": "Слияние снаряжения",
+  "zh-CN": "装备融合(Equipment Fusion)"
+ },
+ "Exciting Items": {
+  "ru": "Необычные предметы",
+  "zh-CN": "惊喜装备(Exciting Items)"
+ },
+ "Extra Backpack": {
+  "ru": "Дополнительный рюкзак",
+  "zh-CN": "额外背包(Extra Backpack)"
+ },
+ "Fast Campaign": {
+  "ru": "Ускоренная кампания",
+  "zh-CN": "快速剧情(Fast Campaign)"
+ },
+ "Forbidden Crafting": {
+  "ru": "Запретное ремесло",
+  "zh-CN": "禁忌制造(Forbidden Crafting)"
+ },
+ "Global Chat": {
+  "ru": "Общий чат",
+  "zh-CN": "全服聊天(Global Chat)"
+ },
+ "GM Commands": {
+  "ru": "Команды GM",
+  "zh-CN": "GM 指令(GM Commands)"
+ },
+ "GM 外置修改器桥": {
+  "ru": "GM Bridge",
+  "zh-CN": "GM 外置修改器桥(GM Bridge)"
+ },
+ "GM 桥 · 游戏内面板": {
+  "ru": "GM Bridge Panel",
+  "zh-CN": "GM 桥 · 游戏内面板(GM Bridge Panel)"
+ },
+ "Heart of the Grove": {
+  "ru": "Сердце Рощи",
+  "zh-CN": "庄园之心(Heart of the Grove)"
+ },
+ "Idols": {
+  "ru": "Идолы",
+  "zh-CN": "神像(Idols)"
+ },
+ "In-Game Overlay": {
+  "ru": "Внутриигровой оверлей",
+  "zh-CN": "游戏内叠加层(In-Game Overlay)"
+ },
+ "Item Quantity": {
+  "ru": "Количество предметов",
+  "zh-CN": "物品数量(Item Quantity)"
+ },
+ "Item Rarity": {
+  "ru": "Редкость предметов",
+  "zh-CN": "物品稀有度(Item Rarity)"
+ },
+ "LE.trade 桥接": {
+  "ru": "LE.trade Bridge",
+  "zh-CN": "LE.trade 桥接(LE.trade Bridge)"
+ },
+ "Live Economy": {
+  "ru": "Живая экономика",
+  "zh-CN": "实时通货市场(Live Economy)"
+ },
+ "Loot Tools": {
+  "ru": "Инструменты добычи",
+  "zh-CN": "拾取工具(Loot Tools)"
+ },
+ "Loot Weights": {
+  "ru": "Веса выпадения",
+  "zh-CN": "掉落权重(Loot Weights)"
+ },
+ "Map Drop": {
+  "ru": "Дополнительные карты",
+  "zh-CN": "额外地图掉落(Map Drop)"
+ },
+ "Necropolis Craft & Coffins": {
+  "ru": "Ремесло и гробы Некрополя",
+  "zh-CN": "死寂亡城工艺与棺柩(Necropolis Craft & Coffins)"
+ },
+ "Nessa's development tabs": {
+  "ru": "Вкладки разработчика у Нессы",
+  "zh-CN": "奈莎的开发用商店标签页(Nessa's development tabs)"
+ },
+ "Orb of Siphoning": {
+  "ru": "Сфера поглощения",
+  "zh-CN": "虹吸石(Orb of Siphoning)"
+ },
+ "Passive Loadouts": {
+  "ru": "Наборы пассивных умений",
+  "zh-CN": "天赋树方案(Passive Loadouts)"
+ },
+ "Pet Loot": {
+  "ru": "Сбор добычи питомцем",
+  "zh-CN": "宠物拾取(Pet Loot)"
+ },
+ "Phrecia ascendancies": {
+  "ru": "Восхождения Фреции",
+  "zh-CN": "弗雷西亚升华(Phrecia ascendancies)"
+ },
+ "Player bots": {
+  "ru": "Игроки-боты",
+  "zh-CN": "机器人玩家(Player bots)"
+ },
+ "Prestige": {
+  "ru": "Престиж",
+  "zh-CN": "声望(Prestige)"
+ },
+ "QOL 模组": {
+  "ru": "QOL Mods",
+  "zh-CN": "QOL 模组(QOL Mods)"
+ },
+ "Skip Campaign": {
+  "ru": "Пропуск сюжета",
+  "zh-CN": "跳过剧情(Skip Campaign)"
+ },
+ "Spectre Manager": {
+  "ru": "Управление призраками",
+  "zh-CN": "幽魂管理器(Spectre Manager)"
+ },
+ "Stash QoL": {
+  "ru": "Удобства тайника",
+  "zh-CN": "仓库便捷功能(Stash QoL)"
+ },
+ "State Control": {
+  "ru": "Управление сохранениями",
+  "zh-CN": "存档状态管理(State Control)"
+ },
+ "Survivors": {
+  "ru": "Выжившие",
+  "zh-CN": "幸存者(Survivors)"
+ },
+ "Third Ring Slot": {
+  "ru": "Третья ячейка кольца",
+  "zh-CN": "第三戒指栏(Third Ring Slot)"
+ },
+ "Top Tier Only": {
+  "ru": "Только высший ранг",
+  "zh-CN": "仅最高阶词缀(Top Tier Only)"
+ },
+ "Vaal Gem Max": {
+  "ru": "Максимум камней ваал",
+  "zh-CN": "瓦尔宝石最大化(Vaal Gem Max)"
+ },
+ "Waypoint Tools": {
+  "ru": "Инструменты Waypoint",
+  "zh-CN": "Waypoint 工具(Waypoint Tools)"
+ },
+ "Zoom": {
+  "ru": "Масштаб камеры",
+  "zh-CN": "视野缩放(Zoom)"
+ },
+ "传奇收集追踪 (Unique Collection Tracker)": {
+  "ru": "Unique Collection Tracker",
+  "zh-CN": "传奇收集追踪器(Unique Collection Tracker)"
+ },
+ "体验优化作弊版 (QoL Cheats)": {
+  "ru": "QoL Cheats",
+  "zh-CN": "体验优化作弊版(QoL Cheats)"
+ },
+ "异界天赋树扩展": {
+  "ru": "Atlas Tree Expansion",
+  "zh-CN": "异界天赋树扩展(Atlas Tree Expansion)"
+ },
+ "惊喜装备": {
+  "ru": "Exciting Items",
+  "zh-CN": "惊喜装备(Exciting Items)"
+ },
+ "扩展通货": {
+  "ru": "Expanded Currencies",
+  "zh-CN": "扩展通货(Expanded Currencies)"
+ },
+ "服务端掉落过滤 (Server Drop Filter)": {
+  "ru": "Server Drop Filter",
+  "zh-CN": "服务端掉落过滤(Server Drop Filter)"
+ },
+ "死亡回顾": {
+  "ru": "Death Recap",
+  "zh-CN": "死亡回顾(Death Recap)"
+ },
+ "污秽作弊模组": {
+  "ru": "Filthy Cheater Mod",
+  "zh-CN": "污秽作弊模组(Filthy Cheater Mod)"
+ },
+ "猫头鹰仓库（Owlstorage）": {
+  "ru": "Owlstorage",
+  "zh-CN": "猫头鹰仓库(Owlstorage)"
+ },
+ "生活质量": {
+  "ru": "Quality of Life",
+  "zh-CN": "生活质量(Quality of Life)"
+ },
+ "禁忌制造": {
+  "ru": "Forbidden Crafting",
+  "zh-CN": "禁忌制造(Forbidden Crafting)"
+ },
+ "繁體中文 (Traditional Chinese)": {
+  "ru": "Traditional Chinese",
+  "zh-CN": "繁體中文(Traditional Chinese)"
  }
 }

@@ -112,13 +112,13 @@ static class LocalizationChecks
             L.Current.SetLanguage("zh-CN");
             const string crucibleDescription = "Crucible (3.21): channel in-zone Crucible Forges to reveal and level Passive Skill Trees on weapons and shields, sell-bonus rewards, Geodes and Remnants, and the Forge of the Titans combining bench. Includes an optional LECE client plugin restoring the native Forge popup, branch selector, XP preview bar, click-and-hold channelling, completion highlights, and KB/M Orb of Scouring node unallocation.";
             var forge = new ModEntry("crucible", "1.1.0", "project", [], true, "", "", "", "", "", Name: "Crucible", Description: crucibleDescription);
-            check(forge.DisplayTitle == "熔火冥狱" && forge.Id == "crucible"
+            check(forge.DisplayTitle == "熔火冥狱(Crucible)" && forge.Id == "crucible"
                 && forge.DisplayDescription.Contains("原生熔炉弹窗", StringComparison.Ordinal)
                 && L.Text("Crucible XP multiplier") == "熔火经验倍率",
                 "the official Crucible mod localizes its title, current description and settings without changing its ID");
             var prestige = new ModEntry("prestige", "0.1.2", "project", [], true, "", "", "", "", "", Name: "Prestige",
                 Description: "Retire your exile with Navali, earn a permanent bonus or gold, and begin another life with your waypoints and Book of Lives.");
-            check(prestige.DisplayTitle == "声望" && prestige.Id == "prestige"
+            check(prestige.DisplayTitle == "声望(Prestige)" && prestige.Id == "prestige"
                 && prestige.DisplayDescription.Contains("娜瓦莉", StringComparison.Ordinal)
                 && L.Text("First prestige level") == "首次声望等级"
                 && L.Text("Meet Navali at Karui Shores to record a life and start again.") == "在卡鲁海岸找到娜瓦莉，记录这一生并重新开始。",

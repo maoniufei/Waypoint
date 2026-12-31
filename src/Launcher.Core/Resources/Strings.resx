@@ -257,6 +257,9 @@ Your saves were backed up before applying. Start the servers and log in to play.
   <data name="Text_035ed34c787d" xml:space="preserve">
     <value>Gold paid to the league stash when the player chooses gold at the first rank.</value>
   </data>
+  <data name="Text_037bb4e27626" xml:space="preserve">
+    <value>体验优化作弊版 (QoL Cheats)</value>
+  </data>
   <data name="Text_038b07cb9875" xml:space="preserve">
     <value>When on, the Sort button and /qol sort also stack and sort items inside your Rucksack grid (keeping items inside the Rucksack). Can also be toggled with /qol rucksack sort [on|off].</value>
   </data>
@@ -1046,6 +1049,9 @@ Your saves were backed up before applying. Start the servers and log in to play.
   <data name="Text_0e062e4c2ee4" xml:space="preserve">
     <value>abyss</value>
   </data>
+  <data name="Text_0e0f64708b7f" xml:space="preserve">
+    <value>禁忌制造</value>
+  </data>
   <data name="Text_0e1336597d20" xml:space="preserve">
     <value>Placed encounter object; this is not live server state.</value>
   </data>
@@ -1657,6 +1663,9 @@ Your saves were backed up before applying. Start the servers and log in to play.
   </data>
   <data name="Text_1667ab1d98a7" xml:space="preserve">
     <value>Smallest modifier effect (%)</value>
+  </data>
+  <data name="Text_1675e05194e0" xml:space="preserve">
+    <value>死亡回顾</value>
   </data>
   <data name="Text_16bd853b9ab4" xml:space="preserve">
     <value>When you use a Skill</value>
@@ -3929,6 +3938,9 @@ This checkout has modified tracked files.</value>
   <data name="Text_34e108c0896d" xml:space="preserve">
     <value>Display</value>
   </data>
+  <data name="Text_34f5d88837b8" xml:space="preserve">
+    <value>猫头鹰仓库（Owlstorage）</value>
+  </data>
   <data name="Text_35045f868d57" xml:space="preserve">
     <value>Python not found: no walk maps, no console</value>
   </data>
@@ -5211,6 +5223,9 @@ This checkout has modified tracked files.</value>
   <data name="Text_47b09d87605c" xml:space="preserve">
     <value>{0}: {1} modifiers, every line found.</value>
   </data>
+  <data name="Text_47bc457dcc32" xml:space="preserve">
+    <value>污秽作弊模组</value>
+  </data>
   <data name="Text_47c0465c0b40" xml:space="preserve">
     <value>Description uses the game's text key: {0}</value>
   </data>
@@ -5258,6 +5273,9 @@ This checkout has modified tracked files.</value>
   </data>
   <data name="Text_4836831594c4" xml:space="preserve">
     <value>Special modifiers</value>
+  </data>
+  <data name="Text_4837a8969da8" xml:space="preserve">
+    <value>GM 桥 · 游戏内面板</value>
   </data>
   <data name="Text_484b4c464f7e" xml:space="preserve">
     <value>Gem experience</value>
@@ -6869,6 +6887,9 @@ Waypoint will create a backup first. Equipped gear, flasks, sockets/gems, passiv
   <data name="Text_60013d44d694" xml:space="preserve">
     <value>Only modes defined for this league are offered.</value>
   </data>
+  <data name="Text_600ffb7965f4" xml:space="preserve">
+    <value>扩展通货</value>
+  </data>
   <data name="Text_60174772db52" xml:space="preserve">
     <value>The port is still in use, so Waypoint did not go on.</value>
   </data>
@@ -8392,6 +8413,9 @@ Switching to it builds and runs that code on this computer with your rights, liv
   <data name="Text_75304cf77db0" xml:space="preserve">
     <value>Everything</value>
   </data>
+  <data name="Text_7539f40e7b1a" xml:space="preserve">
+    <value>LE.trade 桥接</value>
+  </data>
   <data name="Text_7564fc0c0253" xml:space="preserve">
     <value>Import dist folder…</value>
   </data>
@@ -9291,6 +9315,9 @@ Switching to it builds and runs that code on this computer with your rights, liv
   </data>
   <data name="Text_8227cbc983d9" xml:space="preserve">
     <value>The game's own new-cosmetic notice</value>
+  </data>
+  <data name="Text_822c8fc926bc" xml:space="preserve">
+    <value>GM 外置修改器桥</value>
   </data>
   <data name="Text_825e85b83efc" xml:space="preserve">
     <value>How often minions are checked</value>
@@ -10971,6 +10998,9 @@ Dependencies: {3}
   <data name="Text_994e4c70ba26" xml:space="preserve">
     <value>{0} tattoos</value>
   </data>
+  <data name="Text_99593a194df5" xml:space="preserve">
+    <value>异界天赋树扩展</value>
+  </data>
   <data name="Text_995c08ae21a7" xml:space="preserve">
     <value>Choose a workspace</value>
   </data>
@@ -11599,6 +11629,9 @@ Owned servers will stop. Automatic backup is {2}. Source, client and login keys 
   <data name="Text_a209514cda81" xml:space="preserve">
     <value>Delete this copy…</value>
   </data>
+  <data name="Text_a21d536382a8" xml:space="preserve">
+    <value>繁體中文 (Traditional Chinese)</value>
+  </data>
   <data name="Text_a22fe62f20bf" xml:space="preserve">
     <value>Hardcore Allflame</value>
   </data>
@@ -12208,6 +12241,9 @@ Owned servers will stop. Automatic backup is {2}. Source, client and login keys 
   <data name="Text_aa6d350a0497" xml:space="preserve">
     <value>Firework consumables drop</value>
   </data>
+  <data name="Text_aa822879b958" xml:space="preserve">
+    <value>QOL 模组</value>
+  </data>
   <data name="Text_aaa372fe3f2b" xml:space="preserve">
     <value>The copy goes on from the {0:0.#} GB made earlier.</value>
   </data>
@@ -12390,6 +12426,9 @@ Owned servers will stop. Automatic backup is {2}. Source, client and login keys 
   </data>
   <data name="Text_ad2479c9496b" xml:space="preserve">
     <value>Changing availability requires stopped game and services, and applies at the next server start.</value>
+  </data>
+  <data name="Text_ad2fb473f058" xml:space="preserve">
+    <value>服务端掉落过滤 (Server Drop Filter)</value>
   </data>
   <data name="Text_ad38943453e3" xml:space="preserve">
     <value>3.26 Mercenaries</value>
@@ -12836,6 +12875,9 @@ Waypoint will create a save backup first, then create the character with all imp
   </data>
   <data name="Text_b37ddf1f6e0f" xml:space="preserve">
     <value>Compatibility</value>
+  </data>
+  <data name="Text_b38034f5ea89" xml:space="preserve">
+    <value>传奇收集追踪 (Unique Collection Tracker)</value>
   </data>
   <data name="Text_b3919f6581ff" xml:space="preserve">
     <value>Internal markers</value>
@@ -16761,6 +16803,9 @@ Your previous character state was backed up before applying. Start the servers a
   <data name="Text_eaa22de66e34" xml:space="preserve">
     <value>betrayal</value>
   </data>
+  <data name="Text_eab07928628f" xml:space="preserve">
+    <value>生活质量</value>
+  </data>
   <data name="Text_ead07c84baac" xml:space="preserve">
     <value>Changelog</value>
   </data>
@@ -18032,6 +18077,9 @@ Mods at backup: </value>
   </data>
   <data name="Text_fca1db325d98" xml:space="preserve">
     <value>Sculptor's Chisel: small passives added</value>
+  </data>
+  <data name="Text_fca433bde666" xml:space="preserve">
+    <value>惊喜装备</value>
   </data>
   <data name="Text_fca89a80e6d5" xml:space="preserve">
     <value>Normal Jewel chance (0.002 = 0.2%)</value>

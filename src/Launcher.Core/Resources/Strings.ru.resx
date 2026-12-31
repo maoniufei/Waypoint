@@ -257,6 +257,9 @@
   <data name="Text_035ed34c787d" xml:space="preserve">
     <value>Золото, начисляемое в тайник лиги при выборе золота на первом ранге.</value>
   </data>
+  <data name="Text_037bb4e27626" xml:space="preserve">
+    <value>QoL Cheats</value>
+  </data>
   <data name="Text_038b07cb9875" xml:space="preserve">
     <value>При включении кнопка сортировки и /qol sort также объединяют стопки и сортируют предметы внутри рюкзака. Переключение — /qol rucksack sort [on|off].</value>
   </data>
@@ -1046,6 +1049,9 @@
   <data name="Text_0e062e4c2ee4" xml:space="preserve">
     <value>Бездна</value>
   </data>
+  <data name="Text_0e0f64708b7f" xml:space="preserve">
+    <value>Forbidden Crafting</value>
+  </data>
   <data name="Text_0e1336597d20" xml:space="preserve">
     <value>Объект события из планировки, а не текущее состояние сервера.</value>
   </data>
@@ -1657,6 +1663,9 @@
   </data>
   <data name="Text_1667ab1d98a7" xml:space="preserve">
     <value>Минимальный эффект свойств (%)</value>
+  </data>
+  <data name="Text_1675e05194e0" xml:space="preserve">
+    <value>Death Recap</value>
   </data>
   <data name="Text_16bd853b9ab4" xml:space="preserve">
     <value>При использовании умения</value>
@@ -3929,6 +3938,9 @@
   <data name="Text_34e108c0896d" xml:space="preserve">
     <value>Отображение</value>
   </data>
+  <data name="Text_34f5d88837b8" xml:space="preserve">
+    <value>Owlstorage</value>
+  </data>
   <data name="Text_35045f868d57" xml:space="preserve">
     <value>Python не найден: запись планировок и консоль недоступны</value>
   </data>
@@ -5211,6 +5223,9 @@
   <data name="Text_47b09d87605c" xml:space="preserve">
     <value>{0}: свойств: {1}, все строки найдены.</value>
   </data>
+  <data name="Text_47bc457dcc32" xml:space="preserve">
+    <value>Filthy Cheater Mod</value>
+  </data>
   <data name="Text_47c0465c0b40" xml:space="preserve">
     <value>Описание использует текстовый ключ игры: {0}</value>
   </data>
@@ -5258,6 +5273,9 @@
   </data>
   <data name="Text_4836831594c4" xml:space="preserve">
     <value>Особые свойства</value>
+  </data>
+  <data name="Text_4837a8969da8" xml:space="preserve">
+    <value>GM Bridge Panel</value>
   </data>
   <data name="Text_484b4c464f7e" xml:space="preserve">
     <value>Опыт камней</value>
@@ -6869,6 +6887,9 @@ Waypoint сначала создаст резервную копию. Экипи
   <data name="Text_60013d44d694" xml:space="preserve">
     <value>Доступны только режимы, определённые для этой лиги.</value>
   </data>
+  <data name="Text_600ffb7965f4" xml:space="preserve">
+    <value>Expanded Currencies</value>
+  </data>
   <data name="Text_60174772db52" xml:space="preserve">
     <value>Порт всё ещё занят, поэтому Waypoint не стал продолжать.</value>
   </data>
@@ -8392,6 +8413,9 @@ Waypoint сначала создаст резервную копию. Экипи
   <data name="Text_75304cf77db0" xml:space="preserve">
     <value>Всё</value>
   </data>
+  <data name="Text_7539f40e7b1a" xml:space="preserve">
+    <value>LE.trade Bridge</value>
+  </data>
   <data name="Text_7564fc0c0253" xml:space="preserve">
     <value>Импорт папки dist…</value>
   </data>
@@ -9291,6 +9315,9 @@ Waypoint сначала создаст резервную копию. Экипи
   </data>
   <data name="Text_8227cbc983d9" xml:space="preserve">
     <value>Стандартное уведомление игры о новом украшении</value>
+  </data>
+  <data name="Text_822c8fc926bc" xml:space="preserve">
+    <value>GM Bridge</value>
   </data>
   <data name="Text_825e85b83efc" xml:space="preserve">
     <value>Интервал проверки приспешников</value>
@@ -10971,6 +10998,9 @@ Waypoint сначала создаст резервную копию. Экипи
   <data name="Text_994e4c70ba26" xml:space="preserve">
     <value>{0} татуировок</value>
   </data>
+  <data name="Text_99593a194df5" xml:space="preserve">
+    <value>Atlas Tree Expansion</value>
+  </data>
   <data name="Text_995c08ae21a7" xml:space="preserve">
     <value>Выберите рабочую папку</value>
   </data>
@@ -11599,6 +11629,9 @@ Waypoint сначала создаст резервную копию. Экипи
   <data name="Text_a209514cda81" xml:space="preserve">
     <value>Удалить эту копию…</value>
   </data>
+  <data name="Text_a21d536382a8" xml:space="preserve">
+    <value>Traditional Chinese</value>
+  </data>
   <data name="Text_a22fe62f20bf" xml:space="preserve">
     <value>Всепламень (Хардкор)</value>
   </data>
@@ -12208,6 +12241,9 @@ Waypoint сначала создаст резервную копию. Экипи
   <data name="Text_aa6d350a0497" xml:space="preserve">
     <value>Разрешить выпадение фейерверков</value>
   </data>
+  <data name="Text_aa822879b958" xml:space="preserve">
+    <value>QOL Mods</value>
+  </data>
   <data name="Text_aaa372fe3f2b" xml:space="preserve">
     <value>Копирование продолжится с уже скопированных {0:0.#} ГБ.</value>
   </data>
@@ -12390,6 +12426,9 @@ Waypoint сначала создаст резервную копию. Экипи
   </data>
   <data name="Text_ad2479c9496b" xml:space="preserve">
     <value>Чтобы изменить доступность, остановите игру и службы. Изменение применится при следующем запуске сервера.</value>
+  </data>
+  <data name="Text_ad2fb473f058" xml:space="preserve">
+    <value>Server Drop Filter</value>
   </data>
   <data name="Text_ad38943453e3" xml:space="preserve">
     <value>Наёмники 3.26</value>
@@ -12836,6 +12875,9 @@ Waypoint сначала создаст резервную копию сохра�
   </data>
   <data name="Text_b37ddf1f6e0f" xml:space="preserve">
     <value>Совместимость</value>
+  </data>
+  <data name="Text_b38034f5ea89" xml:space="preserve">
+    <value>Unique Collection Tracker</value>
   </data>
   <data name="Text_b3919f6581ff" xml:space="preserve">
     <value>Служебные метки</value>
@@ -16761,6 +16803,9 @@ Waypoint сначала создаст резервную копию сохра�
   <data name="Text_eaa22de66e34" xml:space="preserve">
     <value>Предательство</value>
   </data>
+  <data name="Text_eab07928628f" xml:space="preserve">
+    <value>Quality of Life</value>
+  </data>
   <data name="Text_ead07c84baac" xml:space="preserve">
     <value>Список изменений</value>
   </data>
@@ -18032,6 +18077,9 @@ Waypoint сначала создаст резервную копию сохра�
   </data>
   <data name="Text_fca1db325d98" xml:space="preserve">
     <value>Резец скульптора — добавляемые малые умения</value>
+  </data>
+  <data name="Text_fca433bde666" xml:space="preserve">
+    <value>Exciting Items</value>
   </data>
   <data name="Text_fca89a80e6d5" xml:space="preserve">
     <value>Шанс обычных самоцветов (0,002 = 0,2%)</value>
