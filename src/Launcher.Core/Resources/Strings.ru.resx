@@ -75,6 +75,9 @@
   <data name="Text_0126dc853a0e" xml:space="preserve">
     <value>клиент: {0}</value>
   </data>
+  <data name="Text_012d2e503ecb" xml:space="preserve">
+    <value>The 3.24 Necropolis league in a league of its own: the Lantern of Arimor with Haunted and Devoted packs and Allflame Embers, Unresolved Anguish corpses, and The Necropolis with Undertaker Arimor's 88-grave crafting.</value>
+  </data>
   <data name="Text_0135b37a077c" xml:space="preserve">
     <value>Нет модов, подходящих под поиск.</value>
   </data>
@@ -482,6 +485,9 @@
   <data name="Text_06cade4850f6" xml:space="preserve">
     <value>На этом диске свободно {0:0.#} ГБ.</value>
   </data>
+  <data name="Text_06cf470200e3" xml:space="preserve">
+    <value>Guarantee +3% Quality</value>
+  </data>
   <data name="Text_06d3f0957dc8" xml:space="preserve">
     <value>Отображение и команды</value>
   </data>
@@ -578,6 +584,9 @@
   <data name="Text_087a53a56ed6" xml:space="preserve">
     <value>Позволяет задать гарантированные результаты осквернения камня умения сферой ваал, включая максимальный уровень +1, качество 23% и версию ваал.</value>
   </data>
+  <data name="Text_087ba927797e" xml:space="preserve">
+    <value>Chance for a Haunted pack monster to drop an Allflame Ember (rare x2, unique x4), raised by its Lantern tier; chase Embers are a tenth as common.</value>
+  </data>
   <data name="Text_087cc665f4f5" xml:space="preserve">
     <value>Остаться на проверенной версии (рекомендуется)</value>
   </data>
@@ -604,6 +613,9 @@
   </data>
   <data name="Text_08bed8a7eb83" xml:space="preserve">
     <value>Потусторонняя перегрузка — величина обращённого свойства (%)</value>
+  </data>
+  <data name="Text_08c0872d4321" xml:space="preserve">
+    <value>Map device kill counter without having to use specific map device. Toggleable with Alt+K or you can set your own key.</value>
   </data>
   <data name="Text_08c63eb8e4cc" xml:space="preserve">
     <value>Любой монстр может стать призраком</value>
@@ -1688,6 +1700,9 @@
   <data name="Text_1709305c9fa9" xml:space="preserve">
     <value>Уровень</value>
   </data>
+  <data name="Text_1709a395e6e6" xml:space="preserve">
+    <value>Atlas Ascendancy</value>
+  </data>
   <data name="Text_1723a89c9f51" xml:space="preserve">
     <value>{0:0.0} из {1:0.0} ГБ</value>
   </data>
@@ -1835,6 +1850,9 @@
   <data name="Text_199082434dfe" xml:space="preserve">
     <value>(случайное имя)</value>
   </data>
+  <data name="Text_19959aa91df3" xml:space="preserve">
+    <value>Developer commands</value>
+  </data>
   <data name="Text_19a2d233bcfd" xml:space="preserve">
     <value>Исходная лига и режим</value>
   </data>
@@ -1852,6 +1870,9 @@
   </data>
   <data name="Text_19df24aead04" xml:space="preserve">
     <value>Защита (броня, сопротивления, блок и др.)</value>
+  </data>
+  <data name="Text_19e8d1e615d0" xml:space="preserve">
+    <value>Show HUD toasts when Craft Orders finish, Wanted Buy Orders fill, Bulk Liquidations pay out, or Merchant Tab items sell.</value>
   </data>
   <data name="Text_19f501e2834b" xml:space="preserve">
     <value>Выпадение предметов</value>
@@ -2640,6 +2661,9 @@
   <data name="Text_244284e3263e" xml:space="preserve">
     <value>Шлемы</value>
   </data>
+  <data name="Text_2447c3bc0fe7" xml:space="preserve">
+    <value>Meatsack more life %</value>
+  </data>
   <data name="Text_2448fcf38b22" xml:space="preserve">
     <value>Никогда не удалять скрытые камни умений и поддержки</value>
   </data>
@@ -2956,6 +2980,9 @@
   <data name="Text_2835c11b8611" xml:space="preserve">
     <value>Безупречная призма — минимум качества</value>
   </data>
+  <data name="Text_283dc45e3096" xml:space="preserve">
+    <value>Corpse drop chance</value>
+  </data>
   <data name="Text_2840f3f37489" xml:space="preserve">
     <value>Применяется дважды. Сначала к уничтожаемому редкому предмету, затем к редкому предмету того же класса, который получит одно его свойство.</value>
   </data>
@@ -3126,6 +3153,9 @@
   </data>
   <data name="Text_2a954f0067b1" xml:space="preserve">
     <value>История резервных копий</value>
+  </data>
+  <data name="Text_2a9bb7d3f452" xml:space="preserve">
+    <value>A separate Atlas ascendancy with its own points, unlocked by completing the Atlas and socketing four Voidstones. Choose, allocate and refund on its own wheel in the Atlas passive tree or with /atlasasc; the effects apply to maps you open. The wheel needs the LECE build after 1.9.0.</value>
   </data>
   <data name="Text_2aa9ecfc8f0b" xml:space="preserve">
     <value>Login message</value>
@@ -3361,6 +3391,9 @@
   <data name="Text_2dcb950944f5" xml:space="preserve">
     <value>Состояние в игре не подтверждено.</value>
   </data>
+  <data name="Text_2dd3db873a6e" xml:space="preserve">
+    <value>Auto (follow game client)</value>
+  </data>
   <data name="Text_2ddb065697fb" xml:space="preserve">
     <value>С заданным интервалом автоматически объединяет совместимые неполные стопки на земле поблизости.</value>
   </data>
@@ -3513,6 +3546,9 @@
   </data>
   <data name="Text_2fad023a9cbb" xml:space="preserve">
     <value>Подготовить клиент</value>
+  </data>
+  <data name="Text_2faea993c525" xml:space="preserve">
+    <value>Auto Stash</value>
   </data>
   <data name="Text_2fb09efc5c44" xml:space="preserve">
     <value>Череп</value>
@@ -3772,6 +3808,9 @@
   </data>
   <data name="Text_3374c9e93f22" xml:space="preserve">
     <value>Остановиться можно в любой момент: готовое останется готовым.</value>
+  </data>
+  <data name="Text_337f6140c65e" xml:space="preserve">
+    <value>Default (Class's Own)</value>
   </data>
   <data name="Text_337fc4c61628" xml:space="preserve">
     <value>Сохранения, аккаунты и ключи входа сохранятся. Чтобы сначала сделать резервную копию, откройте папку ниже.</value>
@@ -4728,6 +4767,9 @@
   <data name="Text_4139b91cf6ea" xml:space="preserve">
     <value>Интервал обработки покупателей, пополнения, истечения предложений, динамики рынка и сохранения базы. Чем он больше, тем меньше нагрузка на процессор и записи на диск. Продажи задержатся максимум на это число секунд.</value>
   </data>
+  <data name="Text_413e211d93e7" xml:space="preserve">
+    <value>Morgue capacity</value>
+  </data>
   <data name="Text_41440842e041" xml:space="preserve">
     <value>Не удалось прочитать {0}: {1}</value>
   </data>
@@ -4968,6 +5010,9 @@
   <data name="Text_44f5719dbe3a" xml:space="preserve">
     <value>Включить выпадение заполненных гробов</value>
   </data>
+  <data name="Text_450adcfbb089" xml:space="preserve">
+    <value>Necropolis League</value>
+  </data>
   <data name="Text_4521809ad72e" xml:space="preserve">
     <value>не версия, с которой работает LocalExile</value>
   </data>
@@ -5126,6 +5171,9 @@
   </data>
   <data name="Text_4700b9ee6a2f" xml:space="preserve">
     <value>Используйте круг, клавиши со стрелками на ползунке или точный HEX-код. Escape отменяет это изменение цвета.</value>
+  </data>
+  <data name="Text_4708cfa908ed" xml:space="preserve">
+    <value>In-game language</value>
   </data>
   <data name="Text_4709a224b4c0" xml:space="preserve">
     <value>Конструктор не делает зачарования</value>
@@ -5394,6 +5442,9 @@
   <data name="Text_4b50c93cea94" xml:space="preserve">
     <value>Эффект питомцев</value>
   </data>
+  <data name="Text_4b574ed3bab9" xml:space="preserve">
+    <value>Server Filters</value>
+  </data>
   <data name="Text_4b57d3371468" xml:space="preserve">
     <value>Скорость времени рынка (к реальному времени)</value>
   </data>
@@ -5600,6 +5651,9 @@
   </data>
   <data name="Text_4dd23f223774" xml:space="preserve">
     <value>В этой папке уже есть все версии, которые есть в Steam для этого LocalExile.</value>
+  </data>
+  <data name="Text_4ddbd11c88d0" xml:space="preserve">
+    <value>More life for the Meatsacks the Allflame Embers of Meatsacks and of Flesh bring ("Monster has greatly increased Life"). 500 = six times their life.</value>
   </data>
   <data name="Text_4de3fe11186f" xml:space="preserve">
     <value>У каждой записи должен быть уникальный непустой ключ.</value>
@@ -5835,11 +5889,17 @@
   <data name="Text_5174093cf95b" xml:space="preserve">
     <value>Оставить старую версию: она не будет обновляться.</value>
   </data>
+  <data name="Text_5179aa6bef4b" xml:space="preserve">
+    <value>Chance for a Lantern of Arimor pack slot to roll a beneficial Devoted modifier instead of a Haunted one.</value>
+  </data>
   <data name="Text_5195515f0eed" xml:space="preserve">
     <value>Без качества</value>
   </data>
   <data name="Text_5199860e98ea" xml:space="preserve">
     <value>Новое имя для {0}</value>
+  </data>
+  <data name="Text_519b9da827ae" xml:space="preserve">
+    <value>Chance for a Haunted monster to have Unresolved Anguish and leave a corpse for your Morgue, raised by its Lantern tier (Servant +0% … Magistrate +300%).</value>
   </data>
   <data name="Text_51a9418e522d" xml:space="preserve">
     <value>Выдержите натиск чудовищ. Умения применяются автоматически. На каждом уровне забега выберите улучшение.</value>
@@ -6057,6 +6117,9 @@
   <data name="Text_54b9eda5004b" xml:space="preserve">
     <value>В 3.25 теряются недоступные базе свойства, например подавление чар на силовой базе.</value>
   </data>
+  <data name="Text_54c474c294a1" xml:space="preserve">
+    <value>Linear volume (0.0 to 1.0) for the Live Search whoop chime.</value>
+  </data>
   <data name="Text_54c4fa1fb963" xml:space="preserve">
     <value>Восстановить выбранную копию</value>
   </data>
@@ -6104,6 +6167,9 @@
   </data>
   <data name="Text_5588b8e36857" xml:space="preserve">
     <value>Все белые</value>
+  </data>
+  <data name="Text_558e11a84a2d" xml:space="preserve">
+    <value>Restore the Sentinel league (3.18.0e): Stalker, Pandemonium and Apex Sentinels that drop from monsters, deploy from the league HUD, empower enemies and grant rewards, with the Sentinel Controller, Sentinel Caches, unique Sentinels, Power Cores and Recombinators, the 3.18.0 drop levels and modifier weights, and an optional LECE plugin for the assembly window and for the Sentinel slots next to another league's interface.</value>
   </data>
   <data name="Text_5594a1f9def3" xml:space="preserve">
     <value>Остановить серверы и игру перед выходом</value>
@@ -6364,6 +6430,9 @@
   </data>
   <data name="Text_5964d4672956" xml:space="preserve">
     <value>Мягкий</value>
+  </data>
+  <data name="Text_59877a76f70f" xml:space="preserve">
+    <value>Devoted modifier chance</value>
   </data>
   <data name="Text_59976865a56d" xml:space="preserve">
     <value>Установите .NET 10 SDK; проверка: dotnet --list-sdks</value>
@@ -6838,6 +6907,9 @@ Waypoint сначала создаст резервную копию. Экипи
   </data>
   <data name="Text_6090013bebc7" xml:space="preserve">
     <value>Нет выпуска новее {0}.</value>
+  </data>
+  <data name="Text_60935ca37f22" xml:space="preserve">
+    <value>How long in-game alert toasts remain visible.</value>
   </data>
   <data name="Text_60941b3ce6ff" xml:space="preserve">
     <value>Старый LocalExile удалён, а клиент игры перемещён сюда. Старые сохранения остались в {0}.</value>
@@ -7585,6 +7657,9 @@ Waypoint сначала создаст резервную копию. Экипи
   <data name="Text_6a413707d9a4" xml:space="preserve">
     <value>Вкладки разработчика у Нессы</value>
   </data>
+  <data name="Text_6a5077fe8e10" xml:space="preserve">
+    <value>Character Model Switcher</value>
+  </data>
   <data name="Text_6a5bc51f5c88" xml:space="preserve">
     <value>Выберите наиболее удобный шрифт. OpenDyslexic уже включён, устанавливать его не нужно. Для отсутствующих символов Windows подбирает запасной шрифт.</value>
   </data>
@@ -7608,6 +7683,9 @@ Waypoint сначала создаст резервную копию. Экипи
   </data>
   <data name="Text_6a96b6dfa438" xml:space="preserve">
     <value>Разрешённые учётные записи (необязательно, через запятую)</value>
+  </data>
+  <data name="Text_6a9708813b45" xml:space="preserve">
+    <value>Server-hosted loot filters: subscribe in game, receive updates, and keep local rule customizations.</value>
   </data>
   <data name="Text_6aa9edcc02f1" xml:space="preserve">
     <value>Изменить цвет: {0}</value>
@@ -7647,6 +7725,9 @@ Waypoint сначала создаст резервную копию. Экипи
   </data>
   <data name="Text_6b66c287b2d1" xml:space="preserve">
     <value>В LocalExile {0} есть ошибка, из-за которой большинство скачанных модов не загружается. Обновите LocalExile до {1} или новее, чтобы исправить это. Устанавливать, изменять и удалять моды здесь по-прежнему можно.</value>
+  </data>
+  <data name="Text_6b747931a040" xml:space="preserve">
+    <value>Enable Kill Counter</value>
   </data>
   <data name="Text_6b768c056752" xml:space="preserve">
     <value>Предмет Шейпера</value>
@@ -7942,6 +8023,9 @@ Waypoint сначала создаст резервную копию. Экипи
   <data name="Text_6fac39e2845b" xml:space="preserve">
     <value>Персонажи</value>
   </data>
+  <data name="Text_6faebd10b24c" xml:space="preserve">
+    <value>Applies customizable guaranteed incremental outcomes (+1 Level, +3% Quality, Vaal variant) when corrupting a Skill Gem with a Vaal Orb.</value>
+  </data>
   <data name="Text_6fccce4a33e9" xml:space="preserve">
     <value>Выбрать свойство для замены</value>
   </data>
@@ -8163,6 +8247,9 @@ Waypoint сначала создаст резервную копию. Экипи
   </data>
   <data name="Text_7329fb09291c" xml:space="preserve">
     <value>Запустите LocalExile один раз для извлечения client.db перед импортом билдов Path of Building.</value>
+  </data>
+  <data name="Text_7330059a4ae6" xml:space="preserve">
+    <value>Play the whoop chime when a Live Search matches in game.</value>
   </data>
   <data name="Text_7340120f7b46" xml:space="preserve">
     <value>Важнее настройки остальных приспешников. Примеры — "ragingspirit": "crucible", "zombie": "off". Команда /aura kinds выводит призванные виды.</value>
@@ -8473,6 +8560,9 @@ Waypoint сначала создаст резервную копию. Экипи
   <data name="Text_77b064ea9d05" xml:space="preserve">
     <value>Scales Wild, Vivid, and Primal wisps collected inside the Viridian Wildwood.</value>
   </data>
+  <data name="Text_77b1fd18b85b" xml:space="preserve">
+    <value>Display the round Kill Counter toggle button below the Kill Counter (matching the native map device button).</value>
+  </data>
   <data name="Text_77bdc3125d08" xml:space="preserve">
     <value>Если выключено, сера отправляется на вкладку валюты. В любом случае для плаваний берётся сера из шкафа, инвентаря или тайника.</value>
   </data>
@@ -8751,6 +8841,9 @@ Waypoint сначала создаст резервную копию. Экипи
   </data>
   <data name="Text_7ba4293fbe4a" xml:space="preserve">
     <value>Минимум свойств</value>
+  </data>
+  <data name="Text_7ba493897ff1" xml:space="preserve">
+    <value>Language for in-game LE.trade messages, Trade Market data labels, and the LECE price check / price menu overlay. Auto follows the game client's active language.</value>
   </data>
   <data name="Text_7bacc99e13ee" xml:space="preserve">
     <value>Найден только клиент {0}, поэтому эта копия перейдёт на последний LocalExile для него.</value>
@@ -9078,6 +9171,9 @@ Waypoint сначала создаст резервную копию. Экипи
   </data>
   <data name="Text_806a49a27afd" xml:space="preserve">
     <value>Уникальные свойства, запрещённые для извлечения и переноса по ID из Mods. По умолчанию исключены неподдерживаемые, технические (гнёзда, индексы, деревья умений) и частично работающие свойства, а также ауры поблизости.</value>
+  </data>
+  <data name="Text_807cc743d411" xml:space="preserve">
+    <value>Percentage applied when clicking Autoprice Unpriced / Reprice Tab on a Merchant Tab (e.g. 90% prices slightly below Fair Value for faster sales).</value>
   </data>
   <data name="Text_807e30101657" xml:space="preserve">
     <value>Выпадает с монстров не ниже указанного уровня. На редкой карте усиливает её свойства и эффект значимых умений Атласа.</value>
@@ -9477,6 +9573,9 @@ Waypoint сначала создаст резервную копию. Экипи
   </data>
   <data name="Text_86a8e432b7e3" xml:space="preserve">
     <value>Сохранённых предметов пока нет. Соберите предмет и нажмите «Сохранить».</value>
+  </data>
+  <data name="Text_86bd9738bcda" xml:space="preserve">
+    <value>Guarantee +1 Level</value>
   </data>
   <data name="Text_86cf366a184e" xml:space="preserve">
     <value>Удалить копию</value>
@@ -9910,6 +10009,9 @@ Waypoint сначала создаст резервную копию. Экипи
   <data name="Text_8ce42612009d" xml:space="preserve">
     <value>При 0 сохраняется игровой минимум 20. При 68 требуется область уровня 68 или выше. Ранги свойств по-прежнему зависят от уровня предмета.</value>
   </data>
+  <data name="Text_8d02410bc4a4" xml:space="preserve">
+    <value>Toast duration (seconds)</value>
+  </data>
   <data name="Text_8d045173c5d6" xml:space="preserve">
     <value>Уникальные идолы — 1 из</value>
   </data>
@@ -10090,6 +10192,9 @@ Waypoint сначала создаст резервную копию. Экипи
   <data name="Text_8f030bdb2aed" xml:space="preserve">
     <value>Закройте Waypoint, когда операция завершится.</value>
   </data>
+  <data name="Text_8f05b959a396" xml:space="preserve">
+    <value>Show in Hideout</value>
+  </data>
   <data name="Text_8f0d1b30eba5" xml:space="preserve">
     <value>Питомец</value>
   </data>
@@ -10236,6 +10341,9 @@ Waypoint сначала создаст резервную копию. Экипи
   </data>
   <data name="Text_91c155b9f086" xml:space="preserve">
     <value>«Новейшая» содержит последние изменения LocalExile. Каждое изменение проверяется, но «Новейшая» может быть менее стабильной, чем релиз.</value>
+  </data>
+  <data name="Text_91d0b9b0935a" xml:space="preserve">
+    <value>Show a HUD toast notification in game when a Live Search watcher matches a new listing.</value>
   </data>
   <data name="Text_91ed2ef15eee" xml:space="preserve">
     <value>Джунгли</value>
@@ -10658,6 +10766,9 @@ Waypoint сначала создаст резервную копию. Экипи
   </data>
   <data name="Text_96b7cd5714e0" xml:space="preserve">
     <value>Выбор модов восстановлен.</value>
+  </data>
+  <data name="Text_96ce4650d927" xml:space="preserve">
+    <value>Batch autoprice % of Fair Value</value>
   </data>
   <data name="Text_96cedcf686b0" xml:space="preserve">
     <value>Персонажи выбранного аккаунта</value>
@@ -11827,6 +11938,9 @@ Waypoint сначала создаст резервную копию. Экипи
   <data name="Text_a6927c2b27f1" xml:space="preserve">
     <value>Оставить эту версию?</value>
   </data>
+  <data name="Text_a699d0d166fd" xml:space="preserve">
+    <value>Display conquered keystone/notable highlights for Timeless Jewels and passive/notable summaries for Cluster Jewels on the Ctrl+D price check card.</value>
+  </data>
   <data name="Text_a6a32dbc5618" xml:space="preserve">
     <value>Ссылка</value>
   </data>
@@ -11910,6 +12024,9 @@ Waypoint сначала создаст резервную копию. Экипи
   </data>
   <data name="Text_a76e13b98392" xml:space="preserve">
     <value>Вернуть</value>
+  </data>
+  <data name="Text_a776d9240490" xml:space="preserve">
+    <value>Maintained continuation of LE.trade for LocalExile: in-game Trade Market panel, buying in hideouts and the Market Hideout, Faustus Merchant Tabs with one-click batch autoprice, Currency Exchange at 3.29 prices, Order a Craft &amp; Wanted Buy Orders, Bulk Stash Liquidation, Live Search ('Whoop') + LECE toasts/audio, Valdo Maps, Mercenary Warrants, Captured Beasts, auto-detected Atlas Idols, Timeless/Cluster summaries, MCM settings, and EN/ZH/RU localization.</value>
   </data>
   <data name="Text_a778d3492af2" xml:space="preserve">
     <value>Загрузка…</value>
@@ -12294,6 +12411,9 @@ Waypoint сначала создаст резервную копию. Экипи
   </data>
   <data name="Text_ad6e2a06e006" xml:space="preserve">
     <value>Исходный флаг</value>
+  </data>
+  <data name="Text_ad7c20a1af8f" xml:space="preserve">
+    <value>Alert sound volume</value>
   </data>
   <data name="Text_ad8878cc2cd0" xml:space="preserve">
     <value>Наборы пассивных умений</value>
@@ -12891,6 +13011,9 @@ Waypoint сначала создаст резервную копию сохра�
   <data name="Text_b642c40c478a" xml:space="preserve">
     <value>Курсы LE.trade у Фаустуса</value>
   </data>
+  <data name="Text_b645efe652ab" xml:space="preserve">
+    <value>Show the native Kill Counter HUD regardless of which map device is placed.</value>
+  </data>
   <data name="Text_b64d17745afc" xml:space="preserve">
     <value>Точное количество золота за одно выпадение.</value>
   </data>
@@ -12917,6 +13040,9 @@ Waypoint сначала создаст резервную копию сохра�
   </data>
   <data name="Text_b6898405df49" xml:space="preserve">
     <value>Перо</value>
+  </data>
+  <data name="Text_b696293adf76" xml:space="preserve">
+    <value>Character Model</value>
   </data>
   <data name="Text_b69b1c4de212" xml:space="preserve">
     <value>Если выключено, мод не добавляет ауры вам, приспешникам, питомцам, тотемам, ловушкам и минам. Пока контент мода применён, ауры остаются на вкладке украшений.</value>
@@ -13170,6 +13296,9 @@ Waypoint сначала создаст резервную копию сохра�
   <data name="Text_b9c000dad80d" xml:space="preserve">
     <value>Храмы</value>
   </data>
+  <data name="Text_b9c093b4227f" xml:space="preserve">
+    <value>Currency, fragments and divination cards you pick up go straight to your stash, with a small icon and count list at the side of the screen (LECE).</value>
+  </data>
   <data name="Text_b9c1480ff2b3" xml:space="preserve">
     <value>Максимальный эффект свойств (%)</value>
   </data>
@@ -13325,6 +13454,9 @@ Waypoint сначала создаст резервную копию сохра�
   </data>
   <data name="Text_bb9d2b720432" xml:space="preserve">
     <value>Реже выбирать свойства редких уникальных предметов сферой пробуждения</value>
+  </data>
+  <data name="Text_bba482d78b97" xml:space="preserve">
+    <value>The language of /vgm and /vgm_* replies, usage and loopback errors (English by default). The /commands help lines are always bilingual English/Chinese and do not follow this setting. Only "en" and "zh-Hans" are accepted; any other tag is rejected by the settings schema, logged, and falls back to "en".</value>
   </data>
   <data name="Text_bbab9192a19e" xml:space="preserve">
     <value>Не удалось загрузить настройки</value>
@@ -13629,6 +13761,9 @@ Waypoint сначала создаст резервную копию сохра�
   <data name="Text_c03c335e06c1" xml:space="preserve">
     <value>Масштаб частиц (%)</value>
   </data>
+  <data name="Text_c0404a56a7b8" xml:space="preserve">
+    <value>Live Search in-game toasts</value>
+  </data>
   <data name="Text_c0421deed267" xml:space="preserve">
     <value>Стандарт (SSF)</value>
   </data>
@@ -13706,6 +13841,9 @@ Waypoint сначала создаст резервную копию сохра�
   </data>
   <data name="Text_c141faa80e43" xml:space="preserve">
     <value>Огонь</value>
+  </data>
+  <data name="Text_c1420533d910" xml:space="preserve">
+    <value>Allflame Ember drop chance</value>
   </data>
   <data name="Text_c14cf471439e" xml:space="preserve">
     <value>Шанс в % применить заданный ниже размер стопки к каждой выпавшей гадальной карте. При 0 без изменений.</value>
@@ -13805,6 +13943,9 @@ Waypoint сначала создаст резервную копию сохра�
   </data>
   <data name="Text_c2a9ca0d094f" xml:space="preserve">
     <value>от {0} до {1}; подойдёт любое целое число</value>
+  </data>
+  <data name="Text_c2b282934c3e" xml:space="preserve">
+    <value>Enables /necro_give (sample corpses and an Ember) and /necro_sim (grave-craft statistics) for testing.</value>
   </data>
   <data name="Text_c2ce3224739f" xml:space="preserve">
     <value>{0}: {1}. Показать сведения о службе.</value>
@@ -13997,6 +14138,9 @@ Waypoint сначала создаст резервную копию сохра�
   </data>
   <data name="Text_c5d37bcdf846" xml:space="preserve">
     <value>Выпадает только с монстров в Краже, применяется везде. Создаёт искажённую копию уникального предмета с расширенными диапазонами и заменой части свойств (стихии с состоянием, аурой и вестником, защиты, зарядов, оружия, поддержки, ключевого или даруемого умения). В twistedmods.json около 3 500 вариантов для 1 500 свойств. Иногда заимствует ключевое свойство уникального предмета того же класса.</value>
+  </data>
+  <data name="Text_c5db9380a71a" xml:space="preserve">
+    <value>LE.trade Plus</value>
   </data>
   <data name="Text_c5fd97d15d72" xml:space="preserve">
     <value>LECE {0} установлен ({1}).</value>
@@ -14385,6 +14529,9 @@ Waypoint сначала создаст резервную копию сохра�
   <data name="Text_cb6f22dec65f" xml:space="preserve">
     <value>При 0 только с Сареша.</value>
   </data>
+  <data name="Text_cb712adb23e8" xml:space="preserve">
+    <value>Switch your character's in-game model, animations, and fitted equipment/MTX rig to any playable class via /model or Pause Menu -&gt; Mods.</value>
+  </data>
   <data name="Text_cb8603c8ce91" xml:space="preserve">
     <value>Автоматические копии</value>
   </data>
@@ -14694,6 +14841,9 @@ Waypoint сначала создаст резервную копию сохра�
   <data name="Text_cff5a8521746" xml:space="preserve">
     <value>Предупреждения и ошибки ({0})</value>
   </data>
+  <data name="Text_cff6392d30dc" xml:space="preserve">
+    <value>Order &amp; sale toasts</value>
+  </data>
   <data name="Text_cff965236d80" xml:space="preserve">
     <value>Папка LocalExile: {0}, {1}</value>
   </data>
@@ -14744,6 +14894,9 @@ Waypoint сначала создаст резервную копию сохра�
   </data>
   <data name="Text_d10cdbf98c85" xml:space="preserve">
     <value>ВЫБРАННЫЕ ИСХОДНИКИ</value>
+  </data>
+  <data name="Text_d121c216acef" xml:space="preserve">
+    <value>Visual character model, animations, and fitted equipment/MTX rig for the active character.</value>
   </data>
   <data name="Text_d12fa32a1f49" xml:space="preserve">
     <value>Сфера Лабиринта: исключённые зачарования</value>
@@ -14855,6 +15008,9 @@ Waypoint сначала создаст резервную копию сохра�
   </data>
   <data name="Text_d2b98fb53714" xml:space="preserve">
     <value>Перемещение</value>
+  </data>
+  <data name="Text_d2e67ea0bc7b" xml:space="preserve">
+    <value>Dear ImGui and ImPlot in-game overlay and shared Mod-Tab Hub powered by LECE 1.6.0+ (DX12 and Vulkan). Includes live Status, Player, Entities, Mod Tabs, Console, Help command forms, World/Travel, Character tools, interactive server walkable Minimap with right-click teleport, Sync drift and Timing charts, Packet counters, Capture Checklist with click-through HUD strip, Log, and Settings. Insert toggles; /overlay prints a chat summary without LECE.</value>
   </data>
   <data name="Text_d2eb642e6489" xml:space="preserve">
     <value>В беспощадном режиме предметы крайне редки. Одиночная игра без торговли. После смерти персонаж переносится в лигу «Беспощадный режим (SSF)».</value>
@@ -15165,6 +15321,9 @@ Waypoint сначала создаст резервную копию сохра�
   <data name="Text_d762e323adff" xml:space="preserve">
     <value>Игровые модули</value>
   </data>
+  <data name="Text_d76f59434c07" xml:space="preserve">
+    <value>Live Search alert sound</value>
+  </data>
   <data name="Text_d77a82d3fe03" xml:space="preserve">
     <value>Разрешено в 3.18, отменено в 3.26.</value>
   </data>
@@ -15290,6 +15449,9 @@ Waypoint сначала создаст резервную копию сохра�
   </data>
   <data name="Text_d8dcc0d28165" xml:space="preserve">
     <value>{0} взят из {1}, а не из официальных модов. Мод работает с правами Gateway на вашем ПК: устанавливайте его только из репозитория, которому доверяете.</value>
+  </data>
+  <data name="Text_d8f9eac14ff1" xml:space="preserve">
+    <value>Show HUD Toggle Button</value>
   </data>
   <data name="Text_d8fa281be888" xml:space="preserve">
     <value>Уровней за ранг</value>
@@ -15656,6 +15818,9 @@ Waypoint сначала создаст резервную копию сохра�
   <data name="Text_de14787d0553" xml:space="preserve">
     <value>Базовый шанс в процентах, что Священная роща на карте окажется Сердцем Рощи. Затем применяется map_harvest_chance_for_oshabi_+%. В версии 3.13 событие называли очень редким, точный шанс не публиковался.</value>
   </data>
+  <data name="Text_de165a27ea58" xml:space="preserve">
+    <value>Display the Kill Counter HUD while inside map areas.</value>
+  </data>
   <data name="Text_de2a5f6b153d" xml:space="preserve">
     <value>Для начала создайте аккаунт. Персонажи создаются в игре.</value>
   </data>
@@ -15673,6 +15838,9 @@ Waypoint сначала создаст резервную копию сохра�
   </data>
   <data name="Text_de8ce4325230" xml:space="preserve">
     <value>Когда новая копия заработает, спросить перед удалением старой.</value>
+  </data>
+  <data name="Text_de8eefda249b" xml:space="preserve">
+    <value>Increases the corrupted gem's quality by +3% up to 23% when supported (/vgm_qual).</value>
   </data>
   <data name="Text_de955093808e" xml:space="preserve">
     <value>Аккаунт {0} зарегистрирован: используйте его для входа в поле «Эл. почта» в игре.</value>
@@ -15715,6 +15883,9 @@ Waypoint сначала создаст резервную копию сохра�
   </data>
   <data name="Text_df38f1891a79" xml:space="preserve">
     <value>Перед созданием аккаунта будет сделана копия существующей базы сохранений.</value>
+  </data>
+  <data name="Text_df4764d337df" xml:space="preserve">
+    <value>Increases the corrupted gem's level by +1 up to Max Level +1, such as Level 21 for standard gems (/vgm_lvl).</value>
   </data>
   <data name="Text_df57f07aa13f" xml:space="preserve">
     <value>Убийства</value>
@@ -15776,6 +15947,9 @@ Waypoint сначала создаст резервную копию сохра�
   <data name="Text_dffad4c20029" xml:space="preserve">
     <value>Выберите рабочую копию с поддержкой модов и дождитесь окончания текущей операции.</value>
   </data>
+  <data name="Text_e004d5563807" xml:space="preserve">
+    <value>Kill Counter</value>
+  </data>
   <data name="Text_e006b5f81174" xml:space="preserve">
     <value>Установка из {0}</value>
   </data>
@@ -15832,6 +16006,9 @@ Waypoint сначала создаст резервную копию сохра�
   </data>
   <data name="Text_e0c12fac7ae5" xml:space="preserve">
     <value>Акцент темы</value>
+  </data>
+  <data name="Text_e0c21ff6de37" xml:space="preserve">
+    <value>Show in Maps</value>
   </data>
   <data name="Text_e0c274757ad8" xml:space="preserve">
     <value>Сейчас указано для {0}</value>
@@ -15947,6 +16124,9 @@ Waypoint сначала создаст резервную копию сохра�
   </data>
   <data name="Text_e240e635ff6d" xml:space="preserve">
     <value>Вернуть настройки по умолчанию</value>
+  </data>
+  <data name="Text_e25169cebf5c" xml:space="preserve">
+    <value>Faustus uses Path of Exile 3.29 (Allflame) prices for the market's league day, with up to 10% variation per league. All items are listed from launch with extra hourly stock. Above 65,000 to 1, use Divines for expensive items or Chaos for cheap ones. Turn off liveeconomy when using this option. When disabled, Faustus uses liveeconomy's or LocalExile's rates.</value>
   </data>
   <data name="Text_e252d0b058d9" xml:space="preserve">
     <value>Сущность</value>
@@ -16067,6 +16247,9 @@ Waypoint сначала создаст резервную копию сохра�
   </data>
   <data name="Text_e3c906cd068c" xml:space="preserve">
     <value>Сфера преодоления предела</value>
+  </data>
+  <data name="Text_e3cf2c5fb228" xml:space="preserve">
+    <value>Maximum number of corpses stored in each character's Morgue (retail: 64).</value>
   </data>
   <data name="Text_e3d6f6e99de4" xml:space="preserve">
     <value>Задаёт начальную секцию тайника и состояние списка секций при открытии.</value>
@@ -17301,6 +17484,9 @@ Waypoint сначала создаст резервную копию сохра�
   <data name="Text_f50b809d0858" xml:space="preserve">
     <value>Обереги Диколесья</value>
   </data>
+  <data name="Text_f50bb11103bb" xml:space="preserve">
+    <value>Show Timeless &amp; Cluster summaries</value>
+  </data>
   <data name="Text_f50bc20748e3" xml:space="preserve">
     <value>Этой установке принадлежат несколько процессов отслеживания Gateway.</value>
   </data>
@@ -17726,6 +17912,9 @@ Waypoint сначала создаст резервную копию сохра�
   </data>
   <data name="Text_fb216dc11639" xml:space="preserve">
     <value>Монолиты, сражения и награды Легиона.</value>
+  </data>
+  <data name="Text_fb23eedea1c2" xml:space="preserve">
+    <value>Display the Kill Counter HUD while inside your hideout.</value>
   </data>
   <data name="Text_fb25f996f647" xml:space="preserve">
     <value>Автоматическая копия перед изменением аккаунтов</value>

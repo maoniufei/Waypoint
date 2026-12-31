@@ -5530,5 +5530,257 @@
  "Pick the stats you want and matching magic and rare gear in the inventory and stash gets a border, with the matching lines and their tiers coloured on the tooltip (needs LECE).": {
   "ru": "Pick the stats you want and matching magic and rare gear in the inventory and stash gets a border, with the matching lines and their tiers coloured on the tooltip (needs LECE).",
   "zh-CN": "选择你想要的属性，背包与仓库中符合条件的魔法与稀有装备就会显示边框；提示框内匹配的属性行及其阶级也会着色（需 LECE）。"
+ },
+ "A separate Atlas ascendancy with its own points, unlocked by completing the Atlas and socketing four Voidstones. Choose, allocate and refund on its own wheel in the Atlas passive tree or with /atlasasc; the effects apply to maps you open. The wheel needs the LECE build after 1.9.0.": {
+  "ru": "A separate Atlas ascendancy with its own points, unlocked by completing the Atlas and socketing four Voidstones. Choose, allocate and refund on its own wheel in the Atlas passive tree or with /atlasasc; the effects apply to maps you open. The wheel needs the LECE build after 1.9.0.",
+  "zh-CN": "独立的异界图鉴升华，拥有专属点数，完成异界图鉴并镶嵌四颗虚空石后解锁。可在异界天赋树的专属轮盘上，或通过 /atlasasc 选择、分配与退还点数；其效果作用于你开启的地图。该轮盘需要 1.9.0 之后的 LECE 构建版本。"
+ },
+ "Alert sound volume": {
+  "ru": "Alert sound volume",
+  "zh-CN": "提示音音量"
+ },
+ "Allflame Ember drop chance": {
+  "ru": "Allflame Ember drop chance",
+  "zh-CN": "不灭余烬掉落几率"
+ },
+ "Applies customizable guaranteed incremental outcomes (+1 Level, +3% Quality, Vaal variant) when corrupting a Skill Gem with a Vaal Orb.": {
+  "ru": "Applies customizable guaranteed incremental outcomes (+1 Level, +3% Quality, Vaal variant) when corrupting a Skill Gem with a Vaal Orb.",
+  "zh-CN": "使用瓦尔宝珠腐化技能宝石时，应用可自定义、必定生效的递增结果（+1 等级、+3% 品质、瓦尔版本）。"
+ },
+ "Atlas Ascendancy": {
+  "ru": "Atlas Ascendancy",
+  "zh-CN": "异界图鉴升华"
+ },
+ "Auto (follow game client)": {
+  "ru": "Auto (follow game client)",
+  "zh-CN": "自动（跟随游戏客户端）"
+ },
+ "Auto Stash": {
+  "ru": "Auto Stash",
+  "zh-CN": "自动存仓"
+ },
+ "Batch autoprice % of Fair Value": {
+  "ru": "Batch autoprice % of Fair Value",
+  "zh-CN": "批量自动定价占公允估值的百分比"
+ },
+ "Chance for a Haunted monster to have Unresolved Anguish and leave a corpse for your Morgue, raised by its Lantern tier (Servant +0% … Magistrate +300%).": {
+  "ru": "Chance for a Haunted monster to have Unresolved Anguish and leave a corpse for your Morgue, raised by its Lantern tier (Servant +0% … Magistrate +300%).",
+  "zh-CN": "纠缠怪物拥有哀难未了并为你灵殿留下一具尸体的几率，受其提灯等阶加成（侍从 +0% …… 执政官 +300%）。"
+ },
+ "Chance for a Haunted pack monster to drop an Allflame Ember (rare x2, unique x4), raised by its Lantern tier; chase Embers are a tenth as common.": {
+  "ru": "Chance for a Haunted pack monster to drop an Allflame Ember (rare x2, unique x4), raised by its Lantern tier; chase Embers are a tenth as common.",
+  "zh-CN": "纠缠怪群中的怪物掉落不灭余烬的几率（稀有 ×2，传奇 ×4），受其提灯等阶加成；追逐型余烬的出现率仅为十分之一。"
+ },
+ "Chance for a Lantern of Arimor pack slot to roll a beneficial Devoted modifier instead of a Haunted one.": {
+  "ru": "Chance for a Lantern of Arimor pack slot to roll a beneficial Devoted modifier instead of a Haunted one.",
+  "zh-CN": "阿利摩提灯的一个怪群槽位掷出有益敬奉词缀而非作祟词缀的几率。"
+ },
+ "Character Model": {
+  "ru": "Character Model",
+  "zh-CN": "角色模型"
+ },
+ "Character Model Switcher": {
+  "ru": "Character Model Switcher",
+  "zh-CN": "角色模型切换器"
+ },
+ "Corpse drop chance": {
+  "ru": "Corpse drop chance",
+  "zh-CN": "尸体掉落几率"
+ },
+ "Currency, fragments and divination cards you pick up go straight to your stash, with a small icon and count list at the side of the screen (LECE).": {
+  "ru": "Currency, fragments and divination cards you pick up go straight to your stash, with a small icon and count list at the side of the screen (LECE).",
+  "zh-CN": "你拾取的通货、碎片和命运卡会直接存入仓库，屏幕侧边会显示小图标与数量列表（LECE）。"
+ },
+ "Dear ImGui and ImPlot in-game overlay and shared Mod-Tab Hub powered by LECE 1.6.0+ (DX12 and Vulkan). Includes live Status, Player, Entities, Mod Tabs, Console, Help command forms, World/Travel, Character tools, interactive server walkable Minimap with right-click teleport, Sync drift and Timing charts, Packet counters, Capture Checklist with click-through HUD strip, Log, and Settings. Insert toggles; /overlay prints a chat summary without LECE.": {
+  "ru": "Dear ImGui and ImPlot in-game overlay and shared Mod-Tab Hub powered by LECE 1.6.0+ (DX12 and Vulkan). Includes live Status, Player, Entities, Mod Tabs, Console, Help command forms, World/Travel, Character tools, interactive server walkable Minimap with right-click teleport, Sync drift and Timing charts, Packet counters, Capture Checklist with click-through HUD strip, Log, and Settings. Insert toggles; /overlay prints a chat summary without LECE.",
+  "zh-CN": "基于 LECE 1.6.0+（DX12 和 Vulkan）的 Dear ImGui 与 ImPlot 游戏内叠加层及共享模组标签页中心。提供实时状态、玩家、实体、模组标签页、控制台、帮助命令表单、世界与旅行、角色工具、可右键传送的服务器可行走区域小地图、同步偏差与耗时图表、数据包计数、带鼠标穿透 HUD 条的采集清单、日志和设置。按 Insert 切换，无 LECE 时可用 /overlay 在聊天中查看摘要。"
+ },
+ "Default (Class's Own)": {
+  "ru": "Default (Class's Own)",
+  "zh-CN": "默认（职业自身）"
+ },
+ "Developer commands": {
+  "ru": "Developer commands",
+  "zh-CN": "开发者命令"
+ },
+ "Devoted modifier chance": {
+  "ru": "Devoted modifier chance",
+  "zh-CN": "敬奉词缀几率"
+ },
+ "Display conquered keystone/notable highlights for Timeless Jewels and passive/notable summaries for Cluster Jewels on the Ctrl+D price check card.": {
+  "ru": "Display conquered keystone/notable highlights for Timeless Jewels and passive/notable summaries for Cluster Jewels on the Ctrl+D price check card.",
+  "zh-CN": "在 Ctrl+D 查价卡片上，为永恒珠宝高亮其征服的基石天赋／核心天赋，并为星团珠宝显示小型天赋／核心天赋摘要。"
+ },
+ "Display the Kill Counter HUD while inside map areas.": {
+  "ru": "Display the Kill Counter HUD while inside map areas.",
+  "zh-CN": "位于地图区域时显示击杀计数器 HUD。"
+ },
+ "Display the Kill Counter HUD while inside your hideout.": {
+  "ru": "Display the Kill Counter HUD while inside your hideout.",
+  "zh-CN": "位于你的藏身处时显示击杀计数器 HUD。"
+ },
+ "Display the round Kill Counter toggle button below the Kill Counter (matching the native map device button).": {
+  "ru": "Display the round Kill Counter toggle button below the Kill Counter (matching the native map device button).",
+  "zh-CN": "在击杀计数器下方显示圆形的击杀计数器切换按钮（与原生地图装置按钮一致）。"
+ },
+ "Enable Kill Counter": {
+  "ru": "Enable Kill Counter",
+  "zh-CN": "启用击杀计数器"
+ },
+ "Enables /necro_give (sample corpses and an Ember) and /necro_sim (grave-craft statistics) for testing.": {
+  "ru": "Enables /necro_give (sample corpses and an Ember) and /necro_sim (grave-craft statistics) for testing.",
+  "zh-CN": "启用 /necro_give（示例尸体与一个不灭余烬）和 /necro_sim（墓穴制作统计），供测试使用。"
+ },
+ "Faustus uses Path of Exile 3.29 (Allflame) prices for the market's league day, with up to 10% variation per league. All items are listed from launch with extra hourly stock. Above 65,000 to 1, use Divines for expensive items or Chaos for cheap ones. Turn off liveeconomy when using this option. When disabled, Faustus uses liveeconomy's or LocalExile's rates.": {
+  "ru": "Faustus uses Path of Exile 3.29 (Allflame) prices for the market's league day, with up to 10% variation per league. All items are listed from launch with extra hourly stock. Above 65,000 to 1, use Divines for expensive items or Chaos for cheap ones. Turn off liveeconomy when using this option. When disabled, Faustus uses liveeconomy's or LocalExile's rates.",
+  "zh-CN": "法斯特按市场的赛季日采用 Path of Exile 3.29（Allflame，永火之咒赛季）的价格，各赛季浮动幅度最高 10%。所有物品从开服起即上架，并每小时额外补货。兑换比高于 65,000:1 时，昂贵物品以神圣石计价，便宜物品以混沌石计价。使用此选项时请关闭 liveeconomy。禁用时，法斯特采用 liveeconomy 或 LocalExile 的汇率。"
+ },
+ "Guarantee +1 Level": {
+  "ru": "Guarantee +1 Level",
+  "zh-CN": "保证 +1 等级"
+ },
+ "Guarantee +3% Quality": {
+  "ru": "Guarantee +3% Quality",
+  "zh-CN": "保证 +3% 品质"
+ },
+ "How long in-game alert toasts remain visible.": {
+  "ru": "How long in-game alert toasts remain visible.",
+  "zh-CN": "游戏内提醒通知的显示时长。"
+ },
+ "In-game language": {
+  "ru": "In-game language",
+  "zh-CN": "游戏内语言"
+ },
+ "Increases the corrupted gem's level by +1 up to Max Level +1, such as Level 21 for standard gems (/vgm_lvl).": {
+  "ru": "Increases the corrupted gem's level by +1 up to Max Level +1, such as Level 21 for standard gems (/vgm_lvl).",
+  "zh-CN": "使被腐化的宝石等级提高 1，最高可达最大等级 +1，例如普通宝石可升至 21 级（/vgm_lvl）。"
+ },
+ "Increases the corrupted gem's quality by +3% up to 23% when supported (/vgm_qual).": {
+  "ru": "Increases the corrupted gem's quality by +3% up to 23% when supported (/vgm_qual).",
+  "zh-CN": "使被腐化的宝石品质提高 3%，最高提升至 23%，仅对支持品质的宝石生效（/vgm_qual）。"
+ },
+ "Kill Counter": {
+  "ru": "Kill Counter",
+  "zh-CN": "击杀计数器"
+ },
+ "LE.trade Plus": {
+  "ru": "LE.trade Plus",
+  "zh-CN": "LE.trade 增强版"
+ },
+ "Language for in-game LE.trade messages, Trade Market data labels, and the LECE price check / price menu overlay. Auto follows the game client's active language.": {
+  "ru": "Language for in-game LE.trade messages, Trade Market data labels, and the LECE price check / price menu overlay. Auto follows the game client's active language.",
+  "zh-CN": "游戏内 LE.trade 消息、交易市场数据标签，以及 LECE 查价／价格菜单叠加层所用的语言。“自动”会跟随游戏客户端当前语言。"
+ },
+ "Linear volume (0.0 to 1.0) for the Live Search whoop chime.": {
+  "ru": "Linear volume (0.0 to 1.0) for the Live Search whoop chime.",
+  "zh-CN": "实时搜索“Whoop”提示音的线性音量（0.0 至 1.0）。"
+ },
+ "Live Search alert sound": {
+  "ru": "Live Search alert sound",
+  "zh-CN": "实时搜索提示音"
+ },
+ "Live Search in-game toasts": {
+  "ru": "Live Search in-game toasts",
+  "zh-CN": "实时搜索游戏内通知"
+ },
+ "Maintained continuation of LE.trade for LocalExile: in-game Trade Market panel, buying in hideouts and the Market Hideout, Faustus Merchant Tabs with one-click batch autoprice, Currency Exchange at 3.29 prices, Order a Craft & Wanted Buy Orders, Bulk Stash Liquidation, Live Search ('Whoop') + LECE toasts/audio, Valdo Maps, Mercenary Warrants, Captured Beasts, auto-detected Atlas Idols, Timeless/Cluster summaries, MCM settings, and EN/ZH/RU localization.": {
+  "ru": "Maintained continuation of LE.trade for LocalExile: in-game Trade Market panel, buying in hideouts and the Market Hideout, Faustus Merchant Tabs with one-click batch autoprice, Currency Exchange at 3.29 prices, Order a Craft & Wanted Buy Orders, Bulk Stash Liquidation, Live Search ('Whoop') + LECE toasts/audio, Valdo Maps, Mercenary Warrants, Captured Beasts, auto-detected Atlas Idols, Timeless/Cluster summaries, MCM settings, and EN/ZH/RU localization.",
+  "zh-CN": "为 LocalExile 持续维护的 LE.trade 续作：游戏内交易市场面板，藏身处与市场藏身处购买，法斯特商人页签及一键批量自动定价，按 3.29 价格的通货兑换，下单制作与求购订单，仓库批量清仓，实时搜索（“Whoop”）与 LECE 通知／音效，瓦尔多地图、佣兵凭证、已捕获的野兽，自动识别的异界图鉴雕像，永恒珠宝／星团珠宝摘要，MCM 设置，以及英／中／俄三语本地化。"
+ },
+ "Map device kill counter without having to use specific map device. Toggleable with Alt+K or you can set your own key.": {
+  "ru": "Map device kill counter without having to use specific map device. Toggleable with Alt+K or you can set your own key.",
+  "zh-CN": "无需使用特定地图装置，即可使用地图装置击杀计数器。可按 Alt+K 切换，也可自行设置按键。"
+ },
+ "Maximum number of corpses stored in each character's Morgue (retail: 64).": {
+  "ru": "Maximum number of corpses stored in each character's Morgue (retail: 64).",
+  "zh-CN": "每名角色的灵殿最多可存放的尸体数量（原版：64）。"
+ },
+ "Meatsack more life %": {
+  "ru": "Meatsack more life %",
+  "zh-CN": "血肉皮囊更多生命 %"
+ },
+ "More life for the Meatsacks the Allflame Embers of Meatsacks and of Flesh bring (\"Monster has greatly increased Life\"). 500 = six times their life.": {
+  "ru": "More life for the Meatsacks the Allflame Embers of Meatsacks and of Flesh bring (\"Monster has greatly increased Life\"). 500 = six times their life.",
+  "zh-CN": "让“血肉皮囊之不灭余烬”与“血肉之不灭余烬”带来的血肉皮囊拥有更多生命（“怪物拥有大幅提高的生命”）。设为 500 时，其生命为原来的六倍。"
+ },
+ "Morgue capacity": {
+  "ru": "Morgue capacity",
+  "zh-CN": "灵殿容量"
+ },
+ "Necropolis League": {
+  "ru": "Necropolis League",
+  "zh-CN": "亡城赛季"
+ },
+ "Order & sale toasts": {
+  "ru": "Order & sale toasts",
+  "zh-CN": "订单与售出通知"
+ },
+ "Percentage applied when clicking Autoprice Unpriced / Reprice Tab on a Merchant Tab (e.g. 90% prices slightly below Fair Value for faster sales).": {
+  "ru": "Percentage applied when clicking Autoprice Unpriced / Reprice Tab on a Merchant Tab (e.g. 90% prices slightly below Fair Value for faster sales).",
+  "zh-CN": "在商人页签中点击“自动定价未标价物品／重新定价整页”时采用的百分比（例如 90% 时，定价会略低于公允估值，以便更快售出）。"
+ },
+ "Play the whoop chime when a Live Search matches in game.": {
+  "ru": "Play the whoop chime when a Live Search matches in game.",
+  "zh-CN": "游戏内实时搜索匹配成功时，播放 Whoop 提示音。"
+ },
+ "Restore the Sentinel league (3.18.0e): Stalker, Pandemonium and Apex Sentinels that drop from monsters, deploy from the league HUD, empower enemies and grant rewards, with the Sentinel Controller, Sentinel Caches, unique Sentinels, Power Cores and Recombinators, the 3.18.0 drop levels and modifier weights, and an optional LECE plugin for the assembly window and for the Sentinel slots next to another league's interface.": {
+  "ru": "Restore the Sentinel league (3.18.0e): Stalker, Pandemonium and Apex Sentinels that drop from monsters, deploy from the league HUD, empower enemies and grant rewards, with the Sentinel Controller, Sentinel Caches, unique Sentinels, Power Cores and Recombinators, the 3.18.0 drop levels and modifier weights, and an optional LECE plugin for the assembly window and for the Sentinel slots next to another league's interface.",
+  "zh-CN": "恢复哨兵联盟（3.18.0e）：追猎护卫、魔域护卫与巅峰护卫会从怪物身上掉落，可从联盟 HUD 部署，强化敌人并给予奖励；包含哨兵控制器、哨兵宝箱、传奇护卫、动力核心与重组器、3.18.0 的掉落等级与词缀权重，以及一个可选的 LECE 插件，用于组装窗口，并能在其他联盟界面旁显示哨兵槽位。"
+ },
+ "Server Filters": {
+  "ru": "Server Filters",
+  "zh-CN": "服务器过滤器"
+ },
+ "Server-hosted loot filters: subscribe in game, receive updates, and keep local rule customizations.": {
+  "ru": "Server-hosted loot filters: subscribe in game, receive updates, and keep local rule customizations.",
+  "zh-CN": "服务器托管的物品过滤器：可在游戏内订阅并接收更新，同时保留本地自定义规则。"
+ },
+ "Show HUD Toggle Button": {
+  "ru": "Show HUD Toggle Button",
+  "zh-CN": "显示 HUD 开关按钮"
+ },
+ "Show HUD toasts when Craft Orders finish, Wanted Buy Orders fill, Bulk Liquidations pay out, or Merchant Tab items sell.": {
+  "ru": "Show HUD toasts when Craft Orders finish, Wanted Buy Orders fill, Bulk Liquidations pay out, or Merchant Tab items sell.",
+  "zh-CN": "制作订单完成、求购订单成交、仓库批量清仓发放收益，或商人页签中的物品售出时，显示 HUD 通知。"
+ },
+ "Show Timeless & Cluster summaries": {
+  "ru": "Show Timeless & Cluster summaries",
+  "zh-CN": "显示永恒珠宝与星团珠宝摘要"
+ },
+ "Show a HUD toast notification in game when a Live Search watcher matches a new listing.": {
+  "ru": "Show a HUD toast notification in game when a Live Search watcher matches a new listing.",
+  "zh-CN": "当实时搜索监控器匹配到新上架物品时，在游戏内显示 HUD 通知。"
+ },
+ "Show in Hideout": {
+  "ru": "Show in Hideout",
+  "zh-CN": "在藏身处显示"
+ },
+ "Show in Maps": {
+  "ru": "Show in Maps",
+  "zh-CN": "在地图中显示"
+ },
+ "Show the native Kill Counter HUD regardless of which map device is placed.": {
+  "ru": "Show the native Kill Counter HUD regardless of which map device is placed.",
+  "zh-CN": "无论放置的是哪种地图装置，都显示原生击杀计数器 HUD。"
+ },
+ "Switch your character's in-game model, animations, and fitted equipment/MTX rig to any playable class via /model or Pause Menu -> Mods.": {
+  "ru": "Switch your character's in-game model, animations, and fitted equipment/MTX rig to any playable class via /model or Pause Menu -> Mods.",
+  "zh-CN": "通过 /model 或暂停菜单 → 模组，将角色的游戏内模型、动画以及配套的装备／MTX 绑定切换为任意可玩职业。"
+ },
+ "The 3.24 Necropolis league in a league of its own: the Lantern of Arimor with Haunted and Devoted packs and Allflame Embers, Unresolved Anguish corpses, and The Necropolis with Undertaker Arimor's 88-grave crafting.": {
+  "ru": "The 3.24 Necropolis league in a league of its own: the Lantern of Arimor with Haunted and Devoted packs and Allflame Embers, Unresolved Anguish corpses, and The Necropolis with Undertaker Arimor's 88-grave crafting.",
+  "zh-CN": "自成一体的 3.24 亡城赛季：阿利摩提灯带来纠缠与敬奉怪群和不灭余烬，以及带有哀难未了的尸体；此外还有送葬者阿利摩在亡城主持的 88 座墓穴制作。"
+ },
+ "The language of /vgm and /vgm_* replies, usage and loopback errors (English by default). The /commands help lines are always bilingual English/Chinese and do not follow this setting. Only \"en\" and \"zh-Hans\" are accepted; any other tag is rejected by the settings schema, logged, and falls back to \"en\".": {
+  "ru": "The language of /vgm and /vgm_* replies, usage and loopback errors (English by default). The /commands help lines are always bilingual English/Chinese and do not follow this setting. Only \"en\" and \"zh-Hans\" are accepted; any other tag is rejected by the settings schema, logged, and falls back to \"en\".",
+  "zh-CN": "/vgm 与 /vgm_* 的回复、用法说明和回环错误所使用的语言（默认为英语）。/commands 帮助行始终为英中双语，不受此设置影响。仅接受 “en” 和 “zh-Hans”；其他任何语言标签都会被设置架构拒绝、记入日志，并回退为 “en”。"
+ },
+ "Toast duration (seconds)": {
+  "ru": "Toast duration (seconds)",
+  "zh-CN": "通知显示时长（秒）"
+ },
+ "Visual character model, animations, and fitted equipment/MTX rig for the active character.": {
+  "ru": "Visual character model, animations, and fitted equipment/MTX rig for the active character.",
+  "zh-CN": "当前角色的视觉模型、动画以及配套的装备／MTX 绑定。"
  }
 }
